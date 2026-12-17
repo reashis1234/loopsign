@@ -19,7 +19,13 @@ loopsign-landing/
 
 ## 배포 방법
 
-GitHub Pages 로 배포되어 있습니다: **https://reashis1234.github.io/loopsign/**
+두 곳에 배포되어 있습니다.
+
+| 배포처 | 주소 | 올리는 방법 |
+|---|---|---|
+| Cloudflare Pages | **https://loopsign.pages.dev/** | dash.cloudflare.com → Workers & Pages → `loopsign` → Create deployment → 이 폴더를 zip으로 묶어 업로드 → Save and deploy |
+| GitHub Pages | **https://reashis1234.github.io/loopsign/** | 이 저장소 `main` 브랜치에 push 하면 자동 반영 |
+
 (저장소 `reashis1234/loopsign` · `main` 브랜치 루트)
 
 1. `loopsign-landing/` 폴더 안의 파일을 저장소 루트에 올리면 그대로 배포됩니다.
