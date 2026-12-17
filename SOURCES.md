@@ -22,6 +22,16 @@
 | `assets/story-suwon-pilates.jpg` | 현장 스토리 2 | [♾️ 루프사인 스토리] 수원 필라테스 간판 | https://blog.naver.com/loopsign26/224513836713 | 17번째 |
 | `assets/story-ilsan-realestate.jpg` | 현장 스토리 3 | [♾️ 루프사인 스토리] 일산 부동산 외부간판 | https://blog.naver.com/loopsign26/224511477864 | 11번째 |
 | `assets/story-yeongdeungpo-office.jpg` | 현장 스토리 4 | [♾️ 루프사인 스토리] 영등포 사무실 파사드 스텐사인 | https://blog.naver.com/loopsign26/224505202585 | 7번째 |
+| `assets/compare-tantan-sim.jpg` | 루프사인의 기준 — 디자인 시뮬레이션 | [루프사인ㅣ필라테스 간판 디자인🧘] 탄탄필라테스 외부사인 | https://blog.naver.com/loopsign26/224512296475 | 9번째 합성 이미지의 상단부 |
+| `assets/compare-tantan-real.jpg` | 루프사인의 기준 — 실제 시공 | 같은 글 | https://blog.naver.com/loopsign26/224512296475 | 9번째 합성 이미지의 하단부 |
+| `assets/compare-momo-sim.jpg` | 루프사인의 기준 — 디자인 시뮬레이션 | [루프사인ㅣ치과 외부간판🦷] 모모치과 치과간판 | https://blog.naver.com/loopsign26/224516246194 | 9번째 합성 이미지의 상단부 |
+| `assets/compare-momo-real.jpg` | 루프사인의 기준 — 실제 시공 | 같은 글 | https://blog.naver.com/loopsign26/224516246194 | 9번째 합성 이미지의 하단부 |
+| `assets/craft-stainless.jpg` | 소재와 마감 — 헤어라인 스텐 스카시 | [루프사인ㅣ사무실 실내간판 ✨] HL COMPANY 로고월 🧡 | https://blog.naver.com/loopsign26/224505180977 | 5번째 |
+| `assets/craft-halo.jpg` | 소재와 마감 — 후광 채널·로고월 | [루프사인ㅣ사무실 실내사인 🏢] AZWELL 오피스 사인 | https://blog.naver.com/loopsign26/224507640010 | 2번째 |
+| `assets/craft-acrylic.jpg` | 소재와 마감 — 아크릴 스카시 | [루프사인ㅣ치과 내부사인🦷] 모모치과 실내 사인 리뉴얼 | https://blog.naver.com/loopsign26/224520582437 | 5번째 |
+| `assets/craft-neon.jpg` | 소재와 마감 — 유리네온 | [루프사인ㅣ실내 네온사인 제작 사례 💡] 소개팅상점 유리네온 | https://blog.naver.com/loopsign26/224502604651 | 5번째 |
+
+> `compare-*` 4장은 블로그의 ‘Design Simulation / Actual Installation’ 합성 이미지(게시물 9번째 컷, 966×1208)에서 가운데 라벨 띠를 기준으로 상·하단을 분리해 16:9(1200×675)로 잘라 썼습니다. 위쪽이 시안, 아래쪽이 실제 시공 사진입니다.
 
 ## 참고
 

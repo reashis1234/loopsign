@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>루프사인 | 용인·수원·동탄 간판 디자인·제작·시공 사인 스튜디오</title>
-<meta name="description" content="루프사인(LoopSign)은 경기 용인을 기반으로 로고 디자인부터 간판 제작·시공까지 진행하는 사인 디자인 스튜디오입니다. 부동산·치과·필라테스·카페·사무실 간판 시공 사례와 상담 안내를 확인하세요.">
+<title>루프사인 | 간판 디자인·제작·시공 사인 스튜디오</title>
+<meta name="description" content="루프사인(LoopSign)은 로고 디자인부터 간판 제작·시공까지 진행하는 사인 디자인 스튜디오입니다. 수도권(서울·경기·인천)을 비롯한 전국 현장의 상담과 시공이 가능하며, 부동산·치과·필라테스·카페·사무실 간판 시공 사례와 상담 안내를 확인하세요.">
 <meta name="author" content="루프사인">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#111112">
@@ -20,7 +20,7 @@
      ============================================================ -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="루프사인 LoopSign">
-<meta property="og:title" content="루프사인 | 간판 디자인·제작·시공 사인 스튜디오 (용인·수원·동탄)">
+<meta property="og:title" content="루프사인 | 간판 디자인·제작·시공 사인 스튜디오">
 <meta property="og:description" content="상담부터 디자인, 제작·시공까지 전 과정을 함께하며 브랜드의 첫인상을 완성합니다. 네이버 블로그에 기록한 실제 시공 사례로 확인하세요.">
 <meta property="og:image" content="https://reashis1234.github.io/loopsign/assets/hero.jpg">
 <meta property="og:image:alt" content="야간에 조명이 켜진 모모치과 외부 간판">
@@ -28,7 +28,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="루프사인 | 간판 디자인·제작·시공 사인 스튜디오">
-<meta name="twitter:description" content="용인 기반 사인 디자인 스튜디오. 로고부터 간판 시공까지 한 흐름으로.">
+<meta name="twitter:description" content="수도권을 비롯한 전국 현장 상담·시공. 로고부터 간판 시공까지 한 흐름으로.">
 <meta name="twitter:image" content="https://reashis1234.github.io/loopsign/assets/hero.jpg">
 
 <style>
@@ -152,6 +152,30 @@ ul,ol{padding:0;list-style:none}
   font-size:13.5px;color:var(--muted);
 }
 
+/* ---------- compare (design simulation / actual installation) ---------- */
+.compare{margin-top:clamp(44px,5.4vw,68px);padding-top:clamp(30px,4vw,46px);border-top:1px solid var(--line)}
+.compare__head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px 40px}
+.compare__lead{margin:0;max-width:62ch;color:var(--ink-soft);font-size:14.5px}
+.compare__grid{display:grid;gap:clamp(26px,3.2vw,42px);margin-top:26px}
+.compare__case{margin:0}
+.compare__pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.compare__shot{position:relative;overflow:hidden;background:var(--paper-2)}
+.compare__shot img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.compare__label{
+  position:absolute;left:10px;top:10px;padding:5px 9px;
+  background:rgba(17,17,18,.78);color:#fff;
+  font-size:10px;letter-spacing:.16em;text-transform:uppercase;font-weight:650;
+  backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
+}
+.compare__label--real{background:rgba(200,69,42,.92)}
+.compare__case figcaption{
+  display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;
+  margin-top:12px;font-size:13.3px;color:var(--muted);
+}
+.compare__case figcaption b{font-size:14.5px;font-weight:700;color:var(--ink);letter-spacing:-0.01em}
+.compare__case figcaption a{color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:2px;transition:border-color .2s,color .2s}
+.compare__case figcaption a:hover{border-bottom-color:var(--accent);color:var(--accent)}
+
 /* ---------- gallery ---------- */
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 34px}
 .chip{
@@ -177,7 +201,14 @@ ul,ol{padding:0;list-style:none}
   padding:5px 10px;border-radius:2px;backdrop-filter:blur(4px);
 }
 .card__body{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1}
-.card__kicker{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:650}
+.card__kicker{
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+  font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:650;
+}
+.card__tag{
+  border:1px solid var(--line);color:var(--ink);
+  font-size:9.8px;letter-spacing:.15em;line-height:1.5;padding:1px 6px;font-weight:650;
+}
 .card__title{margin-top:8px;font-size:17.5px;line-height:1.4;letter-spacing:-0.02em;font-weight:700}
 .card__desc{margin-top:8px;font-size:13.8px;color:var(--ink-soft);flex:1}
 .card__link{
@@ -204,29 +235,69 @@ ul,ol{padding:0;list-style:none}
 .story__title{margin-top:6px;font-size:16.5px;font-weight:700;line-height:1.4}
 .story__more{margin-top:8px;font-size:12.5px;opacity:.85}
 
-/* ---------- scope / process ---------- */
-.scope{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);margin-top:8px;border:1px solid var(--line)}
-.scope li{background:var(--paper);padding:22px 20px}
-.scope h3{font-size:15px;font-weight:700;letter-spacing:-0.01em}
-.scope p{margin-top:6px;font-size:13px;color:var(--muted)}
-.process{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:8px;counter-reset:step}
-.process li{position:relative;padding:30px 22px 30px 0;border-top:1px solid var(--line)}
-.section--dark .process li{border-top-color:#333335}
+/* ---------- craft (materials) ---------- */
+.craft{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,1.7vw,24px);margin-top:8px}
+.craft__item{display:flex;flex-direction:column;margin:0}
+.craft__media{position:relative;overflow:hidden;background:var(--paper)}
+.craft__media img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.craft__item:hover .craft__media img{transform:scale(1.035)}
+.craft__tag{
+  position:absolute;left:11px;top:11px;padding:5px 8px;
+  background:rgba(17,17,18,.72);color:#fff;
+  font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:650;
+  backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
+}
+.craft figcaption{padding-top:15px}
+.craft h3{font-size:16px;font-weight:700;letter-spacing:-0.02em}
+.craft figcaption p{margin-top:7px;font-size:13.2px;color:var(--ink-soft)}
+.craft__note{grid-column:1/-1;margin-top:6px;font-size:12.8px;color:var(--muted)}
+.craft__note a{border-bottom:1px solid var(--line);padding-bottom:2px;color:var(--ink)}
+.craft__note a:hover{border-bottom-color:var(--accent);color:var(--accent)}
+
+/* ---------- process ---------- */
+.process{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px;counter-reset:step}
+.process li{
+  position:relative;padding:26px 26px 28px;
+  background:#171719;border:1px solid #2c2c2f;
+  transition:background .25s,border-color .25s;
+}
+.process li:hover{background:#1b1b1e;border-color:#46464b}
 .process li::before{
   counter-increment:step;content:"0" counter(step);
-  font-size:12px;letter-spacing:.16em;color:var(--accent);font-weight:650;
+  position:absolute;top:29px;right:26px;
+  font-size:11px;letter-spacing:.18em;color:#6b6862;font-weight:650;
 }
-.process h3{margin-top:14px;font-size:16px;font-weight:700}
-.process p{margin-top:8px;font-size:13.3px;color:var(--ink-soft)}
-.section--dark .process p{color:#b9b4ac}
+.process__icon{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:48px;height:48px;border:1px solid #3b3b3f;border-radius:50%;
+  color:#efeae2;
+}
+.process__icon svg{width:22px;height:22px}
+.process h3{margin-top:20px;font-size:17px;font-weight:700;letter-spacing:-0.015em;color:var(--white)}
+.process p{margin-top:8px;font-size:13.6px;color:#b9b4ac}
+.process__badge{
+  display:inline-block;margin-top:16px;padding:5px 10px;
+  border:1px solid rgba(200,69,42,.55);background:rgba(200,69,42,.14);
+  color:#e6a996;font-size:11.5px;letter-spacing:.05em;font-weight:650;
+}
+.process li.process__key{border-color:#4a352e;background:#1a1514}
+.process li.process__key:hover{background:#1e1817;border-color:#6a463b}
 
 /* ---------- region ---------- */
 .region{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:34px}
 .region h3{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:650}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .tags li{border:1px solid var(--line);padding:7px 13px;font-size:13.5px;background:var(--white)}
-.tags--plain li{border:1px dashed var(--line);background:transparent;color:var(--ink-soft)}
 .region__note{margin-top:18px;font-size:13px;color:var(--muted)}
+.region__steps{counter-reset:rs;margin-top:20px;display:grid;gap:16px}
+.region__steps li{position:relative;padding-left:38px;font-size:14px;color:var(--ink-soft)}
+.region__steps li::before{
+  counter-increment:rs;content:counter(rs);
+  position:absolute;left:0;top:0;width:25px;height:25px;
+  display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;
+  background:var(--white);color:var(--accent);font-size:11px;font-weight:700;
+}
+.region__steps b{display:block;color:var(--ink);font-weight:650;font-size:14.5px;letter-spacing:-0.01em}
 
 /* ---------- faq ---------- */
 .faq{margin-top:8px;border-top:1px solid var(--line)}
@@ -262,6 +333,26 @@ ul,ol{padding:0;list-style:none}
 .addr{font-size:14.5px;line-height:1.9;color:#d8d3ca}
 .addr b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8c877f;margin-bottom:8px;font-weight:650}
 
+/* ---------- prep (before you call) ---------- */
+.prep{
+  border:1px solid #2c2c2f;background:#161618;
+  padding:clamp(24px,3vw,38px);margin-bottom:clamp(44px,6vw,76px);
+}
+.prep h3{
+  margin-top:10px;font-size:clamp(1.1rem,1.8vw,1.42rem);
+  line-height:1.35;letter-spacing:-0.025em;font-weight:750;color:var(--white);
+}
+.prep__list{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1px;
+  background:#2c2c2f;border:1px solid #2c2c2f;margin-top:24px;
+}
+.prep__list li{background:#161618;padding:20px 20px 22px}
+.prep__list span{font-size:11px;letter-spacing:.18em;color:var(--accent);font-weight:650}
+.prep__list b{display:block;margin-top:8px;font-size:15px;font-weight:650;letter-spacing:-0.01em;color:var(--white)}
+.prep__list p{margin-top:6px;font-size:13.2px;color:#b9b4ac}
+.prep__note{display:flex;align-items:flex-start;gap:10px;margin-top:20px;font-size:12.9px;line-height:1.75;color:#8c877f}
+.prep__note svg{width:17px;height:17px;flex:none;margin-top:3px;color:var(--accent)}
+
 /* ---------- footer ---------- */
 .site-footer{background:#0b0b0c;color:#8d887f;padding:44px 0 56px;font-size:12.8px;line-height:1.85}
 .site-footer__top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:baseline}
@@ -282,8 +373,8 @@ html.js .reveal.is-in{opacity:1;transform:none}
   .section__head{grid-template-columns:1fr;gap:14px}
   .gallery{grid-template-columns:repeat(2,1fr)}
   .stories{grid-template-columns:repeat(2,1fr)}
-  .scope{grid-template-columns:repeat(2,1fr)}
-  .process{grid-template-columns:repeat(2,1fr);gap:0 24px}
+  .craft{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr)}
   .region{grid-template-columns:1fr;gap:30px}
   .contact{grid-template-columns:1fr}
 }
@@ -296,8 +387,9 @@ html.js .reveal.is-in{opacity:1;transform:none}
   .why{grid-template-columns:1fr}
   .why__item{padding:28px 0}
   .why__item:nth-child(even){padding-left:0;border-left:0}
-  .scope{grid-template-columns:1fr}
   .process{grid-template-columns:1fr}
+  .prep__list{grid-template-columns:1fr}
+  .compare__label{font-size:9px;letter-spacing:.1em;padding:4px 6px}
   .contact__links{grid-template-columns:1fr}
   .header-cta span{display:none}
   .header-cta{padding:9px 12px}
@@ -318,8 +410,9 @@ html.js .reveal.is-in{opacity:1;transform:none}
       <img class="brand__logo" src="./assets/logo.png" alt="루프사인 LOOP SIGN" width="600" height="237">
     </a>
     <nav class="nav" aria-label="주요 섹션">
-      <a href="#why">왜 루프사인</a>
+      <a href="#why">루프사인의 기준</a>
       <a href="#works">시공 사례</a>
+      <a href="#craft">소재·마감</a>
       <a href="#process">프로세스</a>
       <a href="#area">지역</a>
       <a href="#contact">문의</a>
@@ -338,7 +431,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
     <div class="wrap">
       <div class="hero__grid">
         <div>
-          <p class="eyebrow">Sign Design Studio · 용인</p>
+          <p class="eyebrow">Sign Design Studio</p>
           <h1 class="hero__title">브랜드의 첫인상은<br><em>간판</em>에서 완성됩니다</h1>
           <p class="hero__lead">
             루프사인은 상담부터 디자인, 제작·시공까지 전 과정을 함께하는 사인 디자인 스튜디오입니다.
@@ -365,11 +458,11 @@ html.js .reveal.is-in{opacity:1;transform:none}
     <div class="wrap">
       <div class="section__head reveal">
         <div>
-          <p class="section__no">01 — WHY LOOPSIGN</p>
-          <h2 class="section__title">간판은 예쁜 시안이 아니라,<br>설치된 뒤의 모습으로 평가받습니다.</h2>
+          <p class="section__no">01 — LOOPSIGN STANDARD</p>
+          <h2 class="section__title">루프사인의 기준</h2>
         </div>
         <p class="section__desc">
-          루프사인이 현장에서 지키는 네 가지 기준입니다. 모든 사례는 네이버 블로그에 실측·시안·시공 과정까지 그대로 기록되어 있습니다.
+          간판은 예쁜 시안이 아니라, 설치된 뒤의 모습으로 평가받습니다. 루프사인이 현장에서 지키는 네 가지 기준이며, 모든 사례는 네이버 블로그에 실측·시안·시공 과정까지 그대로 기록되어 있습니다.
         </p>
       </div>
 
@@ -398,6 +491,47 @@ html.js .reveal.is-in{opacity:1;transform:none}
           <p>외벽에 돌출된 ‘살’ 부분까지 재고, 까치발(고정 브라켓) 규격을 함께 잡습니다. 유분기가 남은 기존 마감면에는 제작 단계 보강과 현장 보강을 더해 금속 사인도 안정적으로 시공합니다.</p>
           <p class="why__quote">작은 돌출부들이 모여 전체 치수에서 50cm가량 차이가 나기도 합니다.</p>
         </article>
+      </div>
+
+      <div class="compare reveal">
+        <div class="compare__head">
+          <p class="section__no">DESIGN SIMULATION / ACTUAL INSTALLATION</p>
+          <p class="compare__lead">제작 전 현장 사진에 시안을 적용해 글자 크기와 비율을 확인하고, 설치 후 같은 자리에서 다시 기록합니다. 상담 때 본 인상과 실제 결과를 나란히 비교해 보세요.</p>
+        </div>
+        <div class="compare__grid">
+          <figure class="compare__case">
+            <div class="compare__pair">
+              <div class="compare__shot">
+                <img src="./assets/compare-tantan-sim.jpg" alt="수원 영통구 탄탄필라테스 건물에 시안을 적용한 디자인 시뮬레이션" width="1200" height="675" loading="lazy">
+                <span class="compare__label">Design Simulation</span>
+              </div>
+              <div class="compare__shot">
+                <img src="./assets/compare-tantan-real.jpg" alt="같은 위치에서 촬영한 탄탄필라테스 외부 간판 실제 시공 사진" width="1200" height="675" loading="lazy">
+                <span class="compare__label compare__label--real">Actual Installation</span>
+              </div>
+            </div>
+            <figcaption>
+              <b>탄탄필라테스</b> 수원 영통구 · 외부 채널문자
+              <a href="https://blog.naver.com/loopsign26/224512296475" target="_blank" rel="noopener noreferrer">시공 기록 보기 ↗</a>
+            </figcaption>
+          </figure>
+          <figure class="compare__case">
+            <div class="compare__pair">
+              <div class="compare__shot">
+                <img src="./assets/compare-momo-sim.jpg" alt="충남 서산 모모치과 건물에 시안을 적용한 디자인 시뮬레이션" width="1200" height="675" loading="lazy">
+                <span class="compare__label">Design Simulation</span>
+              </div>
+              <div class="compare__shot">
+                <img src="./assets/compare-momo-real.jpg" alt="같은 위치에서 촬영한 모모치과 외부 간판 실제 시공 사진" width="1200" height="675" loading="lazy">
+                <span class="compare__label compare__label--real">Actual Installation</span>
+              </div>
+            </div>
+            <figcaption>
+              <b>모모치과</b> 충남 서산 · 외부 사인 + 돌출간판
+              <a href="https://blog.naver.com/loopsign26/224516246194" target="_blank" rel="noopener noreferrer">시공 기록 보기 ↗</a>
+            </figcaption>
+          </figure>
+        </div>
       </div>
     </div>
   </section>
@@ -434,7 +568,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
             <span class="card__badge">수원 영통구</span>
           </a>
           <div class="card__body">
-            <p class="card__kicker">필라테스·외부 간판</p>
+            <p class="card__kicker"><span class="card__tag">Exterior</span>필라테스·외부 간판</p>
             <h3 class="card__title">탄탄필라테스 외부 사인</h3>
             <p class="card__desc">5층에 있는 공간을 위해 ‘1:1’ 레드 포인트와 상호, ‘5층’ 표기를 하나의 사인에 담았습니다. 건물 밖에서 이름과 올라갈 층을 한 번에 읽습니다.</p>
             <a class="card__link" href="https://blog.naver.com/loopsign26/224512296475" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
@@ -448,7 +582,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
             <span class="card__badge">수원 광교</span>
           </a>
           <div class="card__body">
-            <p class="card__kicker">부동산·외부 간판</p>
+            <p class="card__kicker"><span class="card__tag">Exterior</span>부동산·외부 간판</p>
             <h3 class="card__title">광교역 부동산</h3>
             <p class="card__desc">상호에 담긴 ‘광교역’을 공간 전체에서 경험하도록, 지하철 역명판과 노선도 그래픽을 하나의 사인 컨셉으로 옮겼습니다.</p>
             <a class="card__link" href="https://blog.naver.com/loopsign26/224497493128" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
@@ -462,7 +596,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
             <span class="card__badge">고양 일산</span>
           </a>
           <div class="card__body">
-            <p class="card__kicker">부동산·외부 사인</p>
+            <p class="card__kicker"><span class="card__tag">Exterior</span>부동산·외부 사인</p>
             <h3 class="card__title">하나부동산</h3>
             <p class="card__desc">정면에서는 상호와 연락처가, 측면에서는 세로형 프레임이 먼저 보이도록. 어느 방향에서 접근해도 사무소를 알아볼 수 있게 구성했습니다.</p>
             <a class="card__link" href="https://blog.naver.com/loopsign26/224510100628" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
@@ -476,7 +610,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
             <span class="card__badge">충남 서산</span>
           </a>
           <div class="card__body">
-            <p class="card__kicker">치과·외부 간판</p>
+            <p class="card__kicker"><span class="card__tag">Exterior</span>치과·외부 간판</p>
             <h3 class="card__title">모모치과 치과간판</h3>
             <p class="card__desc">꺾인 외벽을 따라 두 면에 로고와 상호를 배치하고, 경관조명과 측면 돌출간판을 더했습니다. 야간에도 위치를 알아볼 수 있는 외관입니다.</p>
             <a class="card__link" href="https://blog.naver.com/loopsign26/224516246194" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
@@ -490,7 +624,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
             <span class="card__badge">충남 서산</span>
           </a>
           <div class="card__body">
-            <p class="card__kicker">치과·실내 사인</p>
+            <p class="card__kicker"><span class="card__tag">Interior</span>치과·실내 사인</p>
             <h3 class="card__title">모모치과 실내 사인 리뉴얼</h3>
             <p class="card__desc">우드 벽과 아이보리 곡선 벽, 서로 다른 두 마감에 같은 로고를 다른 색과 크기로 적용했습니다. 출입구에서 접수 공간까지 인상이 이어집니다.</p>
             <a class="card__link" href="https://blog.naver.com/loopsign26/224520582437" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
@@ -504,7 +638,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
             <span class="card__badge">수원 인계동</span>
           </a>
           <div class="card__body">
-            <p class="card__kicker">펍·상가 간판</p>
+            <p class="card__kicker"><span class="card__tag">Exterior</span>펍·상가 간판</p>
             <h3 class="card__title">CRAZY DUCK DART PUB</h3>
             <p class="card__desc">상호를 읽기 전에 업종이 보이도록 다트판 그래픽을 중심에 두고, 보행 방향에 맞춰 양면 돌출간판의 그래픽을 달리했습니다.</p>
             <a class="card__link" href="https://blog.naver.com/loopsign26/224494260781" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
@@ -518,7 +652,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
             <span class="card__badge">사무실</span>
           </a>
           <div class="card__body">
-            <p class="card__kicker">오피스·로고월</p>
+            <p class="card__kicker"><span class="card__tag">Logo Wall</span>오피스·로고월</p>
             <h3 class="card__title">HL COMPANY 로고월</h3>
             <p class="card__desc">기존 블랙 벽면을 살려 헤어라인 스텐 스카시로 상호를 올리고, 오렌지 아크릴로 브랜드 컬러를 더했습니다. 도어 시트 그래픽까지 같은 결로 이어집니다.</p>
             <a class="card__link" href="https://blog.naver.com/loopsign26/224505180977" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
@@ -532,7 +666,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
             <span class="card__badge">오피스 리뉴얼</span>
           </a>
           <div class="card__body">
-            <p class="card__kicker">오피스·실내 사인</p>
+            <p class="card__kicker"><span class="card__tag">Interior</span>오피스·실내 사인</p>
             <h3 class="card__title">AZWELL 오피스 사인</h3>
             <p class="card__desc">증축과 리뉴얼로 새로 생긴 공간을 기존 오피스와 잇는 작업. 사내 카페 이미지월부터 층별 안내, 실명표찰, 유리 시트까지 역할을 나눠 구성했습니다.</p>
             <a class="card__link" href="https://blog.naver.com/loopsign26/224507640010" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
@@ -546,7 +680,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
             <span class="card__badge">실내 네온</span>
           </a>
           <div class="card__body">
-            <p class="card__kicker">브랜딩·네온 사인</p>
+            <p class="card__kicker"><span class="card__tag">Neon</span>브랜딩·네온 사인</p>
             <h3 class="card__title">소개팅상점 유리네온</h3>
             <p class="card__desc">출입구에서 포토존까지 세 곳에 유리네온을 나눠 배치했습니다. 문 앞에서는 로고와 운영시간, SNS 정보를 시트 그래픽으로 함께 전합니다.</p>
             <a class="card__link" href="https://blog.naver.com/loopsign26/224502604651" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
@@ -560,7 +694,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
             <span class="card__badge">상가</span>
           </a>
           <div class="card__body">
-            <p class="card__kicker">상가·외부 간판</p>
+            <p class="card__kicker"><span class="card__tag">Exterior</span>상가·외부 간판</p>
             <h3 class="card__title">MG당구장</h3>
             <p class="card__desc">멀리서 상호를 읽기 전에도 업종이 보이도록 당구공 컬러와 원형 그래픽을 사인의 중심에 두고, 화이트 채널문자로 이름을 얹었습니다.</p>
             <a class="card__link" href="https://blog.naver.com/loopsign26/224503968636" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
@@ -574,7 +708,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
             <span class="card__badge">서울 연희동</span>
           </a>
           <div class="card__body">
-            <p class="card__kicker">건물·안내 사인</p>
+            <p class="card__kicker"><span class="card__tag">Wayfinding</span>건물·안내 사인</p>
             <h3 class="card__title">연희동 웨이파인딩</h3>
             <p class="card__desc">골목 안쪽 건물을 찾는 사람을 위해, 이동 방향을 보여주는 형태에 층별 입점 상호를 결합한 벽부형 안내사인을 제작했습니다.</p>
             <a class="card__link" href="https://blog.naver.com/loopsign26/224508241999" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
@@ -588,7 +722,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
             <span class="card__badge">리뉴얼</span>
           </a>
           <div class="card__body">
-            <p class="card__kicker">식당·간판 리뉴얼</p>
+            <p class="card__kicker"><span class="card__tag">Renewal</span>식당·간판 리뉴얼</p>
             <h3 class="card__title">찐하오마라탕 화면교체</h3>
             <p class="card__desc">기존 조명 플렉스 프레임은 그대로 두고 화면만 새로 제작했습니다. 새로 단 메뉴인 아이스크림이 지나가며 바로 보이도록 이미지를 크게 배치했습니다.</p>
             <a class="card__link" href="https://blog.naver.com/loopsign26/224497840915" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
@@ -649,28 +783,61 @@ html.js .reveal.is-in{opacity:1;transform:none}
     </div>
   </section>
 
-  <!-- ================= SCOPE ================= -->
-  <section class="section section--paper2" id="scope">
+  <!-- ================= CRAFT ================= -->
+  <section class="section section--paper2" id="craft">
     <div class="wrap">
       <div class="section__head reveal">
         <div>
-          <p class="section__no">04 — WHAT WE MAKE</p>
-          <h2 class="section__title">시공 가능한 분야</h2>
+          <p class="section__no">04 — MATERIALS &amp; CRAFT</p>
+          <h2 class="section__title">소재와 마감</h2>
         </div>
         <p class="section__desc">
-          로고 하나부터 매장 외관과 실내 사인까지, 같은 컨셉이 공간마다 이어지도록 제작합니다.
+          같은 도면이라도 소재와 마감에 따라 인상이 달라집니다. 루프사인이 실제로 시공한 마감을 가까이에서 확인해 보세요.
         </p>
       </div>
-      <ul class="scope reveal">
-        <li><h3>외부 간판</h3><p>채널문자·판류·조명형 사인</p></li>
-        <li><h3>돌출 간판</h3><p>보행 방향과 시야를 고려한 측면 사인</p></li>
-        <li><h3>로고월·실내 사인</h3><p>스텐 스카시, 이미지월, 실명표찰</p></li>
-        <li><h3>네온·조명 사인</h3><p>유리네온, 후광조명, 포토존</p></li>
-        <li><h3>현수막·배너</h3><p>디자인부터 출력·제작까지</p></li>
-        <li><h3>화면교체·리뉴얼</h3><p>기존 프레임을 살린 간판 갱신</p></li>
-        <li><h3>로고·브랜딩</h3><p>업종과 공간에 맞춘 로고 디자인</p></li>
-        <li><h3>층별 안내·웨이파인딩</h3><p>건물과 매장을 찾는 동선 안내</p></li>
-      </ul>
+      <div class="craft reveal">
+        <figure class="craft__item">
+          <div class="craft__media">
+            <img src="./assets/craft-stainless.jpg" alt="헤어라인 스텐 스카시로 제작한 HL COMPANY 로고월의 표면 질감" width="720" height="900" loading="lazy">
+            <span class="craft__tag">Hairline Stainless</span>
+          </div>
+          <figcaption>
+            <h3>헤어라인 스텐 스카시</h3>
+            <p>결 방향을 살린 스텐을 스카시 컷팅해, 빛을 받는 각도마다 질감이 달라집니다. 블랙 벽면 위에서 로고가 조용히 도드라집니다.</p>
+          </figcaption>
+        </figure>
+        <figure class="craft__item">
+          <div class="craft__media">
+            <img src="./assets/craft-halo.jpg" alt="AZWELL TABLE 후광조명 로고월의 전구색 LED 확산" width="720" height="900" loading="lazy">
+            <span class="craft__tag">Halo Channel</span>
+          </div>
+          <figcaption>
+            <h3>후광 채널·로고월</h3>
+            <p>갈바 아크릴 채널 뒤로 전구색 LED를 배치해, 글자보다 빛의 윤곽이 먼저 읽히게 합니다. 인테리어 마감과 색온도를 맞춥니다.</p>
+          </figcaption>
+        </figure>
+        <figure class="craft__item">
+          <div class="craft__media">
+            <img src="./assets/craft-acrylic.jpg" alt="모모치과 우드 벽면에 설치한 아크릴 스카시 로고사인" width="720" height="900" loading="lazy">
+            <span class="craft__tag">Acrylic Scasi</span>
+          </div>
+          <figcaption>
+            <h3>아크릴 스카시</h3>
+            <p>로고 컬러를 무광으로 도장하고 적층해 두께와 그림자를 만듭니다. 우드나 곡선 마감에도 이질감 없이 올라갑니다.</p>
+          </figcaption>
+        </figure>
+        <figure class="craft__item">
+          <div class="craft__media">
+            <img src="./assets/craft-neon.jpg" alt="소개팅상점 유리네온 사인의 XOXO 발광 디테일" width="720" height="900" loading="lazy">
+            <span class="craft__tag">Glass Neon</span>
+          </div>
+          <figcaption>
+            <h3>유리네온</h3>
+            <p>유리관을 직접 구부려 만드는 네온은 색이 섞이지 않고 또렷합니다. 포토존과 출입구의 포인트 조명으로 제안합니다.</p>
+          </figcaption>
+        </figure>
+        <p class="craft__note">소재별 시공 기록은 루프사인 네이버 블로그에서 현장 사진과 함께 확인할 수 있습니다 — <a href="https://blog.naver.com/loopsign26" target="_blank" rel="noopener noreferrer">블로그 바로가기 ↗</a></p>
+      </div>
     </div>
   </section>
 
@@ -683,29 +850,52 @@ html.js .reveal.is-in{opacity:1;transform:none}
           <h2 class="section__title">상담부터 설치까지</h2>
         </div>
         <p class="section__desc">
-          한 사람이 처음 상담부터 마지막 점검까지 맡습니다. 중간에 판단이 바뀌면 그 이유를 먼저 설명드립니다.
+          한 사람이 처음 상담부터 마지막 점검까지 맡습니다. 여섯 단계로 진행하며, 중간에 판단이 바뀌면 그 이유를 먼저 설명드립니다.
         </p>
       </div>
       <ol class="process reveal">
         <li>
+          <span class="process__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5A7.5 7.5 0 0 1 9.1 18.2L4 20l1.8-5.1A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8.6 10.4h6.8M8.6 13.6h4.2"/></svg>
+          </span>
           <h3>상담</h3>
           <p>업종과 예산, 원하는 분위기를 먼저 듣습니다. 전화·카카오톡 채널로 시작할 수 있습니다.</p>
         </li>
         <li>
+          <span class="process__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="8.5" width="19" height="7" rx="1"/><path d="M7 8.5v3M10.5 8.5v4.5M14 8.5v3M17.5 8.5v4.5"/></svg>
+          </span>
           <h3>현장 실측</h3>
-          <p>설치 가능한 위치와 건물 구조, 전기·마감 상태를 확인하고 치수를 잽니다.</p>
+          <p>설치 가능한 위치와 건물 구조, 전기·마감 상태를 확인하고 실제 치수를 잽니다.</p>
         </li>
         <li>
+          <span class="process__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h8l4 4v13H6V3.5Z"/><path d="M14 3.5V8h4"/><path d="M9 12.5h6M9 16h6"/></svg>
+          </span>
+          <h3>계약 진행</h3>
+          <p>실측 결과를 바탕으로 최종 견적과 일정, 자재를 확정하고 계약을 진행합니다.</p>
+        </li>
+        <li>
+          <span class="process__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4.6-1.1 9-9a2.2 2.2 0 0 0-3.1-3.1l-9 9L4 20Z"/><path d="M12.4 7.6l4 4"/></svg>
+          </span>
           <h3>디자인 시안</h3>
-          <p>상호와 업종이 먼저 읽히도록 정보 순서를 잡고, 시안을 제시합니다.</p>
+          <p>상호와 업종이 먼저 읽히도록 정보 순서를 잡고, 공간에 맞는 시안을 제시합니다.</p>
         </li>
         <li>
+          <span class="process__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 20 8v8l-8 4.5L4 16V8Z"/><path d="M4 8l8 4.5L20 8M12 12.5v8"/></svg>
+          </span>
           <h3>제작·시공</h3>
-          <p>자재와 조명을 확정해 제작하고, 기존 시설을 살릴 부분은 살려 설치합니다.</p>
+          <p>확정된 자재와 조명으로 제작하고, 기존 시설에서 살릴 부분은 살려 설치합니다.</p>
         </li>
-        <li>
-          <h3>설치 후</h3>
-          <p>마감과 조명 작동을 확인하고, 사용 중 생기는 문의에 대응합니다.</p>
+        <li class="process__key">
+          <span class="process__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2 19 5.8v5.6c0 4.4-2.9 7.6-7 9.4-4.1-1.8-7-5-7-9.4V5.8L12 3.2Z"/><path d="M9 12l2.2 2.2 4-4.4"/></svg>
+          </span>
+          <h3>설치 완료</h3>
+          <p>마감과 조명 작동을 확인하고, 전기 부품에 한 해 무상 A/S 1년을 보증합니다.</p>
+          <span class="process__badge">전기 부품 무상 A/S 1년</span>
         </li>
       </ol>
     </div>
@@ -720,36 +910,29 @@ html.js .reveal.is-in{opacity:1;transform:none}
           <h2 class="section__title">시공 지역</h2>
         </div>
         <p class="section__desc">
-          용인에 기반을 두고 경기 남부를 중심으로 서울·인천, 충청권 현장까지 방문 상담과 시공을 진행합니다.
+          수도권(서울·경기·인천)을 비롯한 전국 현장의 상담과 시공이 가능합니다. 방문 상담 전 전화로 초도 상담을 진행한 뒤, 일정을 협의해 방문드립니다.
         </p>
       </div>
       <div class="region reveal">
         <div>
-          <h3>시공 사례가 있는 곳</h3>
+          <h3>상담·시공 가능 지역</h3>
           <ul class="tags">
-            <li>경기 용인</li>
-            <li>수원 · 광교</li>
-            <li>고양 일산</li>
-            <li>서울 영등포</li>
-            <li>서울 연희동</li>
-            <li>충남 서산</li>
+            <li>서울</li>
+            <li>경기</li>
+            <li>인천</li>
+            <li>수도권 전역</li>
+            <li>전국 현장</li>
           </ul>
-          <p class="region__note">네이버 블로그에 시공 기록이 남아 있는 지역입니다. 각 사진에서 해당 현장의 글을 확인할 수 있습니다.</p>
+          <p class="region__note">수도권은 물론 지방 현장도 일정을 협의해 방문 상담과 시공을 진행합니다. 시공 사례는 네이버 블로그에서 지역별로 확인할 수 있습니다.</p>
         </div>
         <div>
-          <h3>방문 상담 가능 지역</h3>
-          <ul class="tags tags--plain">
-            <li>용인</li>
-            <li>수원</li>
-            <li>화성</li>
-            <li>동탄</li>
-            <li>분당</li>
-            <li>일산</li>
-            <li>서울</li>
-            <li>인천</li>
-            <li>경기 전역</li>
-          </ul>
-          <p class="region__note">거리가 먼 현장은 일정을 조율해 방문합니다. 상담 전에 주소와 업종을 알려주시면 준비가 빠릅니다.</p>
+          <h3>방문 상담 절차</h3>
+          <ol class="region__steps">
+            <li><b>전화 초도 상담</b>현장 주소와 업종, 원하는 간판 종류와 예산을 먼저 확인합니다.</li>
+            <li><b>일정 협의</b>상담 가능한 날짜와 시간을 맞춰 방문 일정을 정합니다.</li>
+            <li><b>현장 방문</b>실측과 함께 설치 위치·전기·마감 상태를 확인합니다.</li>
+          </ol>
+          <p class="region__note">지방 현장의 경우 거리에 따라 출장비용이 발생할 수 있습니다. 방문 전에 미리 안내드립니다.</p>
         </div>
       </div>
     </div>
@@ -772,7 +955,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
         </details>
         <details>
           <summary>어느 지역까지 시공하나요?</summary>
-          <p>용인을 기반으로 수원·광교, 화성·동탄, 고양 일산 등 경기 지역과 서울, 충남 서산까지 시공한 사례가 있습니다. 방문 상담은 경기 전역과 서울·인천에서 가능합니다.</p>
+          <p>수도권(서울·경기·인천)을 비롯한 전국 현장의 상담과 시공이 가능합니다. 방문 상담 전 전화로 초도 상담을 진행한 뒤, 일정을 협의해 방문드립니다. 지방 현장의 경우 거리에 따라 출장비용이 발생할 수 있습니다.</p>
         </details>
         <details>
           <summary>로고 디자인만 의뢰할 수 있나요?</summary>
@@ -800,43 +983,73 @@ html.js .reveal.is-in{opacity:1;transform:none}
 
   <!-- ================= CONTACT ================= -->
   <section class="section section--dark" id="contact">
-    <div class="wrap contact">
-      <div>
-        <p class="eyebrow">08 — CONTACT</p>
-        <h2 class="section__title" style="margin-top:12px">간판 상담,<br>전화 한 통이면 시작됩니다.</h2>
-        <a class="contact__phone" href="tel:+821059678398">010-5967-8398</a>
-        <p class="contact__meta">네이버 플레이스 대표번호 0507-1310-8398 · 24시간 영업, 연중무휴 · 무료 방문 상담</p>
-
-        <div class="contact__links">
-          <a href="tel:+821059678398">
-            <span>전화 상담<small>010-5967-8398</small></span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 1a11 11 0 0 0 5 5l1-2 5 2v2c0 1-1 2-2 2A15 15 0 0 1 4 5Z"/></svg>
-          </a>
-          <a href="https://pf.kakao.com/_DRxmnX" target="_blank" rel="noopener noreferrer">
-            <span>카카오톡 채널<small>@루프사인 상담</small></span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4c-4.4 0-8 2.8-8 6.2 0 2.2 1.4 4.1 3.5 5.2L7 19l3.1-1.6c.6.1 1.2.2 1.9.2 4.4 0 8-2.8 8-6.2S16.4 4 12 4Z"/></svg>
-          </a>
-          <a href="https://www.instagram.com/loopsign.studio/" target="_blank" rel="noopener noreferrer">
-            <span>인스타그램<small>@loopsign.studio</small></span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="17" cy="7" r="1"/></svg>
-          </a>
-          <a href="https://blog.naver.com/loopsign26" target="_blank" rel="noopener noreferrer">
-            <span>네이버 블로그<small>시공 사례 전체 보기</small></span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
+    <div class="wrap">
+      <div class="prep reveal">
+        <div class="prep__head">
+          <p class="section__no">BEFORE YOU CALL</p>
+          <h3>문의 전에 세 가지만 준비해 주세요</h3>
         </div>
+        <ol class="prep__list">
+          <li>
+            <span>01</span>
+            <b>매장 정면 사진 1장</b>
+            <p>간판이 들어갈 외벽과 건물이 함께 보이는 사진이면 충분합니다.</p>
+          </li>
+          <li>
+            <span>02</span>
+            <b>대략적인 가로 폭</b>
+            <p>설치 위치와 대략적인 가로 폭, 층수를 알려주세요.</p>
+          </li>
+          <li>
+            <span>03</span>
+            <b>희망 오픈·설치 일정</b>
+            <p>오픈일이나 설치를 원하는 시기를 알려주시면 일정을 맞춰 안내드립니다.</p>
+          </li>
+        </ol>
+        <p class="prep__note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M12 7.4V12l3.2 2"/></svg>
+          <span>제작 기간은 사양과 인허가, 현장 여건에 따라 달라집니다. 초도 전화 상담 때 희망 일정을 알려주시면 그에 맞춰 제작·시공 일정을 안내드립니다.</span>
+        </p>
       </div>
 
-      <div class="addr">
-        <b>Mail</b>
-        <a href="mailto:loopsign26@naver.com">loopsign26@naver.com</a>
-        <br><br>
-        <b>Hours</b>
-        24시간 영업 · 연중무휴 (네이버 플레이스 기준)
-        <br><br>
-        <b>Visit</b>
-        용인·수원·화성·동탄을 중심으로 서울·인천, 충청권 현장까지<br>
-        무료 방문 상담 (일정 예약 후 방문)
+      <div class="contact">
+        <div>
+          <p class="eyebrow">08 — CONTACT</p>
+          <h2 class="section__title" style="margin-top:12px">간판 상담,<br>전화 한 통이면 시작됩니다.</h2>
+          <a class="contact__phone" href="tel:+821059678398">010-5967-8398</a>
+          <p class="contact__meta">네이버 플레이스 대표번호 0507-1310-8398 · 24시간 영업, 연중무휴 · 전화 초도 상담 후 방문 일정 협의</p>
+
+          <div class="contact__links">
+            <a href="tel:+821059678398">
+              <span>전화 상담<small>010-5967-8398</small></span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 1a11 11 0 0 0 5 5l1-2 5 2v2c0 1-1 2-2 2A15 15 0 0 1 4 5Z"/></svg>
+            </a>
+            <a href="https://pf.kakao.com/_DRxmnX" target="_blank" rel="noopener noreferrer">
+              <span>카카오톡 채널<small>@루프사인 상담</small></span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4c-4.4 0-8 2.8-8 6.2 0 2.2 1.4 4.1 3.5 5.2L7 19l3.1-1.6c.6.1 1.2.2 1.9.2 4.4 0 8-2.8 8-6.2S16.4 4 12 4Z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/loopsign.studio/" target="_blank" rel="noopener noreferrer">
+              <span>인스타그램<small>@loopsign.studio</small></span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="17" cy="7" r="1"/></svg>
+            </a>
+            <a href="https://blog.naver.com/loopsign26" target="_blank" rel="noopener noreferrer">
+              <span>네이버 블로그<small>시공 사례 전체 보기</small></span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="addr">
+          <b>Mail</b>
+          <a href="mailto:loopsign26@naver.com">loopsign26@naver.com</a>
+          <br><br>
+          <b>Hours</b>
+          24시간 영업 · 연중무휴 (네이버 플레이스 기준)
+          <br><br>
+          <b>Visit</b>
+          수도권(서울·경기·인천)을 비롯한 전국 현장<br>
+          전화 초도 상담 후 일정을 협의해 방문 (지방 현장은 출장비 안내)
+        </div>
       </div>
     </div>
   </section>
@@ -875,7 +1088,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
   "image": "https://reashis1234.github.io/loopsign/assets/hero.jpg",
   "name": "루프사인",
   "alternateName": ["LoopSign", "루프사인 스튜디오"],
-  "description": "루프사인은 경기도 용인시에 기반을 둔 사인 디자인 스튜디오로, 로고·브랜딩 디자인부터 외부 간판, 돌출간판, 실내 사인, 로고월, 네온 사인, 현수막의 제작·시공까지 진행합니다. 부동산, 병원·치과, 필라테스, 카페·펍, 사무실 등 상업 공간의 간판을 주로 시공합니다.",
+  "description": "루프사인은 로고·브랜딩 디자인부터 외부 간판, 돌출간판, 실내 사인, 로고월, 네온 사인, 현수막의 제작·시공까지 진행하는 사인 디자인 스튜디오입니다. 수도권(서울·경기·인천)을 비롯한 전국 현장의 상담과 시공이 가능합니다. 부동산, 병원·치과, 필라테스, 카페·펍, 사무실 등 상업 공간의 간판을 주로 시공합니다.",
   "slogan": "브랜드와 공간을 연결하는 사인 디자인 스튜디오",
   "telephone": "+82-10-5967-8398",
   "email": "loopsign26@naver.com",
@@ -883,14 +1096,15 @@ html.js .reveal.is-in{opacity:1;transform:none}
   "currenciesAccepted": "KRW",
   "address": {
     "@type": "PostalAddress",
-    "addressLocality": "용인시",
     "addressRegion": "경기도",
     "addressCountry": "KR"
   },
   "areaServed": [
-    { "@type": "AdministrativeArea", "name": "경기도" },
+    { "@type": "AdministrativeArea", "name": "수도권" },
     { "@type": "City", "name": "서울특별시" },
-    { "@type": "City", "name": "인천광역시" }
+    { "@type": "AdministrativeArea", "name": "경기도" },
+    { "@type": "City", "name": "인천광역시" },
+    { "@type": "Country", "name": "대한민국" }
   ],
   "openingHoursSpecification": [
     {
@@ -972,7 +1186,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
       "name": "루프사인은 어느 지역까지 간판 시공을 하나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "경기도 용인시에 기반을 두고 수원·광교, 화성·동탄, 고양 일산 등 경기 지역과 서울(영등포·연희동), 충남 서산까지 시공한 사례가 있습니다. 방문 상담은 경기 전역과 서울·인천에서 가능합니다."
+        "text": "수도권(서울·경기·인천)을 비롯한 전국 현장의 상담과 시공이 가능합니다. 방문 상담 전 전화로 초도 상담을 진행한 뒤, 일정을 협의해 방문드립니다. 지방 현장의 경우 거리에 따라 출장비용이 발생할 수 있습니다."
       }
     },
     {
