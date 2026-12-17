@@ -8,8 +8,9 @@
 <meta name="author" content="루프사인">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#111112">
-<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="./assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="./assets/favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
 
 <!-- ============================================================
      배포 도메인: https://reashis1234.github.io/loopsign/
@@ -22,7 +23,7 @@
 <meta property="og:title" content="루프사인 | 간판 디자인·제작·시공 사인 스튜디오 (용인·수원·동탄)">
 <meta property="og:description" content="상담부터 디자인, 제작·시공까지 전 과정을 함께하며 브랜드의 첫인상을 완성합니다. 네이버 블로그에 기록한 실제 시공 사례로 확인하세요.">
 <meta property="og:image" content="https://reashis1234.github.io/loopsign/assets/hero.jpg">
-<meta property="og:image:alt" content="야간에 조명이 켜진 하나부동산 외부 간판">
+<meta property="og:image:alt" content="야간에 조명이 켜진 모모치과 외부 간판">
 <meta property="og:url" content="https://reashis1234.github.io/loopsign/">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
@@ -78,14 +79,7 @@ ul,ol{padding:0;list-style:none}
   height:64px;
 }
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-0.02em}
-.brand__mark{
-  width:22px;height:22px;border:2px solid var(--ink);border-radius:50%;
-  display:inline-block;position:relative;
-}
-.brand__mark::after{
-  content:"";position:absolute;inset:5px;border-radius:50%;background:var(--ink);
-}
-.brand__en{font-size:12px;font-weight:600;letter-spacing:.18em;color:var(--muted)}
+.brand__logo{display:block;height:44px;width:auto}
 .nav{display:flex;gap:26px;font-size:13.5px;color:var(--ink-soft)}
 .nav a{padding:6px 0;border-bottom:1px solid transparent;transition:border-color .2s,color .2s}
 .nav a:hover{border-bottom-color:var(--ink);color:var(--ink)}
@@ -128,15 +122,6 @@ ul,ol{padding:0;list-style:none}
   margin-top:12px;font-size:12.5px;color:var(--muted);display:flex;gap:8px;align-items:baseline;
 }
 .hero__media figcaption b{color:var(--ink);font-weight:600}
-.hero__facts{
-  display:flex;flex-wrap:wrap;gap:10px 28px;
-  margin-top:clamp(36px,5vw,56px);padding:18px 0 22px;border-top:1px solid var(--line);
-  font-size:13px;color:var(--ink-soft);
-}
-.hero__facts li{display:flex;align-items:center;gap:8px}
-.hero__facts li::before{
-  content:"";width:5px;height:5px;background:var(--accent);border-radius:50%;flex:none;
-}
 
 /* ---------- section basics ---------- */
 .section{padding:clamp(64px,8vw,116px) 0}
@@ -205,7 +190,7 @@ ul,ol{padding:0;list-style:none}
 .card__link span{font-size:13px}
 
 /* ---------- story ---------- */
-.stories{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,2.4vw,32px);margin-top:34px}
+.stories{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,2vw,28px);margin-top:34px}
 .story{position:relative;display:block;overflow:hidden;background:#000}
 .story img{width:100%;aspect-ratio:3/4;object-fit:cover;opacity:.92;transition:transform .55s cubic-bezier(.2,.7,.2,1),opacity .3s}
 .story:hover img{transform:scale(1.03);opacity:1}
@@ -297,8 +282,6 @@ html.js .reveal.is-in{opacity:1;transform:none}
   .section__head{grid-template-columns:1fr;gap:14px}
   .gallery{grid-template-columns:repeat(2,1fr)}
   .stories{grid-template-columns:repeat(2,1fr)}
-  .story:last-child{grid-column:1/-1}
-  .story:last-child img{aspect-ratio:16/9}
   .scope{grid-template-columns:repeat(2,1fr)}
   .process{grid-template-columns:repeat(2,1fr);gap:0 24px}
   .region{grid-template-columns:1fr;gap:30px}
@@ -310,7 +293,6 @@ html.js .reveal.is-in{opacity:1;transform:none}
   .hero__title{font-size:clamp(1.95rem,8.4vw,2.6rem)}
   .gallery{grid-template-columns:1fr}
   .stories{grid-template-columns:1fr}
-  .story:last-child img{aspect-ratio:3/4}
   .why{grid-template-columns:1fr}
   .why__item{padding:28px 0}
   .why__item:nth-child(even){padding-left:0;border-left:0}
@@ -319,6 +301,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
   .contact__links{grid-template-columns:1fr}
   .header-cta span{display:none}
   .header-cta{padding:9px 12px}
+  .brand__logo{height:36px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -332,9 +315,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
 <header class="site-header">
   <div class="wrap site-header__in">
     <a class="brand" href="#top" aria-label="루프사인 홈">
-      <span class="brand__mark" aria-hidden="true"></span>
-      <span>루프사인</span>
-      <span class="brand__en">LOOPSIGN</span>
+      <img class="brand__logo" src="./assets/logo.png" alt="루프사인 LOOP SIGN" width="600" height="237">
     </a>
     <nav class="nav" aria-label="주요 섹션">
       <a href="#why">왜 루프사인</a>
@@ -372,16 +353,10 @@ html.js .reveal.is-in{opacity:1;transform:none}
           </div>
         </div>
         <figure class="hero__media">
-          <img src="./assets/hero.jpg" alt="야간에 조명이 켜진 하나부동산 외부 간판 — 레드 프레임과 옐로우 판류 사인" width="936" height="1169" fetchpriority="high">
-          <figcaption><b>하나부동산</b> · 고양 일산동구 · 외부 사인</figcaption>
+          <img src="./assets/hero.jpg" alt="야간에 조명이 켜진 충남 서산 모모치과 외부 간판과 건물 외관" width="936" height="1170" fetchpriority="high">
+          <figcaption><b>모모치과</b> · 충남 서산 · 외부 사인</figcaption>
         </figure>
       </div>
-      <ul class="hero__facts">
-        <li>네이버 플레이스 기준 24시간 영업·연중무휴</li>
-        <li>무료 방문 상담</li>
-        <li>로고 디자인 → 간판 제작·시공 원스톱</li>
-        <li>용인 기반 · 경기 남부부터 충청권까지</li>
-      </ul>
     </div>
   </section>
 
@@ -638,6 +613,14 @@ html.js .reveal.is-in{opacity:1;transform:none}
       </div>
 
       <div class="stories">
+        <a class="story reveal" href="https://blog.naver.com/loopsign26/224517842550" target="_blank" rel="noopener noreferrer" aria-label="모모치과 돌출간판 리뉴얼 현장 스토리 — 네이버 블로그에서 보기 (새 창)">
+          <img src="./assets/story-momo-dental.jpg" alt="충남 서산 모모치과 건물 모서리를 따라 이어진 외부 간판" width="936" height="1248" loading="lazy">
+          <span class="story__caption">
+            <span class="story__tag">충남 서산</span>
+            <span class="story__title">15년 된 돌출간판, 프레임은 살리고 원단과 LED만 바꾼 이유</span>
+            <span class="story__more">현장 스토리 읽기 ↗</span>
+          </span>
+        </a>
         <a class="story reveal" href="https://blog.naver.com/loopsign26/224513836713" target="_blank" rel="noopener noreferrer" aria-label="수원 필라테스 간판 현장 스토리 — 네이버 블로그에서 보기 (새 창)">
           <img src="./assets/story-suwon-pilates.jpg" alt="수원 영통구 탄탄필라테스가 입점한 건물의 거리에서 본 외관" width="936" height="702" loading="lazy">
           <span class="story__caption">
@@ -845,15 +828,15 @@ html.js .reveal.is-in{opacity:1;transform:none}
       </div>
 
       <div class="addr">
-        <b>Studio</b>
-        경기도 용인시 처인구 금어로 46<br>
-        <a href="https://map.naver.com/p/entry/place/3611991554" target="_blank" rel="noopener noreferrer">네이버 지도에서 위치 보기 ↗</a>
-        <br><br>
         <b>Mail</b>
         <a href="mailto:loopsign26@naver.com">loopsign26@naver.com</a>
         <br><br>
         <b>Hours</b>
         24시간 영업 · 연중무휴 (네이버 플레이스 기준)
+        <br><br>
+        <b>Visit</b>
+        용인·수원·화성·동탄을 중심으로 서울·인천, 충청권 현장까지<br>
+        무료 방문 상담 (일정 예약 후 방문)
       </div>
     </div>
   </section>
@@ -866,12 +849,11 @@ html.js .reveal.is-in{opacity:1;transform:none}
       <div>
         <strong>루프사인 LoopSign</strong> — 사인 디자인 스튜디오<br>
         대표 안현수 · 사업자등록번호 142-13-02995<br>
-        경기도 용인시 처인구 금어로 46 · <a href="tel:+821059678398">010-5967-8398</a> · <a href="mailto:loopsign26@naver.com">loopsign26@naver.com</a>
+        <a href="tel:+821059678398">010-5967-8398</a> · <a href="mailto:loopsign26@naver.com">loopsign26@naver.com</a>
       </div>
       <div>
         <a href="https://blog.naver.com/loopsign26" target="_blank" rel="noopener noreferrer">블로그</a> ·
         <a href="https://www.instagram.com/loopsign.studio/" target="_blank" rel="noopener noreferrer">인스타그램</a> ·
-        <a href="https://map.naver.com/p/entry/place/3611991554" target="_blank" rel="noopener noreferrer">네이버 플레이스</a> ·
         <a href="https://pf.kakao.com/_DRxmnX" target="_blank" rel="noopener noreferrer">카카오톡 채널</a>
       </div>
     </div>
@@ -901,8 +883,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
   "currenciesAccepted": "KRW",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "금어로 46",
-    "addressLocality": "용인시 처인구",
+    "addressLocality": "용인시",
     "addressRegion": "경기도",
     "addressCountry": "KR"
   },
@@ -938,7 +919,6 @@ html.js .reveal.is-in{opacity:1;transform:none}
   "sameAs": [
     "https://blog.naver.com/loopsign26",
     "https://www.instagram.com/loopsign.studio/",
-    "https://map.naver.com/p/entry/place/3611991554",
     "https://pf.kakao.com/_DRxmnX"
   ],
   "knowsAbout": [
@@ -1025,6 +1005,14 @@ html.js .reveal.is-in{opacity:1;transform:none}
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "네이버 플레이스에 24시간 영업·연중무휴로 안내되어 있습니다. 전화 010-5967-8398 또는 카카오톡 채널로 상시 문의할 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "사이트의 사진은 실제 시공 사진인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "모두 루프사인이 시공한 현장의 사진이며, 원본은 루프사인 네이버 블로그(blog.naver.com/loopsign26)에 실측·시안·시공 과정과 함께 게시되어 있습니다. 각 사진을 누르면 해당 글로 이동합니다."
       }
     }
   ]

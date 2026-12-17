@@ -5,7 +5,7 @@
 
 | 사이트 파일 | 사용 위치 | 포스팅 제목 | 포스팅 URL | 포스팅 내 사진 순번 |
 |---|---|---|---|---|
-| `assets/hero.jpg` | 히어로 이미지 | [루프사인ㅣ부동산 간판 디자인 🏠] 정면과 측면에서 눈에 띄는 ✨ 하나부동산 외부사인 | https://blog.naver.com/loopsign26/224510100628 | 9번째 |
+| `assets/hero.jpg` | 히어로 이미지 | [♾️ 루프사인 스토리] 충남 서산 치과 간판 | https://blog.naver.com/loopsign26/224517842550 | 16번째 (야간 점등) |
 | `assets/work-tantan-pilates.jpg` | 포트폴리오 카드 | [루프사인ㅣ필라테스 간판 디자인🧘] 5층 위치까지 한눈에 보이는 탄탄필라테스 외부사인 | https://blog.naver.com/loopsign26/224512296475 | 2번째 |
 | `assets/work-gwanggyo-realestate.jpg` | 포트폴리오 카드 | [루프사인ㅣ예쁜 부동산 간판 디자인] 컨셉을 확실하게! 특이한 🚇 부동산 광교간판 | https://blog.naver.com/loopsign26/224497493128 | 4번째 |
 | `assets/work-hana-realestate.jpg` | 포트폴리오 카드 | [루프사인ㅣ부동산 간판 디자인 🏠] 정면과 측면에서 눈에 띄는 ✨ 하나부동산 외부사인 | https://blog.naver.com/loopsign26/224510100628 | 4번째 |
@@ -18,9 +18,10 @@
 | `assets/work-mg-billiard.jpg` | 포트폴리오 카드 | [루프사인ㅣ당구장 간판 디자인 🎱] 멀리서도 업종이 보이는 ✨ MG당구장 외부 간판 | https://blog.naver.com/loopsign26/224503968636 | 4번째 |
 | `assets/work-yeonhui-wayfinding.jpg` | 포트폴리오 카드 | [루프사인ㅣ건물 층별 안내사인 🪧] 골목 안 매장 위치를 알려주는 연희동 웨이파인딩 사인 📍 | https://blog.naver.com/loopsign26/224508241999 | 3번째 |
 | `assets/work-maratang-flex.jpg` | 포트폴리오 카드 | [루프사인ㅣ예쁜 마라탕 간판 디자인] 재활용 가능한 조명용플렉스 화면교체 🌶️마라탕 재활용 간판 | https://blog.naver.com/loopsign26/224497840915 | 4번째 |
-| `assets/story-suwon-pilates.jpg` | 현장 스토리 1 | [♾️ 루프사인 스토리] 수원 필라테스 간판 | https://blog.naver.com/loopsign26/224513836713 | 17번째 |
-| `assets/story-ilsan-realestate.jpg` | 현장 스토리 2 | [♾️ 루프사인 스토리] 일산 부동산 외부간판 | https://blog.naver.com/loopsign26/224511477864 | 11번째 |
-| `assets/story-yeongdeungpo-office.jpg` | 현장 스토리 3 | [♾️ 루프사인 스토리] 영등포 사무실 파사드 스텐사인 | https://blog.naver.com/loopsign26/224505202585 | 7번째 |
+| `assets/story-momo-dental.jpg` | 현장 스토리 1 | [♾️ 루프사인 스토리] 충남 서산 치과 간판 | https://blog.naver.com/loopsign26/224517842550 | 14번째 |
+| `assets/story-suwon-pilates.jpg` | 현장 스토리 2 | [♾️ 루프사인 스토리] 수원 필라테스 간판 | https://blog.naver.com/loopsign26/224513836713 | 17번째 |
+| `assets/story-ilsan-realestate.jpg` | 현장 스토리 3 | [♾️ 루프사인 스토리] 일산 부동산 외부간판 | https://blog.naver.com/loopsign26/224511477864 | 11번째 |
+| `assets/story-yeongdeungpo-office.jpg` | 현장 스토리 4 | [♾️ 루프사인 스토리] 영등포 사무실 파사드 스텐사인 | https://blog.naver.com/loopsign26/224505202585 | 7번째 |
 
 ## 참고
 
@@ -32,8 +33,8 @@
 
 - 상호: 루프사인 (LoopSign) / 대표: 안현수
 - 사업자등록번호: 142-13-02995 (블로그 사업자정보)
-- 주소: 경기도 용인시 처인구 금어로 46 (블로그 사업자정보)
 - 전화: 010-5967-8398 (블로그·플레이스) / 0507-1310-8398 (네이버 플레이스)
 - 이메일: loopsign26@naver.com
 - 영업시간: 24시간 영업·연중무휴 (네이버 플레이스, place id 3611991554)
+- 사업장 상세 주소는 사이트에 게시하지 않음(지역 단위 표기만 사용)
 - 채널: 블로그 blog.naver.com/loopsign26 · 인스타 instagram.com/loopsign.studio · 카카오채널 pf.kakao.com/_DRxmnX

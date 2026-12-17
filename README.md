@@ -9,10 +9,12 @@ loopsign-landing/
 ├─ sitemap.xml     # 단일 URL 사이트맵
 ├─ SOURCES.md      # 사진 출처표 (사진 ↔ 블로그 글 1:1)
 └─ assets/
-   ├─ hero.jpg                 # 히어로 (하나부동산 야간 사인)
+   ├─ hero.jpg                 # 히어로 (충남 서산 모모치과 야간 점등)
    ├─ work-*.jpg (12장)        # 포트폴리오 카드
-   ├─ story-*.jpg (3장)        # 현장 스토리 카드
-   └─ favicon.svg              # 임시 파비콘 (실제 로고로 교체 가능)
+   ├─ story-*.jpg (4장)        # 현장 스토리 카드 (모모치과 포함)
+   ├─ logo.png                 # 실제 루프사인 로고 (헤더용, 투명 배경)
+   ├─ favicon-32.png / favicon-48.png   # 파비콘 (로고의 무한대 심볼)
+   └─ apple-touch-icon.png     # iOS 홈 화면 아이콘 (180×180)
 ```
 
 ## 배포 방법
@@ -30,7 +32,9 @@ GitHub Pages 로 배포되어 있습니다: **https://reashis1234.github.io/loop
 
 ## 확인이 끝난 항목 (2026-12-17 기준)
 
-- 포트폴리오 카드 12개 + 현장 스토리 3개: 사진 1장 ↔ 블로그 글 1개로 정확히 대응, 모든 링크 `target="_blank" rel="noopener noreferrer"`.
+- 포트폴리오 카드 12개 + 현장 스토리 4개: 사진 1장 ↔ 블로그 글 1개로 정확히 대응, 모든 링크 `target="_blank" rel="noopener noreferrer"`.
+- 헤더 로고·파비콘은 실제 루프사인 로고 이미지에서 제작(투명 PNG).
+- 사업장 상세 주소는 사이트에 표기하지 않음(문의·푸터·JSON-LD 모두 지역 단위까지만).
 - 블로그 글 15개 URL 응답 200 확인.
 - JSON-LD 2종(LocalBusiness/ProfessionalService, FAQPage) 파싱 정상.
 - 데스크톱 1440px / 모바일 390px 렌더 확인, 이미지 누락·콘솔 오류 없음.
@@ -38,6 +42,5 @@ GitHub Pages 로 배포되어 있습니다: **https://reashis1234.github.io/loop
 ## 문의 정보 (사이트에 반영된 값)
 
 - 상호 루프사인 / 대표 안현수 / 사업자등록번호 142-13-02995
-- 경기도 용인시 처인구 금어로 46
 - 010-5967-8398 (블로그·플레이스) · 0507-1310-8398 (네이버 플레이스)
 - loopsign26@naver.com · 24시간 영업·연중무휴 (네이버 플레이스)
