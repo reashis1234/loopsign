@@ -1,0 +1,32 @@
+# 루프사인 — robots.txt
+# 배포 도메인: https://reashis1234.github.io/loopsign/ (GitHub Pages)
+
+User-agent: *
+Allow: /
+
+# AI 검색·생성 엔진 (GEO) — 인용을 허용합니다.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://reashis1234.github.io/loopsign/sitemap.xml
