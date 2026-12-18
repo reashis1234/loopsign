@@ -5,19 +5,19 @@
 
 | 사이트 파일 | 사용 위치 | 포스팅 제목 | 포스팅 URL | 포스팅 내 사진 순번 |
 |---|---|---|---|---|
-| `assets/hero.jpg` | 히어로 이미지 | [♾️ 루프사인 스토리] 충남 서산 치과 간판 | https://blog.naver.com/loopsign26/224517842550 | 16번째 (야간 점등) |
-| `assets/work-tantan-pilates.jpg` | 포트폴리오 카드 | [루프사인ㅣ필라테스 간판 디자인🧘] 5층 위치까지 한눈에 보이는 탄탄필라테스 외부사인 | https://blog.naver.com/loopsign26/224512296475 | 2번째 |
+| `assets/hero.jpg` | 히어로 슬라이드 1 | [♾️ 루프사인 스토리] 충남 서산 치과 간판 | https://blog.naver.com/loopsign26/224517842550 | 16번째 (야간 점등) |
+| `assets/work-tantan-pilates.jpg` | 포트폴리오 카드 · 히어로 슬라이드 3 | [루프사인ㅣ필라테스 간판 디자인🧘] 5층 위치까지 한눈에 보이는 탄탄필라테스 외부사인 | https://blog.naver.com/loopsign26/224512296475 | 2번째 |
 | `assets/work-gwanggyo-realestate.jpg` | 포트폴리오 카드 | [루프사인ㅣ예쁜 부동산 간판 디자인] 컨셉을 확실하게! 특이한 🚇 부동산 광교간판 | https://blog.naver.com/loopsign26/224497493128 | 4번째 |
-| `assets/work-hana-realestate.jpg` | 포트폴리오 카드 | [루프사인ㅣ부동산 간판 디자인 🏠] 정면과 측면에서 눈에 띄는 ✨ 하나부동산 외부사인 | https://blog.naver.com/loopsign26/224510100628 | 4번째 |
+| `assets/work-hana-realestate.jpg` | 포트폴리오 카드 · 히어로 슬라이드 2 | [루프사인ㅣ부동산 간판 디자인 🏠] 정면과 측면에서 눈에 띄는 ✨ 하나부동산 외부사인 | https://blog.naver.com/loopsign26/224510100628 | 4번째 |
 | `assets/work-momo-dental-out.jpg` | 포트폴리오 카드 | [루프사인ㅣ치과 외부간판🦷] 편안함과 신뢰를 담은 모모치과 치과간판 | https://blog.naver.com/loopsign26/224516246194 | 4번째 |
 | `assets/work-momo-dental-in.jpg` | 포트폴리오 카드 | [루프사인ㅣ치과 내부사인🦷] 기존 인테리어에 어우러진 🌿 모모치과 실내 사인 리뉴얼 | https://blog.naver.com/loopsign26/224520582437 | 6번째 |
 | `assets/work-crazyduck-pub.jpg` | 포트폴리오 카드 | [루프사인ㅣ예쁜 펍 간판 디자인] 멀리서도 한눈에 보이는 🎯수원 인계동 다트펍 간판 | https://blog.naver.com/loopsign26/224494260781 | 7번째 |
 | `assets/work-hl-company.jpg` | 포트폴리오 카드 | [루프사인ㅣ사무실 실내간판 ✨] 스텐 스카시로 완성한 HL COMPANY 로고월 🧡 | https://blog.naver.com/loopsign26/224505180977 | 3번째 |
-| `assets/work-azwell-office.jpg` | 포트폴리오 카드 | [루프사인ㅣ사무실 실내사인 🏢] 증축·리뉴얼 공간을 연결한 ✨ AZWELL 오피스 사인 | https://blog.naver.com/loopsign26/224507640010 | 3번째 |
+| `assets/work-azwell-office.jpg` | 포트폴리오 카드 · 히어로 슬라이드 5 | [루프사인ㅣ사무실 실내사인 🏢] 증축·리뉴얼 공간을 연결한 ✨ AZWELL 오피스 사인 | https://blog.naver.com/loopsign26/224507640010 | 3번째 |
 | `assets/work-sogeting-neon.jpg` | 포트폴리오 카드 | [루프사인ㅣ실내 네온사인 제작 사례 💡] 첫 만남의 설렘을 공간에 담은 ✨ 소개팅상점 유리네온 | https://blog.naver.com/loopsign26/224502604651 | 6번째 |
 | `assets/work-mg-billiard.jpg` | 포트폴리오 카드 | [루프사인ㅣ당구장 간판 디자인 🎱] 멀리서도 업종이 보이는 ✨ MG당구장 외부 간판 | https://blog.naver.com/loopsign26/224503968636 | 4번째 |
 | `assets/work-yeonhui-wayfinding.jpg` | 포트폴리오 카드 | [루프사인ㅣ건물 층별 안내사인 🪧] 골목 안 매장 위치를 알려주는 연희동 웨이파인딩 사인 📍 | https://blog.naver.com/loopsign26/224508241999 | 3번째 |
-| `assets/work-maratang-flex.jpg` | 포트폴리오 카드 | [루프사인ㅣ예쁜 마라탕 간판 디자인] 재활용 가능한 조명용플렉스 화면교체 🌶️마라탕 재활용 간판 | https://blog.naver.com/loopsign26/224497840915 | 4번째 |
+| `assets/work-maratang-flex.jpg` | 포트폴리오 카드 · 히어로 슬라이드 4 | [루프사인ㅣ예쁜 마라탕 간판 디자인] 재활용 가능한 조명용플렉스 화면교체 🌶️마라탕 재활용 간판 | https://blog.naver.com/loopsign26/224497840915 | 4번째 |
 | `assets/story-momo-dental.jpg` | 현장 스토리 1 | [♾️ 루프사인 스토리] 충남 서산 치과 간판 | https://blog.naver.com/loopsign26/224517842550 | 14번째 |
 | `assets/story-suwon-pilates.jpg` | 현장 스토리 2 | [♾️ 루프사인 스토리] 수원 필라테스 간판 | https://blog.naver.com/loopsign26/224513836713 | 17번째 |
 | `assets/story-ilsan-realestate.jpg` | 현장 스토리 3 | [♾️ 루프사인 스토리] 일산 부동산 외부간판 | https://blog.naver.com/loopsign26/224511477864 | 11번째 |

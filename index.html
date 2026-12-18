@@ -117,14 +117,48 @@ ul,ol{padding:0;list-style:none}
 .btn--ghost:hover{border-color:var(--ink)}
 .btn svg{width:16px;height:16px;flex:none}
 .hero__media{position:relative}
-.hero__media img{
-  width:100%;aspect-ratio:4/5;object-fit:cover;
-  filter:saturate(.96);
+.hero__stage{position:relative;overflow:hidden;aspect-ratio:4/5;background:var(--paper-2)}
+.hero__slide{
+  position:absolute;inset:0;width:100%;height:100%;max-width:none;
+  aspect-ratio:auto;object-fit:cover;filter:saturate(.96);
+  opacity:0;transition:opacity .9s ease;pointer-events:none;
 }
-.hero__media figcaption{
-  margin-top:12px;font-size:12.5px;color:var(--muted);display:flex;gap:8px;align-items:baseline;
+.hero__slide.is-active{opacity:1}
+.hero__count{
+  position:absolute;right:12px;top:12px;z-index:2;
+  padding:5px 9px;background:rgba(17,17,18,.62);color:var(--white);
+  font-size:10.5px;font-weight:600;letter-spacing:.14em;line-height:1.4;
+  font-variant-numeric:tabular-nums;
+  backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
 }
-.hero__media figcaption b{color:var(--ink);font-weight:600}
+.hero__arrow{
+  position:absolute;top:50%;transform:translateY(-50%);z-index:2;
+  display:grid;place-items:center;width:38px;height:38px;padding:0;
+  border:1px solid rgba(17,17,18,.12);border-radius:999px;
+  background:rgba(255,253,249,.86);color:var(--ink);cursor:pointer;
+  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  transition:background .2s,color .2s,border-color .2s;
+}
+.hero__arrow:hover{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.hero__arrow svg{width:16px;height:16px}
+.hero__arrow--prev{left:12px}
+.hero__arrow--next{right:12px}
+.hero__bar{
+  margin-top:12px;display:flex;align-items:center;justify-content:space-between;
+  gap:8px 16px;flex-wrap:wrap;
+}
+.hero__caption{
+  display:block;font-size:12.5px;line-height:1.72;color:var(--muted);min-height:1.72em;
+}
+.hero__caption b{color:var(--ink);font-weight:600}
+.hero__dots{display:flex;align-items:center;gap:7px}
+.hero__dot{
+  position:relative;width:7px;height:7px;padding:0;border:0;border-radius:999px;
+  background:#c9c2b7;cursor:pointer;transition:background .25s,width .25s;
+}
+.hero__dot::before{content:"";position:absolute;inset:-10px -5px}
+.hero__dot:hover{background:var(--ink-soft)}
+.hero__dot.is-active{width:22px;background:var(--accent)}
 
 /* ---------- section basics ---------- */
 .section{padding:clamp(64px,8vw,116px) 0}
@@ -383,7 +417,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
 @media (max-width:1024px){
   .hero__grid{grid-template-columns:1fr}
   .hero__media{order:-1}
-  .hero__media img{aspect-ratio:16/11}
+  .hero__stage{aspect-ratio:16/11}
   .section__head{grid-template-columns:1fr;gap:14px}
   .gallery{grid-template-columns:repeat(2,1fr)}
   .stories{grid-template-columns:repeat(2,1fr)}
@@ -402,6 +436,10 @@ html.js .reveal.is-in{opacity:1;transform:none}
   .nav{display:none}
   .site-header__in{height:58px}
   .hero__title{font-size:clamp(1.95rem,8.4vw,2.6rem)}
+  .hero__arrow{width:34px;height:34px}
+  .hero__arrow--prev{left:8px}
+  .hero__arrow--next{right:8px}
+  .hero__count{right:8px;top:8px}
   .gallery{grid-template-columns:1fr}
   .stories{grid-template-columns:1fr}
   .why{grid-template-columns:1fr}
@@ -419,7 +457,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   html.js .reveal{opacity:1;transform:none;transition:none}
-  .card__media img,.story img{transition:none}
+  .card__media img,.story img,.hero__slide{transition:none}
 }
 </style>
 </head>
@@ -467,9 +505,31 @@ html.js .reveal.is-in{opacity:1;transform:none}
             <a class="btn btn--ghost" href="#works">시공 사례 보기</a>
           </div>
         </div>
-        <figure class="hero__media">
-          <img src="./assets/hero.jpg" alt="야간에 조명이 켜진 충남 서산 모모치과 외부 간판과 건물 외관" width="936" height="1170" fetchpriority="high">
-          <figcaption><b>모모치과</b> · 충남 서산 · 외부 사인</figcaption>
+        <figure class="hero__media" role="group" aria-roledescription="carousel" aria-label="루프사인 대표 시공 사례" data-hero-slider>
+          <div class="hero__stage">
+            <img class="hero__slide is-active" src="./assets/hero.jpg" alt="야간에 조명이 켜진 충남 서산 모모치과 외부 간판과 건물 외관" width="936" height="1170" fetchpriority="high" data-name="모모치과" data-meta="충남 서산 · 병원·치과 외부 간판">
+            <img class="hero__slide" src="./assets/work-hana-realestate.jpg" alt="고양 일산동구 하나부동산 건물의 정면 사인과 모서리 세로형 프레임" width="936" height="1169" loading="lazy" decoding="async" data-name="하나부동산" data-meta="고양 일산 · 부동산 외부 간판">
+            <img class="hero__slide" src="./assets/work-tantan-pilates.jpg" alt="수원 영통구 건물 외벽에 설치된 1:1 탄탄필라테스 5층 채널문자 간판" width="936" height="1169" loading="lazy" decoding="async" data-name="탄탄필라테스" data-meta="수원 영통구 · 필라테스 외부 간판">
+            <img class="hero__slide" src="./assets/work-maratang-flex.jpg" alt="찐하오마라탕 매장 앞 기존 프레임에 새 화면을 교체한 조명 플렉스 간판" width="936" height="1169" loading="lazy" decoding="async" data-name="찐하오마라탕" data-meta="용인 · 식당 플렉스 간판">
+            <img class="hero__slide" src="./assets/work-azwell-office.jpg" alt="AZWELL TABLE CAFE &amp; DINING 후광조명 로고월이 있는 사내 카페 벽면" width="936" height="1170" loading="lazy" decoding="async" data-name="AZWELL" data-meta="오피스 · 실내 후광 로고월">
+            <span class="hero__count"><span data-hero-current>1</span> / 5</span>
+            <button type="button" class="hero__arrow hero__arrow--prev" data-hero-prev aria-label="이전 시공 사례 보기">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg>
+            </button>
+            <button type="button" class="hero__arrow hero__arrow--next" data-hero-next aria-label="다음 시공 사례 보기">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg>
+            </button>
+          </div>
+          <figcaption class="hero__bar">
+            <span class="hero__caption" data-hero-caption><b>모모치과</b> · 충남 서산 · 병원·치과 외부 간판</span>
+            <div class="hero__dots" role="group" aria-label="대표 시공 사례 선택">
+              <button type="button" class="hero__dot is-active" data-hero-dot aria-label="1번째 사진: 모모치과" aria-current="true"></button>
+              <button type="button" class="hero__dot" data-hero-dot aria-label="2번째 사진: 하나부동산"></button>
+              <button type="button" class="hero__dot" data-hero-dot aria-label="3번째 사진: 탄탄필라테스"></button>
+              <button type="button" class="hero__dot" data-hero-dot aria-label="4번째 사진: 찐하오마라탕"></button>
+              <button type="button" class="hero__dot" data-hero-dot aria-label="5번째 사진: AZWELL"></button>
+            </div>
+          </figcaption>
         </figure>
       </div>
     </div>
@@ -1391,6 +1451,95 @@ html.js .reveal.is-in{opacity:1;transform:none}
     });
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
   targets.forEach(function (el) { io.observe(el); });
+})();
+</script>
+
+<script>
+(function () {
+  // 히어로 대표 시공 사례 슬라이드
+  var root = document.querySelector('[data-hero-slider]');
+  if (!root) return;
+  var slides = Array.prototype.slice.call(root.querySelectorAll('.hero__slide'));
+  var dots = Array.prototype.slice.call(root.querySelectorAll('[data-hero-dot]'));
+  var caption = root.querySelector('[data-hero-caption]');
+  var current = root.querySelector('[data-hero-current]');
+  var prev = root.querySelector('[data-hero-prev]');
+  var next = root.querySelector('[data-hero-next]');
+  var INTERVAL = 4500;
+  var index = 0, timer = null, paused = false;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (slides.length < 2) return;
+
+  function render(n) {
+    index = (n + slides.length) % slides.length;
+    slides.forEach(function (slide, i) {
+      slide.classList.toggle('is-active', i === index);
+    });
+    dots.forEach(function (dot, i) {
+      dot.classList.toggle('is-active', i === index);
+      if (i === index) { dot.setAttribute('aria-current', 'true'); }
+      else { dot.removeAttribute('aria-current'); }
+    });
+    var slide = slides[index];
+    while (caption.firstChild) caption.removeChild(caption.firstChild);
+    var name = document.createElement('b');
+    name.textContent = slide.getAttribute('data-name') || '';
+    caption.appendChild(name);
+    caption.appendChild(document.createTextNode(' · ' + (slide.getAttribute('data-meta') || '')));
+    if (current) current.textContent = String(index + 1);
+  }
+
+  function stop() {
+    if (timer) { clearInterval(timer); timer = null; }
+  }
+  function start() {
+    stop();
+    if (reduce || paused || document.hidden) return;
+    timer = setInterval(function () {
+      if (!paused && !document.hidden) render(index + 1);
+    }, INTERVAL);
+  }
+  function go(n) { render(n); start(); }
+  function pause() { paused = true; stop(); }
+  function resume() { paused = false; start(); }
+
+  root.addEventListener('mouseenter', pause);
+  root.addEventListener('mouseleave', resume);
+  root.addEventListener('focusin', function (e) {
+    try { if (e.target.matches(':focus-visible')) pause(); } catch (err) { pause(); }
+  });
+  root.addEventListener('focusout', function (e) {
+    if (!root.contains(e.relatedTarget)) resume();
+  });
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) stop(); else start();
+  });
+  if (prev) prev.addEventListener('click', function () { go(index - 1); });
+  if (next) next.addEventListener('click', function () { go(index + 1); });
+  dots.forEach(function (dot, i) {
+    dot.addEventListener('click', function () { go(i); });
+  });
+  root.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(index - 1); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); go(index + 1); }
+  });
+
+  // 모바일 좌우 스와이프
+  var touchX = null, touchY = null;
+  root.addEventListener('touchstart', function (e) {
+    if (e.touches.length !== 1) return;
+    touchX = e.touches[0].clientX; touchY = e.touches[0].clientY;
+  }, { passive: true });
+  root.addEventListener('touchend', function (e) {
+    if (touchX === null) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    var dy = e.changedTouches[0].clientY - touchY;
+    touchX = touchY = null;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) go(dx < 0 ? index + 1 : index - 1);
+  }, { passive: true });
+
+  render(0);
+  start();
 })();
 </script>
 </body>
