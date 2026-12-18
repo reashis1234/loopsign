@@ -1468,7 +1468,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
   var prev = root.querySelector('[data-hero-prev]');
   var next = root.querySelector('[data-hero-next]');
   var INTERVAL = 4500;
-  var index = 0, timer = null, paused = false;
+  var index = 0, timer = null, hovering = false, focusPaused = false;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (slides.length < 2) return;
 
@@ -1496,22 +1496,21 @@ html.js .reveal.is-in{opacity:1;transform:none}
   }
   function start() {
     stop();
-    if (reduce || paused || document.hidden) return;
+    if (reduce || hovering || focusPaused || document.hidden) return;
     timer = setInterval(function () {
-      if (!paused && !document.hidden) render(index + 1);
+      if (!hovering && !focusPaused && !document.hidden) render(index + 1);
     }, INTERVAL);
   }
   function go(n) { render(n); start(); }
-  function pause() { paused = true; stop(); }
-  function resume() { paused = false; start(); }
 
-  root.addEventListener('mouseenter', pause);
-  root.addEventListener('mouseleave', resume);
+  root.addEventListener('mouseenter', function () { hovering = true; stop(); });
+  root.addEventListener('mouseleave', function () { hovering = false; start(); });
   root.addEventListener('focusin', function (e) {
-    try { if (e.target.matches(':focus-visible')) pause(); } catch (err) { pause(); }
+    try { if (e.target.matches(':focus-visible')) { focusPaused = true; stop(); } }
+    catch (err) { focusPaused = true; stop(); }
   });
   root.addEventListener('focusout', function (e) {
-    if (!root.contains(e.relatedTarget)) resume();
+    if (!root.contains(e.relatedTarget)) { focusPaused = false; start(); }
   });
   document.addEventListener('visibilitychange', function () {
     if (document.hidden) stop(); else start();
