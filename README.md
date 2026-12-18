@@ -49,7 +49,8 @@ loopsign-landing/
 - 헤더 로고·파비콘은 실제 루프사인 로고 이미지에서 제작(투명 PNG).
 - 사업장 상세 주소·‘용인 기반’ 표현은 사이트에서 삭제(문의·푸터·JSON-LD 모두 지역 범위만 표기).
 - 블로그 글 15개 URL 응답 200 확인.
-- JSON-LD 2종(LocalBusiness/ProfessionalService, FAQPage) 파싱 정상, FAQ 8문항.
+- JSON-LD 2종(LocalBusiness/ProfessionalService, FAQPage) 파싱 정상, FAQ 8문항. FAQ 5번 문항은 `병·의원 간판도 제작하나요?`(JSON-LD FAQPage 동일).
+- 섹션 구분선 정리: FAQ 상단 이중선 제거(`.faq`의 `border-top` 삭제 → `.section__head`의 `border-bottom` 1줄만 유지), 01~09 전 섹션 테두리 충돌 점검.
 - 데스크톱 1440px / 모바일 390px 렌더 확인, 이미지 누락·콘솔 오류 없음.
 
 ## 문의 정보 (사이트에 반영된 값)
