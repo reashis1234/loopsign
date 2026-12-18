@@ -30,14 +30,21 @@
 | `assets/craft-halo.jpg` | 소재와 마감 — 후광 채널·로고월 | [루프사인ㅣ사무실 실내사인 🏢] AZWELL 오피스 사인 | https://blog.naver.com/loopsign26/224507640010 | 2번째 |
 | `assets/craft-acrylic.jpg` | 소재와 마감 — 아크릴 스카시 | [루프사인ㅣ치과 내부사인🦷] 모모치과 실내 사인 리뉴얼 | https://blog.naver.com/loopsign26/224520582437 | 5번째 |
 | `assets/craft-neon.jpg` | 소재와 마감 — 유리네온 | [루프사인ㅣ실내 네온사인 제작 사례 💡] 소개팅상점 유리네온 | https://blog.naver.com/loopsign26/224502604651 | 5번째 |
+| `assets/branding-juon-clinic.jpg` | 포트폴리오 카드 (브랜딩·로고) | [루프사인ㅣ한의원 로고 디자인] 해와 산을 담은☀️ 주온한의원 브랜딩 | https://blog.naver.com/loopsign26/224517621815 | 5번째 (외부 파사드 후광조명 적용 시안) |
+| `assets/branding-flora-flower-shop.jpg` | 포트폴리오 카드 (브랜딩·로고) | [루프사인ㅣ꽃집 로고 디자인] 꽃과 이름이 하나의 선으로 이어지는 FLORA 브랜딩 | https://blog.naver.com/loopsign26/224514269024 | 5번째 (매장 정면·돌출간판 적용 시안) |
+| `assets/branding-guardian-animal-hospital.jpg` | 포트폴리오 카드 (브랜딩·로고) | [루프사인ㅣ동물병원 로고 디자인] 반려동물을 지키는 마음을 담은 가디언 동물병원 | https://blog.naver.com/loopsign26/224359302781 | 4번째 (돌출간판 적용 시안) |
+| `assets/branding-soyool-psychiatry.jpg` | 포트폴리오 카드 (브랜딩·로고) | [루프사인ㅣ정신건강의학과 로고 디자인 제안] 대화와 회복의 의미를 담은 ✨ 레터링 로고 디자인 | https://blog.naver.com/loopsign26/224384601833 | 3번째 (로고 배리에이션 보드) |
+| `assets/branding-momo-dental.jpg` | 포트폴리오 카드 (브랜딩·로고) | [루프사인ㅣ치과 로고 디자인] 치아와 새싹을 하나의 선으로 연결한 모모치과 브랜딩 | https://blog.naver.com/loopsign26/224426257223 | 3번째 (로고 배리에이션 보드) |
+| `assets/branding-daejin-construction.jpg` | 포트폴리오 카드 (브랜딩·로고) | [루프사인ㅣ건설회사 로고 디자인] 신뢰와 성장을 연결한 대진건설 브랜딩 ✨ | https://blog.naver.com/loopsign26/224507622704 | 4번째 (사옥 배너 적용 목업) |
 
 > `compare-*` 4장은 각 블로그 글의 ‘Design Simulation / Actual Installation’ 합성 이미지(966×1208)에서 가운데 라벨 띠를 기준으로 상·하단을 분리해 16:9(1200×675)로 잘라 썼습니다. 위쪽이 시안, 아래쪽이 실제 시공 사진입니다.
+> `branding-*` 6장은 각 글 본문 이미지(966×1208 또는 966×1228 PNG)를 936px 폭으로 줄여 JPEG(품질 86)으로 저장했습니다. 이 중 소울정신건강의학과 로고는 글에 ‘프로젝트 진행 과정에서 제작한 제안 시안’으로 명시되어 있습니다.
 
 ## 참고
 
-- 포스팅 내 사진 순번은 해당 글의 본문에 실린 순서(0부터)입니다.
+- 포스팅 내 사진 순번은 해당 글의 본문에 실린 이미지 순서(표지 이미지 포함, 1번째부터)입니다.
 - 원본 이미지 주소(mblogthumb/blogfiles.pstatic.net)는 네이버 핫링크 차단을 피하기 위해 내려받아 `assets/`에 저장했습니다.
-- 이미지는 936px 폭 원본을 최대 1200px로 조정하고 JPEG(품질 84)로 최적화했습니다.
+- 이미지는 936px 폭 원본을 최대 1200px로 조정하고 JPEG(품질 84)로 최적화했습니다. 브랜딩 이미지는 936px 폭 JPEG(품질 86)입니다.
 
 ## 확인한 업체 정보
 

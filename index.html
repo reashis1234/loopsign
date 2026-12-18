@@ -177,6 +177,14 @@ ul,ol{padding:0;list-style:none}
 .compare__case figcaption a:hover{border-bottom-color:var(--accent);color:var(--accent)}
 
 /* ---------- gallery ---------- */
+.branding-note{
+  display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 20px;
+  margin-top:28px;padding:20px 24px;
+  background:var(--white);border:1px solid var(--line);border-left:3px solid var(--accent);
+}
+.branding-note strong{font-size:15.5px;font-weight:750;letter-spacing:-0.02em;color:var(--ink)}
+.branding-note span{flex:1 1 420px;min-width:0;font-size:13.8px;color:var(--ink-soft)}
+.branding-note b{color:var(--ink);font-weight:650}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 34px}
 .chip{
   border:1px solid var(--line);background:transparent;color:var(--ink-soft);
@@ -434,7 +442,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
           <p class="eyebrow">Sign Design Studio</p>
           <h1 class="hero__title">브랜드의 첫인상은<br><em>간판</em>에서 완성됩니다</h1>
           <p class="hero__lead">
-            루프사인은 상담부터 디자인, 제작·시공까지 전 과정을 함께하는 사인 디자인 스튜디오입니다.
+            루프사인은 로고·브랜딩 디자인부터 간판 제작·시공까지 전 과정을 함께하는 사인 디자인 스튜디오입니다.
             업종과 입지, 예산을 먼저 확인하고 그 공간에 맞는 간판을 제안합니다.
           </p>
           <div class="hero__actions">
@@ -545,12 +553,18 @@ html.js .reveal.is-in{opacity:1;transform:none}
           <h2 class="section__title">시공 사례</h2>
         </div>
         <p class="section__desc">
-          사진을 누르면 그 현장의 시공 과정을 담은 네이버 블로그 글로 이동합니다. 모든 사진은 루프사인이 직접 시공한 현장의 기록입니다.
+          로고·브랜딩 디자인부터 외부 간판, 실내 사인 시공까지. 사진을 누르면 각 작업의 과정을 담은 네이버 블로그 글로 이동하며, 모든 사례는 루프사인이 직접 디자인·시공한 기록입니다.
         </p>
       </div>
 
-      <div class="filters" role="group" aria-label="업종별 사례 필터">
+      <p class="branding-note reveal">
+        <strong>로고·브랜딩 디자인부터 간판까지, 한 흐름으로.</strong>
+        <span>브랜드의 이름과 이야기를 담은 로고·심볼·로고타입을 디자인하고, 외부 간판·돌출간판·실내 사인·명함·패키지까지 같은 결로 이어서 제안합니다. 아래 <b>브랜딩·로고</b> 필터에서 최근 로고 디자인 사례를 확인해 보세요.</span>
+      </p>
+
+      <div class="filters" role="group" aria-label="사례 분류 필터">
         <button class="chip" type="button" data-filter="all" aria-pressed="true">전체</button>
+        <button class="chip" type="button" data-filter="branding" aria-pressed="false">브랜딩·로고</button>
         <button class="chip" type="button" data-filter="realestate" aria-pressed="false">부동산</button>
         <button class="chip" type="button" data-filter="clinic" aria-pressed="false">병원·치과</button>
         <button class="chip" type="button" data-filter="fitness" aria-pressed="false">필라테스·운동</button>
@@ -560,6 +574,90 @@ html.js .reveal.is-in{opacity:1;transform:none}
       </div>
 
       <div class="gallery" id="gallery">
+
+        <!-- B1. 주온한의원 로고·브랜딩 -->
+        <article class="card" data-cat="branding">
+          <a class="card__media" href="https://blog.naver.com/loopsign26/224517621815" target="_blank" rel="noopener noreferrer" aria-label="주온한의원 로고·브랜딩 — 네이버 블로그에서 보기 (새 창)">
+            <img src="./assets/branding-juon-clinic.jpg" alt="주온한의원 외벽에 후광조명으로 적용한 해와 산 심볼 로고 간판 시안" width="936" height="1170" loading="lazy">
+            <span class="card__badge">로고·브랜딩</span>
+          </a>
+          <div class="card__body">
+            <p class="card__kicker"><span class="card__tag">Branding</span>한의원 로고 디자인</p>
+            <h3 class="card__title">주온한의원 로고·브랜딩</h3>
+            <p class="card__desc">이름 속 ‘온(溫)’의 따뜻함을 산 너머로 떠오르는 해와 산의 능선으로 표현해, 첫 글자 ‘주’ 안에 담은 심볼입니다. 웜 베이지·선셋 오렌지·세이지 그린으로 외부 후광조명 간판과 로고월, 유니폼·명함까지 같은 인상을 이었습니다.</p>
+            <a class="card__link" href="https://blog.naver.com/loopsign26/224517621815" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <!-- B2. FLORA 꽃집 로고·브랜딩 -->
+        <article class="card" data-cat="branding">
+          <a class="card__media" href="https://blog.naver.com/loopsign26/224514269024" target="_blank" rel="noopener noreferrer" aria-label="FLORA 꽃집 로고·브랜딩 — 네이버 블로그에서 보기 (새 창)">
+            <img src="./assets/branding-flora-flower-shop.jpg" alt="FLORA 플라워샵 매장 정면과 돌출간판에 적용한 꽃 필기체 로고 시안" width="936" height="1170" loading="lazy">
+            <span class="card__badge">로고·브랜딩</span>
+          </a>
+          <div class="card__body">
+            <p class="card__kicker"><span class="card__tag">Branding</span>꽃집 로고 디자인</p>
+            <h3 class="card__title">FLORA 꽃집 로고·브랜딩</h3>
+            <p class="card__desc">꽃과 잎사귀가 필기체 ‘FLORA’의 선에서 자연스럽게 피어나는 로고입니다. 올리브그린과 라이트 세이지로 매장 정면 간판과 돌출간판, 입구 안내판, 꽃다발 포장지·메시지 카드까지 하나의 인상으로 이어지게 구성했습니다.</p>
+            <a class="card__link" href="https://blog.naver.com/loopsign26/224514269024" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <!-- B3. 가디언 동물병원 로고·브랜딩 -->
+        <article class="card" data-cat="branding">
+          <a class="card__media" href="https://blog.naver.com/loopsign26/224359302781" target="_blank" rel="noopener noreferrer" aria-label="가디언 동물병원 로고·브랜딩 — 네이버 블로그에서 보기 (새 창)">
+            <img src="./assets/branding-guardian-animal-hospital.jpg" alt="건물 외벽에 설치한 가디언 동물병원 남색·골드 돌출간판 시안" width="936" height="1170" loading="lazy">
+            <span class="card__badge">로고·브랜딩</span>
+          </a>
+          <div class="card__body">
+            <p class="card__kicker"><span class="card__tag">Branding</span>동물병원 로고 디자인</p>
+            <h3 class="card__title">가디언 동물병원 로고·브랜딩</h3>
+            <p class="card__desc">반려동물을 지키는 마음을 방패 안의 개·고양이 실루엣과 의료 십자가로 담았습니다. 딥 네이비와 골드로 돌출간판과 로비 로고월, 유니폼·의료기록까지 이어지는 동물병원 브랜드입니다.</p>
+            <a class="card__link" href="https://blog.naver.com/loopsign26/224359302781" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <!-- B4. 소울정신건강의학과 로고 제안 -->
+        <article class="card" data-cat="branding">
+          <a class="card__media" href="https://blog.naver.com/loopsign26/224384601833" target="_blank" rel="noopener noreferrer" aria-label="소울정신건강의학과 로고 디자인 제안 — 네이버 블로그에서 보기 (새 창)">
+            <img src="./assets/branding-soyool-psychiatry.jpg" alt="말풍선과 잎사귀를 한 선으로 이은 소울정신건강의학과 레터링 로고 배리에이션" width="936" height="1190" loading="lazy">
+            <span class="card__badge">로고·브랜딩</span>
+          </a>
+          <div class="card__body">
+            <p class="card__kicker"><span class="card__tag">Branding</span>정신건강의학과 로고 디자인</p>
+            <h3 class="card__title">소울정신건강의학과 로고 제안</h3>
+            <p class="card__desc">대화와 공감을 뜻하는 말풍선과 회복·성장을 담은 잎사귀를 하나의 부드러운 선으로 연결한 레터링 로고 제안 시안입니다. 따뜻한 베이지와 차분한 차콜로 외관 간판, 돌출간판, 접수 로고월까지 고려했습니다.</p>
+            <a class="card__link" href="https://blog.naver.com/loopsign26/224384601833" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <!-- B5. 모모치과 로고·브랜딩 -->
+        <article class="card" data-cat="branding">
+          <a class="card__media" href="https://blog.naver.com/loopsign26/224426257223" target="_blank" rel="noopener noreferrer" aria-label="모모치과 로고·브랜딩 — 네이버 블로그에서 보기 (새 창)">
+            <img src="./assets/branding-momo-dental.jpg" alt="치아 윤곽과 momo 필기체, 새싹을 연결한 모모치과 로고 배리에이션" width="936" height="1170" loading="lazy">
+            <span class="card__badge">로고·브랜딩</span>
+          </a>
+          <div class="card__body">
+            <p class="card__kicker"><span class="card__tag">Branding</span>치과 로고 디자인</p>
+            <h3 class="card__title">모모치과 로고·브랜딩</h3>
+            <p class="card__desc">치아 윤곽 안에 ‘momo’ 필기체와 새싹을 하나의 선으로 이어 만든 심볼입니다. 이 로고가 실제 모모치과의 외부 간판과 실내 사인까지 이어져, 로고 디자인부터 간판 시공까지 한 흐름으로 진행한 사례입니다.</p>
+            <a class="card__link" href="https://blog.naver.com/loopsign26/224426257223" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <!-- B6. 대진건설 로고·브랜딩 -->
+        <article class="card" data-cat="branding">
+          <a class="card__media" href="https://blog.naver.com/loopsign26/224507622704" target="_blank" rel="noopener noreferrer" aria-label="대진건설 로고·브랜딩 — 네이버 블로그에서 보기 (새 창)">
+            <img src="./assets/branding-daejin-construction.jpg" alt="사옥 외벽에 걸린 DAEJIN 대진건설 딥블루 배너 목업" width="936" height="1170" loading="lazy">
+            <span class="card__badge">로고·브랜딩</span>
+          </a>
+          <div class="card__body">
+            <p class="card__kicker"><span class="card__tag">Branding</span>건설회사 로고 디자인</p>
+            <h3 class="card__title">대진건설 로고·브랜딩</h3>
+            <p class="card__desc">기업명의 이니셜 D와 J를 연결해 신뢰(Dependability)와 성장(Journey)을 담은 심볼입니다. 딥 블루 한 가지 컬러로 명함·사원증, 현장 펜스와 안전모, 사옥 배너까지 확장해 기업의 인상을 통일했습니다.</p>
+            <a class="card__link" href="https://blog.naver.com/loopsign26/224507622704" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
 
         <!-- 1. 탄탄필라테스 -->
         <article class="card" data-cat="fitness">
@@ -967,7 +1065,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
         </details>
         <details>
           <summary>병원·치과 간판도 제작하나요?</summary>
-          <p>모모치과(충남 서산)의 외부 간판과 실내 사인을 진행했고, 한의원·동물병원·정신건강의학과 로고 디자인 사례도 있습니다. 의료 공간의 조명과 위생 기준을 고려해 제안합니다.</p>
+          <p>모모치과(충남 서산)는 로고 디자인부터 외부 간판, 실내 사인까지 진행했고, 주온한의원·가디언 동물병원·소울정신건강의학과 등 한의원·동물병원·정신건강의학과 로고 디자인 사례도 있습니다. 의료 공간의 조명과 위생 기준을 고려해 제안합니다.</p>
         </details>
         <details>
           <summary>상담 가능한 시간은 언제인가요?</summary>
@@ -975,7 +1073,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
         </details>
         <details>
           <summary>사이트의 사진은 실제 시공 사진인가요?</summary>
-          <p>모두 루프사인이 시공한 현장의 사진이며, 원본은 루프사인 네이버 블로그(blog.naver.com/loopsign26)에 실측·시안·시공 과정과 함께 게시되어 있습니다. 각 사진을 누르면 해당 글로 이동합니다.</p>
+          <p>시공 사례 사진은 모두 루프사인이 시공한 현장의 사진이고, 브랜딩·로고 사례는 루프사인이 디자인한 로고와 적용 시안입니다. 원본은 루프사인 네이버 블로그(blog.naver.com/loopsign26)에 실측·시안·시공 과정과 함께 게시되어 있으며, 각 사진을 누르면 해당 글로 이동합니다.</p>
         </details>
         <!-- 보조 안내: 기존 간판 활용 -->
         <details>
@@ -1076,7 +1174,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
       </div>
     </div>
     <p class="credit">
-      이 페이지의 시공 사진과 사례 설명은 루프사인 네이버 블로그(blog.naver.com/loopsign26)에 게시된 자사 시공 기록에서 가져왔습니다.
+      이 페이지의 시공·브랜딩 사진과 사례 설명은 루프사인 네이버 블로그(blog.naver.com/loopsign26)에 게시된 자사 시공·디자인 기록에서 가져왔습니다.
       각 사진은 해당 포스팅으로 연결되며, 사진과 무관한 내용은 넣지 않았습니다.
     </p>
     <p class="copy">© 2026 루프사인. All rights reserved.</p>
@@ -1093,7 +1191,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
   "image": "https://reashis1234.github.io/loopsign/assets/hero.jpg",
   "name": "루프사인",
   "alternateName": ["LoopSign", "루프사인 스튜디오"],
-  "description": "루프사인은 로고·브랜딩 디자인부터 외부 간판, 돌출간판, 실내 사인, 로고월, 네온 사인, 현수막의 제작·시공까지 진행하는 사인 디자인 스튜디오입니다. 신규 오픈 매장은 브랜드와 공간에 맞는 새 간판을 설계·시공하고, 기존 시설이 있는 현장은 상태가 양호한 구조를 유지해 원단·LED·화면 교체 등 필요한 부분만 시공합니다. 수도권(서울·경기·인천)을 비롯한 전국 현장의 상담과 시공이 가능합니다. 부동산, 병원·치과, 필라테스, 카페·펍, 사무실 등 상업 공간의 간판을 주로 시공합니다.",
+  "description": "루프사인은 브랜드 로고 디자인·브랜딩부터 외부 간판, 돌출간판, 실내 사인, 로고월, 네온 사인, 현수막의 제작·시공까지 진행하는 사인 디자인 스튜디오입니다. 신규 오픈 매장은 브랜드와 공간에 맞는 새 간판을 설계·시공하고, 기존 시설이 있는 현장은 상태가 양호한 구조를 유지해 원단·LED·화면 교체 등 필요한 부분만 시공합니다. 수도권(서울·경기·인천)을 비롯한 전국 현장의 상담과 시공이 가능합니다. 부동산, 병원·치과, 필라테스, 카페·펍, 사무실 등 상업 공간의 간판을 주로 시공합니다.",
   "slogan": "브랜드와 공간을 연결하는 사인 디자인 스튜디오",
   "telephone": "+82-10-5967-8398",
   "email": "loopsign26@naver.com",
@@ -1151,20 +1249,21 @@ html.js .reveal.is-in{opacity:1;transform:none}
     "로고월",
     "네온 사인",
     "로고 디자인",
+    "브랜드 로고 디자인",
     "브랜드 아이덴티티 디자인",
     "현수막 제작",
     "웨이파인딩 사인"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
-    "name": "루프사인 시공 분야",
+    "name": "루프사인 디자인·시공 분야",
     "itemListElement": [
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "외부 간판 디자인·제작·시공", "serviceType": "간판 시공" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "돌출 간판 제작·시공", "serviceType": "간판 시공" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "로고월·실내 사인 제작", "serviceType": "실내 사인" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "네온·조명 사인 제작", "serviceType": "조명 사인" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "기존 간판 부분 교체·화면교체", "serviceType": "부분 교체·시공" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "로고·브랜딩 디자인", "serviceType": "브랜드 디자인" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "브랜드 로고 디자인", "serviceType": "브랜드 디자인", "description": "브랜드 이름과 이야기를 담은 로고·심볼·로고타입과 브랜드 아이덴티티 디자인. 외부 간판·돌출간판·실내 사인·명함·패키지까지 같은 인상으로 이어지는 브랜딩." } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "현수막·배너 제작", "serviceType": "출력물 제작" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "층별 안내·웨이파인딩 사인", "serviceType": "안내 사인" } }
     ]
@@ -1215,7 +1314,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
       "name": "병원·치과 간판도 제작하나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "모모치과(충남 서산)의 외부 간판과 실내 사인을 진행했고, 한의원·동물병원·정신건강의학과 로고 디자인 사례도 있습니다. 의료 공간의 조명과 위생 기준을 고려해 제안합니다."
+        "text": "모모치과(충남 서산)는 로고 디자인부터 외부 간판, 실내 사인까지 진행했고, 주온한의원·가디언 동물병원·소울정신건강의학과 등 한의원·동물병원·정신건강의학과 로고 디자인 사례도 있습니다. 의료 공간의 조명과 위생 기준을 고려해 제안합니다."
       }
     },
     {
@@ -1231,7 +1330,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
       "name": "사이트의 사진은 실제 시공 사진인가요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "모두 루프사인이 시공한 현장의 사진이며, 원본은 루프사인 네이버 블로그(blog.naver.com/loopsign26)에 실측·시안·시공 과정과 함께 게시되어 있습니다. 각 사진을 누르면 해당 글로 이동합니다."
+        "text": "시공 사례 사진은 모두 루프사인이 시공한 현장의 사진이고, 브랜딩·로고 사례는 루프사인이 디자인한 로고와 적용 시안입니다. 원본은 루프사인 네이버 블로그(blog.naver.com/loopsign26)에 실측·시안·시공 과정과 함께 게시되어 있으며, 각 사진을 누르면 해당 글로 이동합니다."
       }
     },
     {
