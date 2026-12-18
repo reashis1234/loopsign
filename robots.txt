@@ -1,5 +1,5 @@
 # 루프사인 — robots.txt
-# 배포 도메인: https://reashis1234.github.io/loopsign/ (GitHub Pages)
+# 대표 도메인: https://loopsign.pages.dev/ (Cloudflare Pages)
 
 User-agent: *
 Allow: /
@@ -29,4 +29,4 @@ Allow: /
 User-agent: Yeti
 Allow: /
 
-Sitemap: https://reashis1234.github.io/loopsign/sitemap.xml
+Sitemap: https://loopsign.pages.dev/sitemap.xml

@@ -33,10 +33,10 @@ loopsign-landing/
 
 1. `loopsign-landing/` 폴더 안의 파일을 저장소 루트에 올리면 그대로 배포됩니다.
 2. 도메인을 바꿀 때는 아래 4곳의 URL 을 새 도메인으로 바꿉니다.
-   - `index.html` 의 `<meta property="og:image">`, `<meta property="og:url">`, `twitter:image`, JSON-LD 의 `url`·`image`
+   - `index.html` 의 `<link rel="canonical">`, `<meta property="og:image">`, `<meta property="og:url">`, `twitter:image`, JSON-LD 의 `url`·`image`
    - `sitemap.xml` 의 `<loc>`
    - `robots.txt` 의 `Sitemap:` 줄
-3. 배포 주소(`https://reashis1234.github.io/loopsign/`)로 접속해 이미지가 모두 보이는지 확인합니다.
+3. 배포 주소(`https://loopsign.pages.dev/`)로 접속해 이미지가 모두 보이는지 확인합니다.
    (다른 호스팅 — Netlify, Vercel, 카페24·가비아 웹호스팅 — 에도 폴더를 그대로 올리면 동작합니다.)
 
 ## 확인이 끝난 항목 (2026-12-18 기준)
