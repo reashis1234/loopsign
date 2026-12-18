@@ -145,13 +145,14 @@ ul,ol{padding:0;list-style:none}
 .hero__arrow--next{right:12px}
 .hero__bar{
   margin-top:12px;display:flex;align-items:center;justify-content:space-between;
-  gap:8px 16px;flex-wrap:wrap;
+  gap:8px 16px;flex-wrap:nowrap;
 }
 .hero__caption{
-  display:block;font-size:12.5px;line-height:1.72;color:var(--muted);min-height:1.72em;
+  display:block;flex:1 1 auto;min-width:0;
+  font-size:12.5px;line-height:1.72;color:var(--muted);min-height:1.72em;
 }
 .hero__caption b{color:var(--ink);font-weight:600}
-.hero__dots{display:flex;align-items:center;gap:7px}
+.hero__dots{display:flex;align-items:center;gap:7px;flex:none}
 .hero__dot{
   position:relative;width:7px;height:7px;padding:0;border:0;border-radius:999px;
   background:#c9c2b7;cursor:pointer;transition:background .25s,width .25s;
@@ -440,6 +441,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
   .hero__arrow--prev{left:8px}
   .hero__arrow--next{right:8px}
   .hero__count{right:8px;top:8px}
+  .hero__caption{min-height:3.44em}
   .gallery{grid-template-columns:1fr}
   .stories{grid-template-columns:1fr}
   .why{grid-template-columns:1fr}
