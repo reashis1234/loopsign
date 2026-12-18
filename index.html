@@ -127,6 +127,7 @@ ul,ol{padding:0;list-style:none}
 
 /* ---------- section basics ---------- */
 .section{padding:clamp(64px,8vw,116px) 0}
+section[id]{scroll-margin-top:66px}
 .section--dark{background:var(--ink);color:var(--paper)}
 .section--paper2{background:var(--paper-2)}
 .section__head{
@@ -411,6 +412,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
   .header-cta span{display:none}
   .header-cta{padding:9px 12px}
   .brand__logo{height:36px}
+  section[id]{scroll-margin-top:59px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
