@@ -38,15 +38,15 @@ loopsign-landing/
 3. 배포 주소(`https://reashis1234.github.io/loopsign/`)로 접속해 이미지가 모두 보이는지 확인합니다.
    (다른 호스팅 — Netlify, Vercel, 카페24·가비아 웹호스팅 — 에도 폴더를 그대로 올리면 동작합니다.)
 
-## 확인이 끝난 항목 (2026-12-17 기준)
+## 확인이 끝난 항목 (2026-12-18 기준)
 
 - 페이지 구성: 01 루프사인의 기준(+시안↔시공 비교) · 02 시공 사례 · 03 현장 스토리 · 04 소재와 마감 · 05 프로세스(6단계) · 06 시공 지역 · 07 FAQ · 08 문의(+준비 체크리스트).
-- 포트폴리오 카드 12개 + 현장 스토리 4개: 사진 1장 ↔ 블로그 글 1개로 정확히 대응, 모든 링크 `target="_blank" rel="noopener noreferrer"`. 카드에는 `EXTERIOR / INTERIOR / LOGO WALL / WAYFINDING / NEON / RENEWAL` 영문 태그를 붙였습니다.
+- 포트폴리오 카드 12개 + 현장 스토리 4개: 사진 1장 ↔ 블로그 글 1개로 정확히 대응, 모든 링크 `target="_blank" rel="noopener noreferrer"`. 카드에는 `EXTERIOR / INTERIOR / LOGO WALL / WAYFINDING / NEON / FLEX SIGN` 영문 태그를 붙였습니다.
 - 시안↔시공 비교 2건(하나부동산·모모치과)은 블로그 합성 컷을 분리해 실제 시안·실제 시공 사진만 사용했습니다.
 - 헤더 로고·파비콘은 실제 루프사인 로고 이미지에서 제작(투명 PNG).
 - 사업장 상세 주소·‘용인 기반’ 표현은 사이트에서 삭제(문의·푸터·JSON-LD 모두 지역 범위만 표기).
 - 블로그 글 15개 URL 응답 200 확인.
-- JSON-LD 2종(LocalBusiness/ProfessionalService, FAQPage) 파싱 정상, FAQ 7문항.
+- JSON-LD 2종(LocalBusiness/ProfessionalService, FAQPage) 파싱 정상, FAQ 8문항.
 - 데스크톱 1440px / 모바일 390px 렌더 확인, 이미지 누락·콘솔 오류 없음.
 
 ## 문의 정보 (사이트에 반영된 값)
