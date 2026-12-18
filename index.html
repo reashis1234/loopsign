@@ -196,6 +196,7 @@ ul,ol{padding:0;list-style:none}
 .chip:hover{border-color:var(--ink);color:var(--ink)}
 .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--white)}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,2.4vw,32px)}
+.branding-gallery{margin-top:30px}
 .card{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line)}
 .card[hidden]{display:none}
 .card__media{position:relative;display:block;overflow:hidden;background:var(--paper-2)}
@@ -388,6 +389,12 @@ html.js .reveal.is-in{opacity:1;transform:none}
   .region{grid-template-columns:1fr;gap:30px}
   .contact{grid-template-columns:1fr}
 }
+@media (max-width:920px){
+  .site-header__in{gap:14px}
+  .nav{gap:15px;font-size:12.5px}
+  .brand__logo{height:38px}
+  .header-cta{padding:8px 13px;font-size:12.5px}
+}
 @media (max-width:760px){
   .nav{display:none}
   .site-header__in{height:58px}
@@ -422,6 +429,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
     <nav class="nav" aria-label="주요 섹션">
       <a href="#why">루프사인의 기준</a>
       <a href="#works">시공 사례</a>
+      <a href="#branding">브랜딩·로고</a>
       <a href="#craft">소재·마감</a>
       <a href="#process">프로세스</a>
       <a href="#area">지역</a>
@@ -555,18 +563,12 @@ html.js .reveal.is-in{opacity:1;transform:none}
           <h2 class="section__title">시공 사례</h2>
         </div>
         <p class="section__desc">
-          로고·브랜딩 디자인부터 외부 간판, 실내 사인 시공까지. 사진을 누르면 각 작업의 과정을 담은 네이버 블로그 글로 이동하며, 모든 사례는 루프사인이 직접 디자인·시공한 기록입니다.
+          외부 간판, 돌출간판, 실내 사인, 로고월까지. 사진을 누르면 각 작업의 과정을 담은 네이버 블로그 글로 이동하며, 모든 사례는 루프사인이 직접 디자인·시공한 기록입니다.
         </p>
       </div>
 
-      <p class="branding-note reveal">
-        <strong>로고·브랜딩 디자인부터 간판까지, 한 흐름으로.</strong>
-        <span>브랜드의 이름과 이야기를 담은 로고·심볼·로고타입을 디자인하고, 외부 간판·돌출간판·실내 사인·명함·패키지까지 같은 결로 이어서 제안합니다. 아래 <b>브랜딩·로고</b> 필터에서 최근 로고 디자인 사례를 확인해 보세요.</span>
-      </p>
-
       <div class="filters" role="group" aria-label="사례 분류 필터">
         <button class="chip" type="button" data-filter="all" aria-pressed="true">전체</button>
-        <button class="chip" type="button" data-filter="branding" aria-pressed="false">브랜딩·로고</button>
         <button class="chip" type="button" data-filter="realestate" aria-pressed="false">부동산</button>
         <button class="chip" type="button" data-filter="clinic" aria-pressed="false">병원·치과</button>
         <button class="chip" type="button" data-filter="fitness" aria-pressed="false">필라테스·운동</button>
@@ -576,90 +578,6 @@ html.js .reveal.is-in{opacity:1;transform:none}
       </div>
 
       <div class="gallery" id="gallery">
-
-        <!-- B1. 주온한의원 로고·브랜딩 -->
-        <article class="card" data-cat="branding">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224517621815" target="_blank" rel="noopener noreferrer" aria-label="주온한의원 로고·브랜딩 — 네이버 블로그에서 보기 (새 창)">
-            <img src="./assets/branding-juon-clinic.jpg" alt="주온한의원 외벽에 후광조명으로 적용한 해와 산 심볼 로고 간판 시안" width="936" height="1170" loading="lazy">
-            <span class="card__badge">로고·브랜딩</span>
-          </a>
-          <div class="card__body">
-            <p class="card__kicker"><span class="card__tag">Branding</span>한의원 로고 디자인</p>
-            <h3 class="card__title">주온한의원 로고·브랜딩</h3>
-            <p class="card__desc">이름 속 ‘온(溫)’의 따뜻함을 산 너머로 떠오르는 해와 산의 능선으로 표현해, 첫 글자 ‘주’ 안에 담은 심볼입니다. 웜 베이지·선셋 오렌지·세이지 그린으로 외부 후광조명 간판과 로고월, 유니폼·명함까지 같은 인상을 이었습니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224517621815" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <!-- B2. FLORA 꽃집 로고·브랜딩 -->
-        <article class="card" data-cat="branding">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224514269024" target="_blank" rel="noopener noreferrer" aria-label="FLORA 꽃집 로고·브랜딩 — 네이버 블로그에서 보기 (새 창)">
-            <img src="./assets/branding-flora-flower-shop.jpg" alt="FLORA 플라워샵 매장 정면과 돌출간판에 적용한 꽃 필기체 로고 시안" width="936" height="1170" loading="lazy">
-            <span class="card__badge">로고·브랜딩</span>
-          </a>
-          <div class="card__body">
-            <p class="card__kicker"><span class="card__tag">Branding</span>꽃집 로고 디자인</p>
-            <h3 class="card__title">FLORA 꽃집 로고·브랜딩</h3>
-            <p class="card__desc">꽃과 잎사귀가 필기체 ‘FLORA’의 선에서 자연스럽게 피어나는 로고입니다. 올리브그린과 라이트 세이지로 매장 정면 간판과 돌출간판, 입구 안내판, 꽃다발 포장지·메시지 카드까지 하나의 인상으로 이어지게 구성했습니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224514269024" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <!-- B3. 가디언 동물병원 로고·브랜딩 -->
-        <article class="card" data-cat="branding">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224359302781" target="_blank" rel="noopener noreferrer" aria-label="가디언 동물병원 로고·브랜딩 — 네이버 블로그에서 보기 (새 창)">
-            <img src="./assets/branding-guardian-animal-hospital.jpg" alt="건물 외벽에 설치한 가디언 동물병원 남색·골드 돌출간판 시안" width="936" height="1170" loading="lazy">
-            <span class="card__badge">로고·브랜딩</span>
-          </a>
-          <div class="card__body">
-            <p class="card__kicker"><span class="card__tag">Branding</span>동물병원 로고 디자인</p>
-            <h3 class="card__title">가디언 동물병원 로고·브랜딩</h3>
-            <p class="card__desc">반려동물을 지키는 마음을 방패 안의 개·고양이 실루엣과 의료 십자가로 담았습니다. 딥 네이비와 골드로 돌출간판과 로비 로고월, 유니폼·의료기록까지 이어지는 동물병원 브랜드입니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224359302781" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <!-- B4. 소울정신건강의학과 로고 제안 -->
-        <article class="card" data-cat="branding">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224384601833" target="_blank" rel="noopener noreferrer" aria-label="소울정신건강의학과 로고 디자인 제안 — 네이버 블로그에서 보기 (새 창)">
-            <img src="./assets/branding-soyool-psychiatry.jpg" alt="말풍선과 잎사귀를 한 선으로 이은 소울정신건강의학과 레터링 로고 배리에이션" width="936" height="1190" loading="lazy">
-            <span class="card__badge">로고·브랜딩</span>
-          </a>
-          <div class="card__body">
-            <p class="card__kicker"><span class="card__tag">Branding</span>정신건강의학과 로고 디자인</p>
-            <h3 class="card__title">소울정신건강의학과 로고 제안</h3>
-            <p class="card__desc">대화와 공감을 뜻하는 말풍선과 회복·성장을 담은 잎사귀를 하나의 부드러운 선으로 연결한 레터링 로고 제안 시안입니다. 따뜻한 베이지와 차분한 차콜로 외관 간판, 돌출간판, 접수 로고월까지 고려했습니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224384601833" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <!-- B5. 모모치과 로고·브랜딩 -->
-        <article class="card" data-cat="branding">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224426257223" target="_blank" rel="noopener noreferrer" aria-label="모모치과 로고·브랜딩 — 네이버 블로그에서 보기 (새 창)">
-            <img src="./assets/branding-momo-dental.jpg" alt="치아 윤곽과 momo 필기체, 새싹을 연결한 모모치과 로고 배리에이션" width="936" height="1170" loading="lazy">
-            <span class="card__badge">로고·브랜딩</span>
-          </a>
-          <div class="card__body">
-            <p class="card__kicker"><span class="card__tag">Branding</span>치과 로고 디자인</p>
-            <h3 class="card__title">모모치과 로고·브랜딩</h3>
-            <p class="card__desc">치아 윤곽 안에 ‘momo’ 필기체와 새싹을 하나의 선으로 이어 만든 심볼입니다. 이 로고가 실제 모모치과의 외부 간판과 실내 사인까지 이어져, 로고 디자인부터 간판 시공까지 한 흐름으로 진행한 사례입니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224426257223" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <!-- B6. 대진건설 로고·브랜딩 -->
-        <article class="card" data-cat="branding">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224507622704" target="_blank" rel="noopener noreferrer" aria-label="대진건설 로고·브랜딩 — 네이버 블로그에서 보기 (새 창)">
-            <img src="./assets/branding-daejin-construction.jpg" alt="사옥 외벽에 걸린 DAEJIN 대진건설 딥블루 배너 목업" width="936" height="1170" loading="lazy">
-            <span class="card__badge">로고·브랜딩</span>
-          </a>
-          <div class="card__body">
-            <p class="card__kicker"><span class="card__tag">Branding</span>건설회사 로고 디자인</p>
-            <h3 class="card__title">대진건설 로고·브랜딩</h3>
-            <p class="card__desc">기업명의 이니셜 D와 J를 연결해 신뢰(Dependability)와 성장(Journey)을 담은 심볼입니다. 딥 블루 한 가지 컬러로 명함·사원증, 현장 펜스와 안전모, 사옥 배너까지 확장해 기업의 인상을 통일했습니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224507622704" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
 
         <!-- 1. 탄탄필라테스 -->
         <article class="card" data-cat="fitness">
@@ -833,12 +751,120 @@ html.js .reveal.is-in{opacity:1;transform:none}
     </div>
   </section>
 
-  <!-- ================= STORY ================= -->
-  <section class="section" id="stories">
+  <!-- ================= BRANDING ================= -->
+  <section class="section" id="branding">
     <div class="wrap">
       <div class="section__head reveal">
         <div>
-          <p class="section__no">03 — FIELD STORY</p>
+          <p class="section__no">03 — BRANDING &amp; LOGO</p>
+          <h2 class="section__title">브랜딩 · 로고 디자인</h2>
+        </div>
+        <p class="section__desc">
+          로고·심볼·로고타입 디자인부터 간판·실내 사인·명함·패키지까지 한 흐름으로 제안합니다. 사진을 누르면 각 브랜딩 작업의 과정을 담은 네이버 블로그 글로 이동합니다.
+        </p>
+      </div>
+
+      <p class="branding-note reveal">
+        <strong>로고·브랜딩 디자인부터 간판까지, 한 흐름으로.</strong>
+        <span>브랜드의 이름과 이야기를 담은 로고·심볼·로고타입을 디자인하고, 외부 간판·돌출간판·실내 사인·명함·패키지까지 같은 결로 이어서 제안합니다. 아래 6건은 루프사인이 디자인한 로고와 적용 시안 기록입니다.</span>
+      </p>
+
+      <div class="gallery branding-gallery" id="branding-gallery">
+
+        <!-- B1. 주온한의원 로고·브랜딩 -->
+        <article class="card" data-cat="branding">
+          <a class="card__media" href="https://blog.naver.com/loopsign26/224517621815" target="_blank" rel="noopener noreferrer" aria-label="주온한의원 로고·브랜딩 — 네이버 블로그에서 보기 (새 창)">
+            <img src="./assets/branding-juon-clinic.jpg" alt="주온한의원 외벽에 후광조명으로 적용한 해와 산 심볼 로고 간판 시안" width="936" height="1170" loading="lazy">
+            <span class="card__badge">로고·브랜딩</span>
+          </a>
+          <div class="card__body">
+            <p class="card__kicker"><span class="card__tag">Branding</span>한의원 로고 디자인</p>
+            <h3 class="card__title">주온한의원 로고·브랜딩</h3>
+            <p class="card__desc">이름 속 ‘온(溫)’의 따뜻함을 산 너머로 떠오르는 해와 산의 능선으로 표현해, 첫 글자 ‘주’ 안에 담은 심볼입니다. 웜 베이지·선셋 오렌지·세이지 그린으로 외부 후광조명 간판과 로고월, 유니폼·명함까지 같은 인상을 이었습니다.</p>
+            <a class="card__link" href="https://blog.naver.com/loopsign26/224517621815" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <!-- B2. FLORA 꽃집 로고·브랜딩 -->
+        <article class="card" data-cat="branding">
+          <a class="card__media" href="https://blog.naver.com/loopsign26/224514269024" target="_blank" rel="noopener noreferrer" aria-label="FLORA 꽃집 로고·브랜딩 — 네이버 블로그에서 보기 (새 창)">
+            <img src="./assets/branding-flora-flower-shop.jpg" alt="FLORA 플라워샵 매장 정면과 돌출간판에 적용한 꽃 필기체 로고 시안" width="936" height="1170" loading="lazy">
+            <span class="card__badge">로고·브랜딩</span>
+          </a>
+          <div class="card__body">
+            <p class="card__kicker"><span class="card__tag">Branding</span>꽃집 로고 디자인</p>
+            <h3 class="card__title">FLORA 꽃집 로고·브랜딩</h3>
+            <p class="card__desc">꽃과 잎사귀가 필기체 ‘FLORA’의 선에서 자연스럽게 피어나는 로고입니다. 올리브그린과 라이트 세이지로 매장 정면 간판과 돌출간판, 입구 안내판, 꽃다발 포장지·메시지 카드까지 하나의 인상으로 이어지게 구성했습니다.</p>
+            <a class="card__link" href="https://blog.naver.com/loopsign26/224514269024" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <!-- B3. 가디언 동물병원 로고·브랜딩 -->
+        <article class="card" data-cat="branding">
+          <a class="card__media" href="https://blog.naver.com/loopsign26/224359302781" target="_blank" rel="noopener noreferrer" aria-label="가디언 동물병원 로고·브랜딩 — 네이버 블로그에서 보기 (새 창)">
+            <img src="./assets/branding-guardian-animal-hospital.jpg" alt="건물 외벽에 설치한 가디언 동물병원 남색·골드 돌출간판 시안" width="936" height="1170" loading="lazy">
+            <span class="card__badge">로고·브랜딩</span>
+          </a>
+          <div class="card__body">
+            <p class="card__kicker"><span class="card__tag">Branding</span>동물병원 로고 디자인</p>
+            <h3 class="card__title">가디언 동물병원 로고·브랜딩</h3>
+            <p class="card__desc">반려동물을 지키는 마음을 방패 안의 개·고양이 실루엣과 의료 십자가로 담았습니다. 딥 네이비와 골드로 돌출간판과 로비 로고월, 유니폼·의료기록까지 이어지는 동물병원 브랜드입니다.</p>
+            <a class="card__link" href="https://blog.naver.com/loopsign26/224359302781" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <!-- B4. 소울정신건강의학과 로고 제안 -->
+        <article class="card" data-cat="branding">
+          <a class="card__media" href="https://blog.naver.com/loopsign26/224384601833" target="_blank" rel="noopener noreferrer" aria-label="소울정신건강의학과 로고 디자인 제안 — 네이버 블로그에서 보기 (새 창)">
+            <img src="./assets/branding-soyool-psychiatry.jpg" alt="말풍선과 잎사귀를 한 선으로 이은 소울정신건강의학과 레터링 로고 배리에이션" width="936" height="1190" loading="lazy">
+            <span class="card__badge">로고·브랜딩</span>
+          </a>
+          <div class="card__body">
+            <p class="card__kicker"><span class="card__tag">Branding</span>정신건강의학과 로고 디자인</p>
+            <h3 class="card__title">소울정신건강의학과 로고 제안</h3>
+            <p class="card__desc">대화와 공감을 뜻하는 말풍선과 회복·성장을 담은 잎사귀를 하나의 부드러운 선으로 연결한 레터링 로고 제안 시안입니다. 따뜻한 베이지와 차분한 차콜로 외관 간판, 돌출간판, 접수 로고월까지 고려했습니다.</p>
+            <a class="card__link" href="https://blog.naver.com/loopsign26/224384601833" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <!-- B5. 모모치과 로고·브랜딩 -->
+        <article class="card" data-cat="branding">
+          <a class="card__media" href="https://blog.naver.com/loopsign26/224426257223" target="_blank" rel="noopener noreferrer" aria-label="모모치과 로고·브랜딩 — 네이버 블로그에서 보기 (새 창)">
+            <img src="./assets/branding-momo-dental.jpg" alt="치아 윤곽과 momo 필기체, 새싹을 연결한 모모치과 로고 배리에이션" width="936" height="1170" loading="lazy">
+            <span class="card__badge">로고·브랜딩</span>
+          </a>
+          <div class="card__body">
+            <p class="card__kicker"><span class="card__tag">Branding</span>치과 로고 디자인</p>
+            <h3 class="card__title">모모치과 로고·브랜딩</h3>
+            <p class="card__desc">치아 윤곽 안에 ‘momo’ 필기체와 새싹을 하나의 선으로 이어 만든 심볼입니다. 이 로고가 실제 모모치과의 외부 간판과 실내 사인까지 이어져, 로고 디자인부터 간판 시공까지 한 흐름으로 진행한 사례입니다.</p>
+            <a class="card__link" href="https://blog.naver.com/loopsign26/224426257223" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <!-- B6. 대진건설 로고·브랜딩 -->
+        <article class="card" data-cat="branding">
+          <a class="card__media" href="https://blog.naver.com/loopsign26/224507622704" target="_blank" rel="noopener noreferrer" aria-label="대진건설 로고·브랜딩 — 네이버 블로그에서 보기 (새 창)">
+            <img src="./assets/branding-daejin-construction.jpg" alt="사옥 외벽에 걸린 DAEJIN 대진건설 딥블루 배너 목업" width="936" height="1170" loading="lazy">
+            <span class="card__badge">로고·브랜딩</span>
+          </a>
+          <div class="card__body">
+            <p class="card__kicker"><span class="card__tag">Branding</span>건설회사 로고 디자인</p>
+            <h3 class="card__title">대진건설 로고·브랜딩</h3>
+            <p class="card__desc">기업명의 이니셜 D와 J를 연결해 신뢰(Dependability)와 성장(Journey)을 담은 심볼입니다. 딥 블루 한 가지 컬러로 명함·사원증, 현장 펜스와 안전모, 사옥 배너까지 확장해 기업의 인상을 통일했습니다.</p>
+            <a class="card__link" href="https://blog.naver.com/loopsign26/224507622704" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STORY ================= -->
+  <section class="section section--paper2" id="stories">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <div>
+          <p class="section__no">04 — FIELD STORY</p>
           <h2 class="section__title">현장 스토리</h2>
         </div>
         <p class="section__desc">
@@ -884,11 +910,11 @@ html.js .reveal.is-in{opacity:1;transform:none}
   </section>
 
   <!-- ================= CRAFT ================= -->
-  <section class="section section--paper2" id="craft">
+  <section class="section" id="craft">
     <div class="wrap">
       <div class="section__head reveal">
         <div>
-          <p class="section__no">04 — MATERIALS &amp; CRAFT</p>
+          <p class="section__no">05 — MATERIALS &amp; CRAFT</p>
           <h2 class="section__title">소재와 마감</h2>
         </div>
         <p class="section__desc">
@@ -946,7 +972,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
     <div class="wrap">
       <div class="section__head reveal">
         <div>
-          <p class="section__no">05 — PROCESS</p>
+          <p class="section__no">06 — PROCESS</p>
           <h2 class="section__title">상담부터 설치까지</h2>
         </div>
         <p class="section__desc">
@@ -1002,11 +1028,11 @@ html.js .reveal.is-in{opacity:1;transform:none}
   </section>
 
   <!-- ================= AREA ================= -->
-  <section class="section" id="area">
+  <section class="section section--paper2" id="area">
     <div class="wrap">
       <div class="section__head reveal">
         <div>
-          <p class="section__no">06 — SERVICE AREA</p>
+          <p class="section__no">07 — SERVICE AREA</p>
           <h2 class="section__title">시공 지역</h2>
         </div>
         <p class="section__desc">
@@ -1039,11 +1065,11 @@ html.js .reveal.is-in{opacity:1;transform:none}
   </section>
 
   <!-- ================= FAQ ================= -->
-  <section class="section section--paper2" id="faq">
+  <section class="section" id="faq">
     <div class="wrap">
       <div class="section__head reveal">
         <div>
-          <p class="section__no">07 — FAQ</p>
+          <p class="section__no">08 — FAQ</p>
           <h2 class="section__title">자주 묻는 질문</h2>
         </div>
         <p class="section__desc">상담 전에 많이 확인하시는 내용을 정리했습니다.</p>
