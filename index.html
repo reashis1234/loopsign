@@ -198,15 +198,14 @@ section[id]{scroll-margin-top:66px}
 .compare__grid{display:grid;gap:clamp(26px,3.2vw,42px);margin-top:26px}
 .compare__case{margin:0}
 .compare__pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.compare__shot{position:relative;overflow:hidden;background:var(--paper-2)}
-.compare__shot img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.compare__shot{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.compare__shot img{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--paper-2)}
 .compare__label{
-  position:absolute;left:10px;top:10px;padding:5px 9px;
-  background:rgba(17,17,18,.78);color:#fff;
-  font-size:10px;letter-spacing:.16em;text-transform:uppercase;font-weight:650;
-  backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
+  display:inline-block;padding:4px 9px;white-space:nowrap;
+  background:var(--ink);color:#fff;
+  font-size:10px;line-height:1.3;letter-spacing:.16em;text-transform:uppercase;font-weight:650;
 }
-.compare__label--real{background:rgba(200,69,42,.92)}
+.compare__label--real{background:var(--accent)}
 .compare__case figcaption{
   display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;
   margin-top:12px;font-size:13.3px;color:var(--muted);
@@ -449,12 +448,16 @@ html.js .reveal.is-in{opacity:1;transform:none}
   .why__item:nth-child(even){padding-left:0;border-left:0}
   .process{grid-template-columns:1fr}
   .prep__list{grid-template-columns:1fr}
-  .compare__label{font-size:9px;letter-spacing:.1em;padding:4px 6px}
+  .compare__label{font-size:9px;letter-spacing:.08em;padding:3px 6px}
+  .compare__shot{gap:5px}
   .contact__links{grid-template-columns:1fr}
   .header-cta span{display:none}
   .header-cta{padding:9px 12px}
   .brand__logo{height:36px}
   section[id]{scroll-margin-top:59px}
+}
+@media (max-width:360px){
+  .compare__label{font-size:8px;letter-spacing:.05em;padding:3px 5px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -586,12 +589,12 @@ html.js .reveal.is-in{opacity:1;transform:none}
           <figure class="compare__case">
             <div class="compare__pair">
               <div class="compare__shot">
-                <img src="./assets/compare-hana-sim.jpg" alt="고양 일산동구 하나부동산 건물에 시안을 적용한 디자인 시뮬레이션" width="1200" height="675" loading="lazy">
                 <span class="compare__label">Design Simulation</span>
+                <img src="./assets/compare-hana-sim.jpg" alt="고양 일산동구 하나부동산 건물에 시안을 적용한 디자인 시뮬레이션" width="1200" height="675" loading="lazy">
               </div>
               <div class="compare__shot">
-                <img src="./assets/compare-hana-real.jpg" alt="같은 위치에서 촬영한 하나부동산 외부 간판 실제 시공 사진" width="1200" height="675" loading="lazy">
                 <span class="compare__label compare__label--real">Actual Installation</span>
+                <img src="./assets/compare-hana-real.jpg" alt="같은 위치에서 촬영한 하나부동산 외부 간판 실제 시공 사진" width="1200" height="675" loading="lazy">
               </div>
             </div>
             <figcaption>
@@ -602,12 +605,12 @@ html.js .reveal.is-in{opacity:1;transform:none}
           <figure class="compare__case">
             <div class="compare__pair">
               <div class="compare__shot">
-                <img src="./assets/compare-momo-sim.jpg" alt="충남 서산 모모치과 건물에 시안을 적용한 디자인 시뮬레이션" width="1200" height="675" loading="lazy">
                 <span class="compare__label">Design Simulation</span>
+                <img src="./assets/compare-momo-sim.jpg" alt="충남 서산 모모치과 건물에 시안을 적용한 디자인 시뮬레이션" width="1200" height="675" loading="lazy">
               </div>
               <div class="compare__shot">
-                <img src="./assets/compare-momo-real.jpg" alt="같은 위치에서 촬영한 모모치과 외부 간판 실제 시공 사진" width="1200" height="675" loading="lazy">
                 <span class="compare__label compare__label--real">Actual Installation</span>
+                <img src="./assets/compare-momo-real.jpg" alt="같은 위치에서 촬영한 모모치과 외부 간판 실제 시공 사진" width="1200" height="675" loading="lazy">
               </div>
             </div>
             <figcaption>
