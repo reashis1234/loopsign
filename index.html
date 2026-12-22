@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>루프사인 | 간판 디자인·제작·시공 사인 스튜디오</title>
-<meta name="description" content="루프사인(LoopSign)은 로고 디자인부터 간판 제작·시공까지 진행하는 사인 디자인 스튜디오입니다. 수도권(서울·경기·인천)을 비롯한 전국 현장의 상담과 시공이 가능하며, 부동산·치과·필라테스·카페·사무실 간판 시공 사례와 상담 안내를 확인하세요.">
+<meta name="description" content="루프사인(LoopSign)은 로고 디자인부터 간판 제작·시공까지 진행하는 사인 디자인 스튜디오입니다. 용인 처인구를 중심으로 기흥구·수지구, 화성·동탄, 수원, 서울·인천·경기 전역을 방문해 상담·시공하며, 매장 사진 1장으로 당일 가견적을 안내합니다.">
 <meta name="author" content="루프사인">
 <meta name="application-name" content="루프사인">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -331,11 +331,16 @@ section[id]{scroll-margin-top:66px}
 .process li.process__key{border-color:#4a352e;background:#1a1514}
 .process li.process__key:hover{background:#1e1817;border-color:#6a463b}
 
-/* ---------- region ---------- */
+/* ---------- region (service area & custom quote) ---------- */
 .region{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:34px}
 .region h3{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:650}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.tags li{border:1px solid var(--line);padding:7px 13px;font-size:13.5px;background:var(--white)}
+.areas{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:16px}
+.areas li{display:flex;flex-direction:column;gap:3px;padding:13px 15px 14px;border:1px solid var(--line);background:var(--white)}
+.areas li b{font-size:14.5px;line-height:1.4;font-weight:700;letter-spacing:-0.015em;color:var(--ink)}
+.areas li span{font-size:12.4px;line-height:1.55;color:var(--muted)}
+.areas li.is-core{border-color:var(--accent);box-shadow:inset 3px 0 0 var(--accent);padding-left:18px}
+.areas li.is-core b{color:var(--accent)}
+.areas li.is-wide{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:3px 12px}
 .region__note{margin-top:18px;font-size:13px;color:var(--muted)}
 .region__steps{counter-reset:rs;margin-top:20px;display:grid;gap:16px}
 .region__steps li{position:relative;padding-left:38px;font-size:14px;color:var(--ink-soft)}
@@ -346,6 +351,33 @@ section[id]{scroll-margin-top:66px}
   background:var(--white);color:var(--accent);font-size:11px;font-weight:700;
 }
 .region__steps b{display:block;color:var(--ink);font-weight:650;font-size:14.5px;letter-spacing:-0.01em}
+
+/* ---------- custom quote basis ---------- */
+.basis{margin-top:clamp(44px,5.4vw,68px);padding-top:clamp(30px,4vw,46px);border-top:1px solid var(--line)}
+.basis__head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 40px}
+.basis__title{margin-top:10px;font-size:clamp(1.25rem,2.2vw,1.6rem);line-height:1.32;letter-spacing:-0.025em;font-weight:750;color:var(--ink)}
+.basis__lead{flex:1 1 360px;max-width:54ch;font-size:14.3px;color:var(--ink-soft)}
+.basis__list{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:24px}
+.basis__list li{display:flex;flex-direction:column;padding:20px 17px 22px;background:var(--white);border:1px solid var(--line)}
+.basis__no{font-size:11px;letter-spacing:.18em;font-weight:650;color:var(--accent)}
+.basis__list b{margin-top:10px;font-size:15px;line-height:1.4;letter-spacing:-0.015em;font-weight:700;color:var(--ink)}
+.basis__list p{margin-top:8px;font-size:12.9px;line-height:1.62;color:var(--ink-soft)}
+.review{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-top:14px;padding:22px 26px;background:var(--ink);color:var(--paper)}
+.review__score{display:flex;align-items:baseline;gap:6px;flex:none}
+.review__label{margin-right:4px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:650;color:var(--accent)}
+.review__score strong{font-size:2rem;line-height:1;font-weight:800;letter-spacing:-0.03em;color:var(--white)}
+.review__out{font-size:13px;color:#b9b4ac}
+.review__stars{margin-left:4px;font-size:12px;letter-spacing:.08em;color:#e6a996}
+.review__body{display:flex;flex-direction:column;gap:3px;flex:1 1 240px;min-width:0}
+.review__body b{font-size:14.5px;font-weight:650;letter-spacing:-0.01em;color:var(--white)}
+.review__body span{font-size:12.6px;color:#b9b4ac}
+.review__link{flex:none;display:inline-flex;align-items:center;gap:7px;padding:10px 16px;border:1px solid rgba(255,253,249,.28);font-size:13px;font-weight:650;color:var(--white);transition:background .2s,border-color .2s}
+.review__link:hover{background:var(--accent);border-color:var(--accent)}
+.quote-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;margin-top:10px;padding:22px 26px;background:var(--white);border:1px solid var(--line);border-left:3px solid var(--accent)}
+.quote-cta b{display:block;font-size:15.5px;font-weight:750;letter-spacing:-0.02em;color:var(--ink)}
+.quote-cta p{margin-top:5px;font-size:13.6px;color:var(--ink-soft)}
+.quote-cta p strong{color:var(--accent);font-weight:700}
+.quote-cta .btn{flex:none;padding:12px 18px;font-size:13.5px}
 
 /* ---------- faq ---------- */
 /* 상단 구분선은 .section__head의 border-bottom 한 줄만 사용(FAQ 첫 줄 border-top과의 이중선 방지) */
@@ -439,6 +471,8 @@ html.js .reveal.is-in{opacity:1;transform:none}
   .craft{grid-template-columns:repeat(2,1fr)}
   .process{grid-template-columns:repeat(2,1fr)}
   .region{grid-template-columns:1fr;gap:30px}
+  .basis__list{grid-template-columns:repeat(2,1fr)}
+  .basis__list li:last-child{grid-column:1/-1}
   .contact{grid-template-columns:1fr}
 }
 @media (max-width:920px){
@@ -462,6 +496,13 @@ html.js .reveal.is-in{opacity:1;transform:none}
   .why__item{padding:28px 0}
   .why__item:nth-child(even){padding-left:0;border-left:0}
   .process{grid-template-columns:1fr}
+  .areas{grid-template-columns:1fr}
+  .areas li.is-wide{flex-direction:column;align-items:flex-start}
+  .basis__list{grid-template-columns:1fr}
+  .basis__list li:last-child{grid-column:auto}
+  .review{padding:20px}
+  .quote-cta{padding:20px}
+  .review__link,.quote-cta .btn{width:100%;justify-content:center}
   .prep__list{grid-template-columns:1fr}
   .compare__label{font-size:9px;letter-spacing:.08em;padding:3px 6px}
   .compare__shot{gap:5px}
@@ -1117,21 +1158,36 @@ html.js .reveal.is-in{opacity:1;transform:none}
       <div class="section__head reveal">
         <div>
           <p class="section__no">07 — SERVICE AREA</p>
-          <h2 class="section__title">시공 지역</h2>
+          <h2 class="section__title">시공 지역과 주문제작 기준</h2>
         </div>
         <p class="section__desc">
-          수도권(서울·경기·인천)을 비롯한 전국 현장의 상담과 시공이 가능합니다. 방문 상담 전 전화로 초도 상담을 진행한 뒤, 일정을 협의해 방문드립니다.
+          용인 처인구를 중심으로 기흥구·수지구, 화성·동탄, 수원, 서울·인천·경기 전역의 현장을 직접 방문해 상담·시공합니다. 100% 주문제작이라 정형화된 가격표 대신, 매장 사진과 상호만 보내 주시면 당일 맞춤 가견적을 드립니다.
         </p>
       </div>
       <div class="region reveal">
         <div>
-          <h3>상담·시공 가능 지역</h3>
-          <ul class="tags">
-            <li>서울</li>
-            <li>경기</li>
-            <li>인천</li>
-            <li>수도권 전역</li>
-            <li>전국 현장</li>
+          <h3>핵심 시공 지역</h3>
+          <ul class="areas">
+            <li class="is-core">
+              <b>용인 처인구</b>
+              <span>포곡 · 모현 · 역북 · 유림 · 고림 등</span>
+            </li>
+            <li>
+              <b>용인 기흥구 · 수지구</b>
+              <span>기흥구 · 수지구 전역</span>
+            </li>
+            <li>
+              <b>화성 · 동탄</b>
+              <span>화성시 · 동탄신도시</span>
+            </li>
+            <li>
+              <b>수원</b>
+              <span>수원시 전역</span>
+            </li>
+            <li class="is-wide">
+              <b>서울 · 인천 · 경기 전역</b>
+              <span>수도권 전역 · 지방 현장은 일정 협의</span>
+            </li>
           </ul>
           <p class="region__note">수도권은 물론 지방 현장도 일정을 협의해 방문 상담과 시공을 진행합니다. 시공 사례는 네이버 블로그에서 지역별로 확인할 수 있습니다.</p>
         </div>
@@ -1143,6 +1199,65 @@ html.js .reveal.is-in{opacity:1;transform:none}
             <li><b>현장 방문</b>실측과 함께 설치 위치·전기·마감 상태를 확인합니다.</li>
           </ol>
           <p class="region__note">지방 현장의 경우 거리에 따라 출장비용이 발생할 수 있습니다. 방문 전에 미리 안내드립니다.</p>
+        </div>
+      </div>
+
+      <div class="basis reveal">
+        <div class="basis__head">
+          <div>
+            <p class="section__no">CUSTOM QUOTE STANDARD</p>
+            <h3 class="basis__title">견적을 결정하는 다섯 가지 기준</h3>
+          </div>
+          <p class="basis__lead">같은 크기의 간판이라도 소재와 조명, 설치 환경에 따라 제작 방식이 달라집니다. 정형화된 가격표 대신 아래 다섯 가지 기준으로 현장에 맞는 견적을 안내드립니다.</p>
+        </div>
+        <ol class="basis__list">
+          <li>
+            <span class="basis__no">01</span>
+            <b>간판 종류 · 크기</b>
+            <p>외부 간판, 돌출간판, 실내 사인, 로고월, 네온 등 종류와 가로 폭·글자 높이에 따라 제작 공정이 달라집니다.</p>
+          </li>
+          <li>
+            <span class="basis__no">02</span>
+            <b>소재 · 마감</b>
+            <p>갈바 아크릴, 스카시(스텐·아크릴), 플렉스 등 소재와 마감 방식에 따라 질감과 내구성이 달라집니다.</p>
+          </li>
+          <li>
+            <span class="basis__no">03</span>
+            <b>조명 사양</b>
+            <p>전광·후광·비조명 여부와 LED 밝기·색온도 등 조명 사양에 따라 낮과 밤의 인상이 달라집니다.</p>
+          </li>
+          <li>
+            <span class="basis__no">04</span>
+            <b>설치 환경 · 높이</b>
+            <p>외벽 마감 재질과 설치 위치·높이, 스카이 장비(고소작업차) 사용 여부를 확인합니다.</p>
+          </li>
+          <li>
+            <span class="basis__no">05</span>
+            <b>기존 간판 철거 · 허가</b>
+            <p>기존 간판의 철거·폐기 필요 여부와 옥외광고물 표시 허가·신고 대상인지 확인합니다.</p>
+          </li>
+        </ol>
+
+        <div class="review">
+          <div class="review__score">
+            <span class="review__label">Kmong</span>
+            <strong>4.9</strong>
+            <span class="review__out">/ 5.0</span>
+            <span class="review__stars" aria-hidden="true">★★★★★</span>
+          </div>
+          <div class="review__body">
+            <b>크몽 평점 4.9 · 리뷰 12건</b>
+            <span>옥외광고사 자격 보유 · 세금계산서 발행 가능</span>
+          </div>
+          <a class="review__link" href="https://kmong.com/@%EB%A3%A8%ED%94%84%EC%82%AC%EC%9D%B8" target="_blank" rel="noopener noreferrer">크몽 후기 보러가기 <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="quote-cta">
+          <div>
+            <b>100% 주문제작 — 정형화된 가격표는 없습니다.</b>
+            <p>매장 사진과 상호만 보내 주시면 <strong>당일 맞춤 가견적</strong>을 먼저 안내드립니다. 최종 견적은 현장 실측 후 확정됩니다.</p>
+          </div>
+          <a class="btn btn--primary" href="#contact">사진 1장으로 당일 가견적 받기</a>
         </div>
       </div>
     </div>
@@ -1168,8 +1283,16 @@ html.js .reveal.is-in{opacity:1;transform:none}
           <p>방문 상담은 무료로 진행합니다. 현장 위치와 업종, 대략적인 예산을 알려주시면 방문 일정을 잡고, 실측 후 사양에 맞춰 견적을 안내드립니다. (지방 현장의 경우 출장비용이 발생할 수 있습니다.)</p>
         </details>
         <details>
-          <summary>어느 지역까지 시공하나요?</summary>
-          <p>수도권(서울·경기·인천)을 비롯한 전국 현장의 상담과 시공이 가능합니다. 방문 상담 전 전화로 초도 상담을 진행한 뒤, 일정을 협의해 방문드립니다. 지방 현장의 경우 거리에 따라 출장비용이 발생할 수 있습니다.</p>
+          <summary>용인 처인구 외 다른 지역도 시공 가능한가요?</summary>
+          <p>가능합니다. 용인 처인구(포곡·모현·역북·유림·고림 등)를 중심으로 용인 기흥구·수지구, 화성·동탄, 수원은 물론 서울·인천·경기 전역과 지방 현장까지 일정을 협의해 방문 상담과 시공을 진행합니다. 지방 현장의 경우 거리에 따라 출장비용이 발생할 수 있습니다.</p>
+        </details>
+        <details>
+          <summary>미리 참고 가격을 알 수 없나요?</summary>
+          <p>간판은 크기·소재·조명·설치 환경에 맞춰 100% 주문제작하기 때문에 정형화된 가격표를 두고 있지 않습니다. 매장 사진과 상호만 보내 주시면 당일 맞춤 가견적으로 범위를 먼저 안내드리고, 최종 견적은 현장 실측 후 확정됩니다.</p>
+        </details>
+        <details>
+          <summary>옥외광고 허가나 세금계산서 발행도 되나요?</summary>
+          <p>옥외광고사 자격을 보유하고 있어 옥외광고물 표시 허가·신고가 필요한 현장은 절차를 안내해 드립니다. 세금계산서 발행도 가능합니다.</p>
         </details>
         <details>
           <summary>로고 디자인만 의뢰할 수 있나요?</summary>
@@ -1309,7 +1432,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
 {
   "@context": "https://schema.org",
   "@type": ["LocalBusiness", "ProfessionalService"],
-  "@id": "#loopsign",
+  "@id": "https://loopsign.pages.dev/#loopsign",
   "url": "https://loopsign.pages.dev/",
   "image": "https://loopsign.pages.dev/assets/hero.jpg",
   "name": "루프사인",
@@ -1326,11 +1449,14 @@ html.js .reveal.is-in{opacity:1;transform:none}
     "addressCountry": "KR"
   },
   "areaServed": [
-    { "@type": "AdministrativeArea", "name": "수도권" },
-    { "@type": "City", "name": "서울특별시" },
+    { "@type": "AdministrativeArea", "name": "용인시 처인구" },
+    { "@type": "AdministrativeArea", "name": "용인시 기흥구" },
+    { "@type": "AdministrativeArea", "name": "용인시 수지구" },
+    { "@type": "City", "name": "화성시" },
+    { "@type": "City", "name": "수원시" },
     { "@type": "AdministrativeArea", "name": "경기도" },
-    { "@type": "City", "name": "인천광역시" },
-    { "@type": "Country", "name": "대한민국" }
+    { "@type": "City", "name": "서울특별시" },
+    { "@type": "City", "name": "인천광역시" }
   ],
   "contactPoint": [
     {
@@ -1344,7 +1470,8 @@ html.js .reveal.is-in{opacity:1;transform:none}
   "sameAs": [
     "https://blog.naver.com/loopsign26",
     "https://www.instagram.com/loopsign.studio/",
-    "https://pf.kakao.com/_DRxmnX"
+    "https://pf.kakao.com/_DRxmnX",
+    "https://kmong.com/@%EB%A3%A8%ED%94%84%EC%82%AC%EC%9D%B8"
   ],
   "knowsAbout": [
     "간판 디자인",
@@ -1379,6 +1506,33 @@ html.js .reveal.is-in{opacity:1;transform:none}
 }
 </script>
 
+<!-- ===== 구조화 데이터: 맞춤 간판 제작·시공 서비스(Service) ===== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://loopsign.pages.dev/#custom-sign-service",
+  "name": "맞춤 간판 제작·시공",
+  "serviceType": "간판 제작·시공",
+  "description": "루프사인은 외부 간판, 돌출간판, 실내 사인, 로고월, 네온 사인을 100% 주문제작으로 디자인·제작·시공합니다. 간판 종류·크기, 소재·마감, 조명 사양, 설치 환경·높이, 기존 간판 철거·허가 여부를 기준으로 견적을 산정하며, 정형화된 가격표 대신 매장 사진과 상호만 보내 주시면 당일 맞춤 가견적을 안내드립니다.",
+  "provider": { "@id": "https://loopsign.pages.dev/#loopsign" },
+  "areaServed": [
+    { "@type": "AdministrativeArea", "name": "용인시 처인구" },
+    { "@type": "AdministrativeArea", "name": "용인시 기흥구" },
+    { "@type": "AdministrativeArea", "name": "용인시 수지구" },
+    { "@type": "City", "name": "화성시" },
+    { "@type": "City", "name": "수원시" },
+    { "@type": "AdministrativeArea", "name": "경기도" },
+    { "@type": "City", "name": "서울특별시" },
+    { "@type": "City", "name": "인천광역시" }
+  ],
+  "audience": {
+    "@type": "BusinessAudience",
+    "audienceType": "상가·사무실·병의원 등 상업 공간"
+  }
+}
+</script>
+
 <!-- ===== 구조화 데이터: FAQ ===== -->
 <script type="application/ld+json">
 {
@@ -1403,10 +1557,26 @@ html.js .reveal.is-in{opacity:1;transform:none}
     },
     {
       "@type": "Question",
-      "name": "어느 지역까지 시공하나요?",
+      "name": "용인 처인구 외 다른 지역도 시공 가능한가요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "수도권(서울·경기·인천)을 비롯한 전국 현장의 상담과 시공이 가능합니다. 방문 상담 전 전화로 초도 상담을 진행한 뒤, 일정을 협의해 방문드립니다. 지방 현장의 경우 거리에 따라 출장비용이 발생할 수 있습니다."
+        "text": "가능합니다. 용인 처인구(포곡·모현·역북·유림·고림 등)를 중심으로 용인 기흥구·수지구, 화성·동탄, 수원은 물론 서울·인천·경기 전역과 지방 현장까지 일정을 협의해 방문 상담과 시공을 진행합니다. 지방 현장의 경우 거리에 따라 출장비용이 발생할 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "미리 참고 가격을 알 수 없나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "간판은 크기·소재·조명·설치 환경에 맞춰 100% 주문제작하기 때문에 정형화된 가격표를 두고 있지 않습니다. 매장 사진과 상호만 보내 주시면 당일 맞춤 가견적으로 범위를 먼저 안내드리고, 최종 견적은 현장 실측 후 확정됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "옥외광고 허가나 세금계산서 발행도 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "옥외광고사 자격을 보유하고 있어 옥외광고물 표시 허가·신고가 필요한 현장은 절차를 안내해 드립니다. 세금계산서 발행도 가능합니다."
       }
     },
     {
