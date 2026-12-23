@@ -224,7 +224,9 @@ section[id]{scroll-margin-top:66px}
 .branding-note strong{font-size:15.5px;font-weight:750;letter-spacing:-0.02em;color:var(--ink)}
 .branding-note span{flex:1 1 420px;min-width:0;font-size:13.8px;color:var(--ink-soft)}
 .branding-note b{color:var(--ink);font-weight:650}
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 34px}
+.filters{display:grid;gap:10px;margin:28px 0 18px}
+.filter-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.filter-label{flex:none;min-width:62px;font-size:11px;letter-spacing:.12em;font-weight:650;color:var(--muted)}
 .chip{
   border:1px solid var(--line);background:transparent;color:var(--ink-soft);
   border-radius:999px;padding:8px 15px;font-size:13px;font-family:inherit;
@@ -232,11 +234,16 @@ section[id]{scroll-margin-top:66px}
 }
 .chip:hover{border-color:var(--ink);color:var(--ink)}
 .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--white)}
+.filter-count{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:0 0 22px;font-size:12.5px;color:var(--muted)}
+.filter-reset{border:0;background:none;padding:0 0 2px;font:inherit;font-size:12.5px;font-weight:650;color:var(--ink);border-bottom:1px solid var(--line);cursor:pointer}
+.filter-reset:hover{border-bottom-color:var(--accent);color:var(--accent)}
+.filter-empty{padding:34px 20px;border:1px dashed var(--line);background:var(--white);text-align:center;font-size:14px;color:var(--ink-soft)}
+.filter-empty[hidden],.gallery[hidden]{display:none}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,2.4vw,32px)}
 .branding-gallery{margin-top:30px}
 .card{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line)}
 .card[hidden]{display:none}
-.card__media{position:relative;display:block;overflow:hidden;background:var(--paper-2)}
+.card__media{position:relative;display:block;width:100%;padding:0;border:0;font:inherit;color:inherit;text-align:left;cursor:zoom-in;appearance:none;-webkit-appearance:none;overflow:hidden;background:var(--paper-2)}
 .card__media img{
   width:100%;aspect-ratio:4/5;object-fit:cover;
   transition:transform .5s cubic-bezier(.2,.7,.2,1);
@@ -267,6 +274,15 @@ section[id]{scroll-margin-top:66px}
 }
 .card__link:hover{border-bottom-color:var(--accent);color:var(--accent)}
 .card__link span{font-size:13px}
+.card__actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px}
+.card__actions .card__link{margin-top:0}
+.card__more{
+  display:inline-flex;align-items:center;gap:6px;padding:0 0 3px;border:0;border-bottom:1px solid var(--ink);
+  background:none;font:inherit;font-size:13px;font-weight:650;color:var(--ink);cursor:pointer;
+  transition:border-color .2s,color .2s;
+}
+.card__more:hover{border-bottom-color:var(--accent);color:var(--accent)}
+.card__more span{font-size:13px}
 
 /* ---------- story ---------- */
 .stories{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,2vw,28px);margin-top:34px}
@@ -470,6 +486,87 @@ section[id]{scroll-margin-top:66px}
 html.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
 html.js .reveal.is-in{opacity:1;transform:none}
 
+/* ---------- before / after slider ---------- */
+.ba{max-width:920px;margin:clamp(30px,4.4vw,48px) auto 0}
+.ba__stage{
+  --ba:50%;position:relative;overflow:hidden;aspect-ratio:966/876;
+  background:#1a1a1c;cursor:ew-resize;touch-action:pan-y;
+  user-select:none;-webkit-user-select:none;
+}
+.ba__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;user-select:none;-webkit-user-drag:none}
+.ba__before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--ba)) 0 0);will-change:clip-path}
+.ba__label{
+  position:absolute;top:14px;z-index:3;pointer-events:none;
+  padding:5px 10px;font-size:10.5px;font-weight:650;letter-spacing:.14em;text-transform:uppercase;line-height:1.4;
+}
+.ba__label--before{left:14px;background:rgba(17,17,18,.78);color:#fff}
+.ba__label--after{right:14px;background:var(--accent);color:#fff}
+.ba__line{position:absolute;top:0;bottom:0;left:var(--ba);width:2px;margin-left:-1px;z-index:2;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.16);pointer-events:none}
+.ba__handle{
+  position:absolute;top:50%;left:var(--ba);transform:translate(-50%,-50%);z-index:3;pointer-events:none;
+  display:grid;place-items:center;width:46px;height:46px;border-radius:50%;
+  background:var(--white);color:var(--ink);box-shadow:0 6px 20px rgba(0,0,0,.35);
+  transition:transform .16s ease;
+}
+.ba__handle svg{width:20px;height:20px}
+.ba__stage:active .ba__handle,.ba__stage:focus-visible .ba__handle{transform:translate(-50%,-50%) scale(1.07)}
+.ba__caption{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 24px;margin-top:18px}
+.ba__cap-main{flex:1 1 320px;min-width:0}
+.ba__title{font-size:16.5px;font-weight:700;letter-spacing:-.02em;color:var(--white)}
+.ba__meta{margin-top:4px;font-size:13.2px;line-height:1.6;color:#b9b4ac}
+.ba__link{
+  flex:none;display:inline-flex;align-items:center;gap:6px;padding-bottom:3px;
+  font-size:13px;font-weight:650;color:var(--white);border-bottom:1px solid rgba(255,253,249,.35);
+  transition:border-color .2s,color .2s;
+}
+.ba__link:hover{border-bottom-color:var(--accent);color:#e6a996}
+.ba__note{margin-top:14px;font-size:12.4px;line-height:1.7;color:#8c877f;max-width:84ch}
+
+/* ---------- work detail modal ---------- */
+.modal{
+  position:relative;width:min(1040px,calc(100vw - 32px));max-width:none;max-height:92vh;
+  padding:0;border:0;margin:auto;background:var(--white);color:var(--ink);
+  box-shadow:0 30px 80px rgba(0,0,0,.45);overflow:hidden;
+}
+.modal::backdrop{background:rgba(11,11,12,.76);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+.modal[open]{display:flex;flex-direction:column}
+.modal__scroll{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);flex:1;min-height:0;overflow:hidden}
+.modal__media{display:flex;align-items:center;justify-content:center;min-height:0;background:#0b0b0c}
+.modal__media img{width:100%;height:100%;max-height:86vh;object-fit:contain}
+.modal__body{padding:clamp(22px,3vw,38px);overflow-y:auto;min-height:0}
+.modal__close{
+  position:absolute;top:12px;right:12px;z-index:3;display:grid;place-items:center;
+  width:42px;height:42px;padding:0;border:1px solid rgba(17,17,18,.16);border-radius:999px;
+  background:rgba(255,253,249,.95);color:var(--ink);cursor:pointer;transition:background .2s,color .2s;
+}
+.modal__close:hover{background:var(--ink);color:#fff}
+.modal__close svg{width:16px;height:16px}
+.modal__badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.modal__badge{display:inline-block;padding:4px 9px;font-size:11px;font-weight:650;letter-spacing:.03em;line-height:1.5;background:var(--ink);color:var(--white)}
+.modal__badge--accent{background:var(--accent)}
+.modal__badge--line{background:transparent;border:1px solid var(--line);color:var(--ink-soft)}
+.modal__title{font-size:clamp(1.35rem,2.2vw,1.7rem);line-height:1.32;letter-spacing:-.025em;font-weight:750}
+.modal__desc{margin-top:12px;font-size:14.6px;line-height:1.75;color:var(--ink-soft)}
+.modal__info{margin:22px 0 0;border-top:1px solid var(--line)}
+.modal__info > div{display:grid;grid-template-columns:78px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.modal__info > div[hidden]{display:none}
+.modal__info dt{padding-top:2px;font-size:11.5px;letter-spacing:.08em;font-weight:650;color:var(--muted)}
+.modal__info dd{margin:0;font-size:13.8px;line-height:1.65;color:var(--ink)}
+.modal__actions{display:grid;gap:8px;margin-top:22px}
+.modal__kakao{
+  display:flex;align-items:center;justify-content:center;gap:9px;padding:15px 18px;
+  background:#fee500;border:1px solid #e3cc00;color:#191919;
+  font-size:15px;font-weight:800;letter-spacing:-.01em;transition:background .2s,border-color .2s;
+}
+.modal__kakao:hover{background:#f7dd00;border-color:#d3bd00}
+.modal__kakao svg{width:20px;height:20px;flex:none}
+.modal__blog{
+  display:flex;align-items:center;justify-content:center;gap:8px;padding:13px 16px;
+  border:1px solid var(--line);font-size:13.5px;font-weight:650;color:var(--ink);transition:border-color .2s,color .2s;
+}
+.modal__blog:hover{border-color:var(--ink);color:var(--accent)}
+html.modal-open{overflow:hidden}
+
 /* ---------- responsive ---------- */
 @media (max-width:1024px){
   .hero__grid{grid-template-columns:1fr}
@@ -520,11 +617,26 @@ html.js .reveal.is-in{opacity:1;transform:none}
   .prep__list{grid-template-columns:1fr}
   .compare__label{font-size:9px;letter-spacing:.08em;padding:3px 6px}
   .compare__shot{gap:5px}
+  .filter-label{flex-basis:100%;min-width:0}
+  .ba__handle{width:40px;height:40px}
+  .ba__handle svg{width:18px;height:18px}
+  .ba__label{top:10px;font-size:9.5px;padding:4px 8px}
+  .ba__label--before{left:10px}
+  .ba__label--after{right:10px}
+  .ba__link{white-space:nowrap}
   .contact__links{grid-template-columns:1fr}
   .header-cta span{display:none}
   .header-cta{padding:9px 12px}
   .brand__logo{height:36px}
   section[id]{scroll-margin-top:59px}
+}
+@media (max-width:860px){
+  .modal{width:calc(100vw - 20px);max-height:92dvh}
+  .modal__scroll{grid-template-columns:1fr;overflow-y:auto}
+  .modal__media{max-height:42dvh}
+  .modal__media img{height:auto;max-height:42dvh}
+  .modal__body{overflow:visible;padding:20px 18px 24px}
+  .modal__close{top:10px;right:10px;width:38px;height:38px}
 }
 @media (max-width:360px){
   .compare__label{font-size:8px;letter-spacing:.05em;padding:3px 5px}
@@ -553,6 +665,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
     </a>
     <nav class="nav" aria-label="주요 섹션">
       <a href="#why">루프사인의 기준</a>
+      <a href="#before-after">비포·애프터</a>
       <a href="#works">시공 사례</a>
       <a href="#branding">브랜딩·로고</a>
       <a href="#craft">소재·마감</a>
@@ -701,215 +814,304 @@ html.js .reveal.is-in{opacity:1;transform:none}
     </div>
   </section>
 
+  <!-- ================= BEFORE / AFTER ================= -->
+  <section class="section section--dark" id="before-after">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <div>
+          <p class="section__no">02 — BEFORE &amp; AFTER</p>
+          <h2 class="section__title">시공 전과 후를<br>직접 밀어 비교해 보세요</h2>
+        </div>
+        <p class="section__desc">
+          같은 건물, 같은 자리에서 촬영한 실제 시공 전·후 사진입니다. 가운데 손잡이를 좌우로 밀어 간판이 설치되기 전과 후를 비교해 보세요.
+        </p>
+      </div>
+
+      <figure class="ba reveal" data-ba>
+        <div class="ba__stage" data-ba-stage role="slider" tabindex="0" aria-label="탄탄필라테스 외부 사인 시공 전후 비교" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="시공 전 50%, 시공 후 50%">
+          <img class="ba__img" src="./assets/ba-tantan-after.jpg" alt="시공 후 — 수원 영통구 건물 외벽에 설치된 1:1 탄탄필라테스 5층 화이트 채널문자 간판" width="966" height="876" loading="lazy" decoding="async">
+          <div class="ba__before" data-ba-before>
+            <img class="ba__img" src="./assets/ba-tantan-before.jpg" alt="시공 전 — 간판을 설치하기 전 같은 건물 외벽" width="966" height="876" loading="lazy" decoding="async">
+          </div>
+          <span class="ba__label ba__label--before">Before · 시공 전</span>
+          <span class="ba__label ba__label--after">After · 시공 후</span>
+          <span class="ba__line" aria-hidden="true"></span>
+          <span class="ba__handle" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 6 4.5 12l5 6M14.5 6l5 6-5 6"/></svg>
+          </span>
+        </div>
+        <figcaption class="ba__caption">
+          <div class="ba__cap-main">
+            <p class="ba__title">탄탄필라테스 외부 사인</p>
+            <p class="ba__meta">수원 영통구 · 외부 간판 · 레드 ‘1:1’ 포인트 + 화이트 채널문자 + ‘5층’ 표기</p>
+          </div>
+          <a class="ba__link" href="https://blog.naver.com/loopsign26/224513836713" target="_blank" rel="noopener noreferrer">현장 스토리 보기 <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+      <p class="ba__note reveal">두 사진 모두 루프사인이 촬영한 실제 현장 사진이며, 비교를 위해 시공 전 사진은 시공 후 사진과 같은 구도로 원근을 맞췄습니다.</p>
+    </div>
+  </section>
+
   <!-- ================= WORKS ================= -->
   <section class="section section--paper2" id="works">
     <div class="wrap">
       <div class="section__head reveal">
         <div>
-          <p class="section__no">02 — SELECTED WORKS</p>
+          <p class="section__no">03 — SELECTED WORKS</p>
           <h2 class="section__title">시공 사례</h2>
         </div>
         <p class="section__desc">
-          외부 간판, 돌출간판, 입간판, 실내 사인, 로고월까지. 사진을 누르면 각 작업의 과정을 담은 네이버 블로그 글로 이동하며, 모든 사례는 루프사인이 직접 디자인·시공한 기록입니다.
+          외부 간판, 돌출간판, 입간판, 실내 사인, 로고월까지. 사진을 누르면 상세 정보와 ‘이 스타일로 문의’ 버튼이 열리고, 각 작업의 시공 과정은 네이버 블로그에서 이어서 볼 수 있습니다. 모든 사례는 루프사인이 직접 디자인·시공한 기록입니다.
         </p>
       </div>
 
       <div class="filters" role="group" aria-label="사례 분류 필터">
-        <button class="chip" type="button" data-filter="all" aria-pressed="true">전체</button>
-        <button class="chip" type="button" data-filter="standing" aria-pressed="false">입간판</button>
-        <button class="chip" type="button" data-filter="realestate" aria-pressed="false">부동산</button>
-        <button class="chip" type="button" data-filter="clinic" aria-pressed="false">병원·치과</button>
-        <button class="chip" type="button" data-filter="fitness" aria-pressed="false">필라테스·운동</button>
-        <button class="chip" type="button" data-filter="fnb" aria-pressed="false">카페·식당·펍</button>
-        <button class="chip" type="button" data-filter="office" aria-pressed="false">오피스·사무실</button>
-        <button class="chip" type="button" data-filter="retail" aria-pressed="false">상가·안내</button>
+        <div class="filter-row" role="group" aria-label="업종별 빠른 필터">
+          <span class="filter-label" aria-hidden="true">업종별</span>
+          <button class="chip" type="button" data-filter-group="industry" data-filter="all" aria-pressed="true">전체 업종</button>
+          <button class="chip" type="button" data-filter-group="industry" data-filter="clinic" aria-pressed="false">병원·치과</button>
+          <button class="chip" type="button" data-filter-group="industry" data-filter="realestate" aria-pressed="false">부동산</button>
+          <button class="chip" type="button" data-filter-group="industry" data-filter="fitness" aria-pressed="false">운동·레저</button>
+          <button class="chip" type="button" data-filter-group="industry" data-filter="fnb" aria-pressed="false">카페·식당·펍</button>
+          <button class="chip" type="button" data-filter-group="industry" data-filter="office" aria-pressed="false">오피스·사무실</button>
+          <button class="chip" type="button" data-filter-group="industry" data-filter="retail" aria-pressed="false">스튜디오·상가</button>
+        </div>
+        <div class="filter-row" role="group" aria-label="시공 유형 필터">
+          <span class="filter-label" aria-hidden="true">시공 유형</span>
+          <button class="chip" type="button" data-filter-group="type" data-filter="all" aria-pressed="true">전체 유형</button>
+          <button class="chip" type="button" data-filter-group="type" data-filter="standing" aria-pressed="false">입간판</button>
+          <button class="chip" type="button" data-filter-group="type" data-filter="exterior" aria-pressed="false">외부 간판</button>
+          <button class="chip" type="button" data-filter-group="type" data-filter="interior" aria-pressed="false">실내 사인·로고월</button>
+          <button class="chip" type="button" data-filter-group="type" data-filter="wayfinding" aria-pressed="false">안내 사인</button>
+        </div>
       </div>
+      <p class="filter-count" aria-live="polite"><span data-filter-count>전체 13건</span><button class="filter-reset" type="button" data-filter-reset hidden>필터 초기화</button></p>
 
       <div class="gallery" id="gallery">
 
         <!-- NEW. SENNE MAISON STUDIO 입간판 (2026-12-21) -->
-        <article class="card" data-cat="standing">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224525568854" target="_blank" rel="noopener noreferrer" aria-label="SENNE MAISON STUDIO 입간판 시공 사례 — 네이버 블로그에서 보기 (새 창)">
+        <article class="card" data-industry="retail" data-industry-label="스튜디오" data-type="standing" data-type-label="입간판" data-region="" data-composition="아치형 갈바 프레임(브론즈 펄 도장) · 아이보리 판 · 브라운 시트 컷팅 모노그램·상호" data-point="판을 프레임에 가득 채우지 않아 아치의 곡선과 여백이 함께 보입니다.">
+          <button class="card__media" type="button" data-modal-open aria-label="SENNE MAISON STUDIO 입간판 상세 보기">
             <img src="./assets/work-senne-maison.jpg" alt="스튜디오 앞에 세워진 브론즈 아치형 프레임과 아이보리 판의 SENNE MAISON STUDIO 입간판" width="936" height="1169" loading="lazy">
             <span class="card__badge">스튜디오 입간판</span>
-          </a>
+          </button>
           <div class="card__body">
             <p class="card__kicker"><span class="card__tag">Standing Sign</span>스튜디오·입간판</p>
             <h3 class="card__title">SENNE MAISON STUDIO 입간판</h3>
             <p class="card__desc">스튜디오의 차분한 분위기에 맞춰 아치형 갈바 프레임에 브론즈 펄 도장을 입히고, 아이보리 판 중앙에 모노그램과 상호를 담았습니다. 판을 프레임에 가득 채우지 않아 아치의 곡선과 여백이 함께 보입니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224525568854" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
+            <div class="card__actions">
+              <button class="card__more" type="button" data-modal-open>자세히 보기 <span aria-hidden="true">→</span></button>
+              <a class="card__link" href="https://blog.naver.com/loopsign26/224525568854" target="_blank" rel="noopener noreferrer">블로그에서 보기 <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
 
         <!-- 1. 탄탄필라테스 -->
-        <article class="card" data-cat="fitness">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224512296475" target="_blank" rel="noopener noreferrer" aria-label="탄탄필라테스 외부 간판 시공 사례 — 네이버 블로그에서 보기 (새 창)">
+        <article class="card" data-industry="fitness" data-industry-label="필라테스" data-type="exterior" data-type-label="외부 간판" data-region="수원 영통구" data-composition="레드 ‘1:1’ 포인트 · 화이트 채널문자 상호 · ‘5층’ 표기" data-point="건물 밖에서 상호와 올라갈 층을 한 번에 읽습니다.">
+          <button class="card__media" type="button" data-modal-open aria-label="탄탄필라테스 외부 사인 상세 보기">
             <img src="./assets/work-tantan-pilates.jpg" alt="수원 영통구 건물 외벽에 설치된 1:1 탄탄필라테스 5층 채널문자 간판" width="936" height="1169" loading="lazy">
             <span class="card__badge">수원 영통구</span>
-          </a>
+          </button>
           <div class="card__body">
             <p class="card__kicker"><span class="card__tag">Exterior</span>필라테스·외부 간판</p>
             <h3 class="card__title">탄탄필라테스 외부 사인</h3>
             <p class="card__desc">5층에 있는 공간을 위해 ‘1:1’ 레드 포인트와 상호, ‘5층’ 표기를 하나의 사인에 담았습니다. 건물 밖에서 이름과 올라갈 층을 한 번에 읽습니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224512296475" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
+            <div class="card__actions">
+              <button class="card__more" type="button" data-modal-open>자세히 보기 <span aria-hidden="true">→</span></button>
+              <a class="card__link" href="https://blog.naver.com/loopsign26/224512296475" target="_blank" rel="noopener noreferrer">블로그에서 보기 <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
 
         <!-- 2. 광교역 부동산 -->
-        <article class="card" data-cat="realestate">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224497493128" target="_blank" rel="noopener noreferrer" aria-label="광교역 부동산 간판 시공 사례 — 네이버 블로그에서 보기 (새 창)">
+        <article class="card" data-industry="realestate" data-industry-label="부동산" data-type="exterior" data-type-label="외부 간판" data-region="수원 광교" data-composition="역명판 모티브 메인 간판 · 노선도 그래픽 · 그라데이션 창면 시트" data-point="상호에 담긴 ‘광교역’을 지하철 안내사인 모티브로 옮겼습니다.">
+          <button class="card__media" type="button" data-modal-open aria-label="광교역 부동산 상세 보기">
             <img src="./assets/work-gwanggyo-realestate.jpg" alt="수원 광교역 인근 공인중개사 사무소의 역명판 모티브 외부 간판" width="936" height="717" loading="lazy">
             <span class="card__badge">수원 광교</span>
-          </a>
+          </button>
           <div class="card__body">
             <p class="card__kicker"><span class="card__tag">Exterior</span>부동산·외부 간판</p>
             <h3 class="card__title">광교역 부동산</h3>
             <p class="card__desc">상호에 담긴 ‘광교역’을 공간 전체에서 경험하도록, 지하철 역명판과 노선도 그래픽을 하나의 사인 컨셉으로 옮겼습니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224497493128" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
+            <div class="card__actions">
+              <button class="card__more" type="button" data-modal-open>자세히 보기 <span aria-hidden="true">→</span></button>
+              <a class="card__link" href="https://blog.naver.com/loopsign26/224497493128" target="_blank" rel="noopener noreferrer">블로그에서 보기 <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
 
         <!-- 3. 하나부동산 -->
-        <article class="card" data-cat="realestate">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224510100628" target="_blank" rel="noopener noreferrer" aria-label="하나부동산 외부 사인 시공 사례 — 네이버 블로그에서 보기 (새 창)">
+        <article class="card" data-industry="realestate" data-industry-label="부동산" data-type="exterior" data-type-label="외부 간판" data-region="고양 일산동구" data-composition="레드·옐로 정면 사인 · 모서리 세로형 프레임 · 창문 그래픽" data-point="정면에서는 상호와 연락처가, 측면에서는 세로형 프레임이 먼저 보입니다.">
+          <button class="card__media" type="button" data-modal-open aria-label="하나부동산 상세 보기">
             <img src="./assets/work-hana-realestate.jpg" alt="고양 일산동구 하나부동산 건물의 정면 사인과 모서리 세로형 프레임" width="936" height="1169" loading="lazy">
             <span class="card__badge">고양 일산</span>
-          </a>
+          </button>
           <div class="card__body">
             <p class="card__kicker"><span class="card__tag">Exterior</span>부동산·외부 사인</p>
             <h3 class="card__title">하나부동산</h3>
             <p class="card__desc">정면에서는 상호와 연락처가, 측면에서는 세로형 프레임이 먼저 보이도록. 어느 방향에서 접근해도 사무소를 알아볼 수 있게 구성했습니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224510100628" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
+            <div class="card__actions">
+              <button class="card__more" type="button" data-modal-open>자세히 보기 <span aria-hidden="true">→</span></button>
+              <a class="card__link" href="https://blog.naver.com/loopsign26/224510100628" target="_blank" rel="noopener noreferrer">블로그에서 보기 <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
 
         <!-- 4. 모모치과 외부 -->
-        <article class="card" data-cat="clinic">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224516246194" target="_blank" rel="noopener noreferrer" aria-label="모모치과 외부 간판 시공 사례 — 네이버 블로그에서 보기 (새 창)">
+        <article class="card" data-industry="clinic" data-industry-label="치과" data-type="exterior" data-type-label="외부 간판" data-region="충남 서산" data-composition="치아 심볼 + 상호 채널문자 · 경관조명 · 화이트 바탕 돌출간판" data-point="꺾인 외벽 두 면을 따라 로고와 상호를 이어 배치했습니다.">
+          <button class="card__media" type="button" data-modal-open aria-label="모모치과 치과간판 상세 보기">
             <img src="./assets/work-momo-dental-out.jpg" alt="충남 서산 모모치과 건물 외벽 두 면에 이어진 치아 심볼과 상호 간판" width="936" height="1169" loading="lazy">
             <span class="card__badge">충남 서산</span>
-          </a>
+          </button>
           <div class="card__body">
             <p class="card__kicker"><span class="card__tag">Exterior</span>치과·외부 간판</p>
             <h3 class="card__title">모모치과 치과간판</h3>
             <p class="card__desc">꺾인 외벽을 따라 두 면에 로고와 상호를 배치하고, 경관조명과 측면 돌출간판을 더했습니다. 야간에도 위치를 알아볼 수 있는 외관입니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224516246194" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
+            <div class="card__actions">
+              <button class="card__more" type="button" data-modal-open>자세히 보기 <span aria-hidden="true">→</span></button>
+              <a class="card__link" href="https://blog.naver.com/loopsign26/224516246194" target="_blank" rel="noopener noreferrer">블로그에서 보기 <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
 
         <!-- 5. 모모치과 실내 -->
-        <article class="card" data-cat="clinic">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224520582437" target="_blank" rel="noopener noreferrer" aria-label="모모치과 실내 사인 시공 사례 — 네이버 블로그에서 보기 (새 창)">
+        <article class="card" data-industry="clinic" data-industry-label="치과" data-type="interior" data-type-label="실내 사인" data-region="충남 서산" data-composition="출입구 상부 아크릴 스카시 로고사인 · 유리 도어 그래픽 · 우드 벽 화이트 입체문자 로고월 · 곡선 벽 로고사인" data-point="서로 다른 두 마감에 같은 로고를 다른 색과 크기로 적용했습니다.">
+          <button class="card__media" type="button" data-modal-open aria-label="모모치과 실내 사인 상세 보기">
             <img src="./assets/work-momo-dental-in.jpg" alt="모모치과 출입구 상부에 설치된 아크릴 스카시 로고사인" width="936" height="1170" loading="lazy">
             <span class="card__badge">충남 서산</span>
-          </a>
+          </button>
           <div class="card__body">
             <p class="card__kicker"><span class="card__tag">Interior</span>치과·실내 사인</p>
             <h3 class="card__title">모모치과 실내 사인</h3>
             <p class="card__desc">우드 벽과 아이보리 곡선 벽, 서로 다른 두 마감에 같은 로고를 다른 색과 크기로 적용했습니다. 출입구에서 접수 공간까지 인상이 이어집니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224520582437" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
+            <div class="card__actions">
+              <button class="card__more" type="button" data-modal-open>자세히 보기 <span aria-hidden="true">→</span></button>
+              <a class="card__link" href="https://blog.naver.com/loopsign26/224520582437" target="_blank" rel="noopener noreferrer">블로그에서 보기 <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
 
         <!-- 6. 크레이지덕 다트펍 -->
-        <article class="card" data-cat="fnb">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224494260781" target="_blank" rel="noopener noreferrer" aria-label="크레이지덕 다트펍 간판 시공 사례 — 네이버 블로그에서 보기 (새 창)">
+        <article class="card" data-industry="fnb" data-industry-label="다트펍" data-type="exterior" data-type-label="외부 간판" data-region="수원 인계동" data-composition="다트판 그래픽 메인 사인 · 양면 돌출간판" data-point="상호를 읽기 전에 업종이 보이도록 다트판 그래픽을 중심에 두었습니다.">
+          <button class="card__media" type="button" data-modal-open aria-label="CRAZY DUCK DART PUB 상세 보기">
             <img src="./assets/work-crazyduck-pub.jpg" alt="수원 인계동 CRAZY DUCK 다트펍의 다트판 그래픽 외부 간판" width="936" height="717" loading="lazy">
             <span class="card__badge">수원 인계동</span>
-          </a>
+          </button>
           <div class="card__body">
             <p class="card__kicker"><span class="card__tag">Exterior</span>펍·상가 간판</p>
             <h3 class="card__title">CRAZY DUCK DART PUB</h3>
             <p class="card__desc">상호를 읽기 전에 업종이 보이도록 다트판 그래픽을 중심에 두고, 보행 방향에 맞춰 양면 돌출간판의 그래픽을 달리했습니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224494260781" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
+            <div class="card__actions">
+              <button class="card__more" type="button" data-modal-open>자세히 보기 <span aria-hidden="true">→</span></button>
+              <a class="card__link" href="https://blog.naver.com/loopsign26/224494260781" target="_blank" rel="noopener noreferrer">블로그에서 보기 <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
 
         <!-- 7. HL COMPANY -->
-        <article class="card" data-cat="office">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224505180977" target="_blank" rel="noopener noreferrer" aria-label="HL COMPANY 사무실 로고월 시공 사례 — 네이버 블로그에서 보기 (새 창)">
+        <article class="card" data-industry="office" data-industry-label="사무실" data-type="interior" data-type-label="실내 사인" data-region="" data-composition="헤어라인 스텐 스카시 상호 · 오렌지 아크릴 로고·서브 브랜드 · 그라데이션 도어 시트" data-point="기존 블랙 벽면을 살려 스텐과 오렌지 포인트로 입구부터 내부까지 통일했습니다.">
+          <button class="card__media" type="button" data-modal-open aria-label="HL COMPANY 로고월 상세 보기">
             <img src="./assets/work-hl-company.jpg" alt="사무실 블랙 벽면의 헤어라인 스텐 스카시 HL COMPANY 로고월" width="936" height="1170" loading="lazy">
             <span class="card__badge">사무실</span>
-          </a>
+          </button>
           <div class="card__body">
             <p class="card__kicker"><span class="card__tag">Logo Wall</span>오피스·로고월</p>
             <h3 class="card__title">HL COMPANY 로고월</h3>
             <p class="card__desc">기존 블랙 벽면을 살려 헤어라인 스텐 스카시로 상호를 올리고, 오렌지 아크릴로 브랜드 컬러를 더했습니다. 도어 시트 그래픽까지 같은 결로 이어집니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224505180977" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
+            <div class="card__actions">
+              <button class="card__more" type="button" data-modal-open>자세히 보기 <span aria-hidden="true">→</span></button>
+              <a class="card__link" href="https://blog.naver.com/loopsign26/224505180977" target="_blank" rel="noopener noreferrer">블로그에서 보기 <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
 
         <!-- 8. AZWELL -->
-        <article class="card" data-cat="office">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224507640010" target="_blank" rel="noopener noreferrer" aria-label="AZWELL 오피스 사인 시공 사례 — 네이버 블로그에서 보기 (새 창)">
+        <article class="card" data-industry="office" data-industry-label="오피스" data-type="interior" data-type-label="실내 사인" data-region="" data-composition="사내 카페 후광조명 이미지월 · 층별 안내사인 · 실명표찰 · 그라데이션 유리 시트" data-point="증축·리뉴얼로 새로 생긴 공간을 기존 오피스와 잇는 사인 구성입니다.">
+          <button class="card__media" type="button" data-modal-open aria-label="AZWELL 오피스 사인 상세 보기">
             <img src="./assets/work-azwell-office.jpg" alt="AZWELL TABLE CAFE &amp; DINING 후광조명 로고월이 있는 사내 카페 벽면" width="936" height="1170" loading="lazy">
             <span class="card__badge">오피스 사인</span>
-          </a>
+          </button>
           <div class="card__body">
             <p class="card__kicker"><span class="card__tag">Interior</span>오피스·실내 사인</p>
             <h3 class="card__title">AZWELL 오피스 사인</h3>
             <p class="card__desc">증축과 공간 개편으로 새로 생긴 공간을 기존 오피스와 잇는 작업. 사내 카페 이미지월부터 층별 안내, 실명표찰, 유리 시트까지 역할을 나눠 구성했습니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224507640010" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
+            <div class="card__actions">
+              <button class="card__more" type="button" data-modal-open>자세히 보기 <span aria-hidden="true">→</span></button>
+              <a class="card__link" href="https://blog.naver.com/loopsign26/224507640010" target="_blank" rel="noopener noreferrer">블로그에서 보기 <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
 
         <!-- 9. 소개팅상점 네온 -->
-        <article class="card" data-cat="retail">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224502604651" target="_blank" rel="noopener noreferrer" aria-label="소개팅상점 실내 네온사인 시공 사례 — 네이버 블로그에서 보기 (새 창)">
+        <article class="card" data-industry="retail" data-industry-label="소개팅 브랜드" data-type="interior" data-type-label="실내 사인" data-region="" data-composition="출입구 유리네온 · 로고·운영시간 시트 그래픽 · 포토존 유리네온 · 유튜브 플레이버튼 네온" data-point="출입구부터 포토존까지 세 곳에 유리네온을 나눠 배치했습니다.">
+          <button class="card__media" type="button" data-modal-open aria-label="소개팅상점 유리네온 상세 보기">
             <img src="./assets/work-sogeting-neon.jpg" alt="소개팅상점 내부 벽면에 설치된 XOXO 유리네온사인" width="936" height="1170" loading="lazy">
             <span class="card__badge">실내 네온</span>
-          </a>
+          </button>
           <div class="card__body">
             <p class="card__kicker"><span class="card__tag">Neon</span>브랜딩·네온 사인</p>
             <h3 class="card__title">소개팅상점 유리네온</h3>
             <p class="card__desc">출입구에서 포토존까지 세 곳에 유리네온을 나눠 배치했습니다. 문 앞에서는 로고와 운영시간, SNS 정보를 시트 그래픽으로 함께 전합니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224502604651" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
+            <div class="card__actions">
+              <button class="card__more" type="button" data-modal-open>자세히 보기 <span aria-hidden="true">→</span></button>
+              <a class="card__link" href="https://blog.naver.com/loopsign26/224502604651" target="_blank" rel="noopener noreferrer">블로그에서 보기 <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
 
         <!-- 10. MG당구장 -->
-        <article class="card" data-cat="retail">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224503968636" target="_blank" rel="noopener noreferrer" aria-label="MG당구장 외부 간판 시공 사례 — 네이버 블로그에서 보기 (새 창)">
+        <article class="card" data-industry="fitness" data-industry-label="당구장" data-type="exterior" data-type-label="외부 간판" data-region="" data-composition="당구공 컬러·원형 그래픽 · 화이트 채널문자 · 돌출간판" data-point="멀리서도 업종이 먼저 보이도록 당구공 그래픽을 중심에 두었습니다.">
+          <button class="card__media" type="button" data-modal-open aria-label="MG당구장 상세 보기">
             <img src="./assets/work-mg-billiard.jpg" alt="건물 외벽과 돌출간판에 설치된 MG당구장 당구공 컬러 그래픽 간판" width="936" height="1169" loading="lazy">
             <span class="card__badge">상가</span>
-          </a>
+          </button>
           <div class="card__body">
             <p class="card__kicker"><span class="card__tag">Exterior</span>상가·외부 간판</p>
             <h3 class="card__title">MG당구장</h3>
             <p class="card__desc">멀리서 상호를 읽기 전에도 업종이 보이도록 당구공 컬러와 원형 그래픽을 사인의 중심에 두고, 화이트 채널문자로 이름을 얹었습니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224503968636" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
+            <div class="card__actions">
+              <button class="card__more" type="button" data-modal-open>자세히 보기 <span aria-hidden="true">→</span></button>
+              <a class="card__link" href="https://blog.naver.com/loopsign26/224503968636" target="_blank" rel="noopener noreferrer">블로그에서 보기 <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
 
         <!-- 11. 연희동 웨이파인딩 -->
-        <article class="card" data-cat="retail">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224508241999" target="_blank" rel="noopener noreferrer" aria-label="연희동 웨이파인딩 사인 시공 사례 — 네이버 블로그에서 보기 (새 창)">
+        <article class="card" data-industry="retail" data-industry-label="건물 안내" data-type="wayfinding" data-type-label="안내 사인" data-region="서울 서대문구 연희동" data-composition="층별 입점 상호 안내면(교체형) · 화살표 형태 · 딥레드 바탕" data-point="골목 안 건물의 위치와 층별 입점 정보를 하나의 벽부형 사인으로 담았습니다.">
+          <button class="card__media" type="button" data-modal-open aria-label="연희동 웨이파인딩 상세 보기">
             <img src="./assets/work-yeonhui-wayfinding.jpg" alt="서울 연희동 건물 외벽의 층별 안내 웨이파인딩 사인" width="936" height="1169" loading="lazy">
             <span class="card__badge">서울 연희동</span>
-          </a>
+          </button>
           <div class="card__body">
             <p class="card__kicker"><span class="card__tag">Wayfinding</span>건물·안내 사인</p>
             <h3 class="card__title">연희동 웨이파인딩</h3>
             <p class="card__desc">골목 안쪽 건물을 찾는 사람을 위해, 이동 방향을 보여주는 형태에 층별 입점 상호를 결합한 벽부형 안내사인을 제작했습니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224508241999" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
+            <div class="card__actions">
+              <button class="card__more" type="button" data-modal-open>자세히 보기 <span aria-hidden="true">→</span></button>
+              <a class="card__link" href="https://blog.naver.com/loopsign26/224508241999" target="_blank" rel="noopener noreferrer">블로그에서 보기 <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
 
         <!-- 12. 찐하오마라탕 -->
-        <article class="card" data-cat="fnb">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224497840915" target="_blank" rel="noopener noreferrer" aria-label="찐하오마라탕 간판 화면교체 사례 — 네이버 블로그에서 보기 (새 창)">
+        <article class="card" data-industry="fnb" data-industry-label="식당" data-type="exterior" data-type-label="외부 간판" data-region="용인" data-composition="기존 조명 플렉스 프레임·조명 유지 · 아이스크림 메뉴 중심 새 화면 · 삼면 연결 배경" data-point="프레임은 그대로 두고 화면만 교체해 새 메뉴가 바로 보이도록 했습니다.">
+          <button class="card__media" type="button" data-modal-open aria-label="찐하오마라탕 화면교체 상세 보기">
             <img src="./assets/work-maratang-flex.jpg" alt="찐하오마라탕 매장 앞 기존 프레임에 새 화면을 교체한 조명 플렉스 간판" width="936" height="1169" loading="lazy">
             <span class="card__badge">플렉스 간판</span>
-          </a>
+          </button>
           <div class="card__body">
             <p class="card__kicker"><span class="card__tag">Flex Sign</span>식당·외부 간판</p>
             <h3 class="card__title">찐하오마라탕 화면교체</h3>
             <p class="card__desc">기존 조명 플렉스 프레임은 그대로 두고 화면만 새로 제작했습니다. 새로 단 메뉴인 아이스크림이 지나가며 바로 보이도록 이미지를 크게 배치했습니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224497840915" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
+            <div class="card__actions">
+              <button class="card__more" type="button" data-modal-open>자세히 보기 <span aria-hidden="true">→</span></button>
+              <a class="card__link" href="https://blog.naver.com/loopsign26/224497840915" target="_blank" rel="noopener noreferrer">블로그에서 보기 <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
 
       </div>
+      <div class="filter-empty" data-filter-empty hidden>선택한 조건에 맞는 시공 사례가 없습니다. <button class="filter-reset" type="button" data-filter-reset>전체 보기</button></div>
     </div>
   </section>
 
@@ -918,11 +1120,11 @@ html.js .reveal.is-in{opacity:1;transform:none}
     <div class="wrap">
       <div class="section__head reveal">
         <div>
-          <p class="section__no">03 — BRANDING &amp; LOGO</p>
+          <p class="section__no">04 — BRANDING &amp; LOGO</p>
           <h2 class="section__title">브랜딩 · 로고 디자인</h2>
         </div>
         <p class="section__desc">
-          로고·심볼·로고타입 디자인부터 간판·실내 사인·명함·패키지까지 한 흐름으로 제안합니다. 사진을 누르면 각 브랜딩 작업의 과정을 담은 네이버 블로그 글로 이동합니다.
+          로고·심볼·로고타입 디자인부터 간판·실내 사인·명함·패키지까지 한 흐름으로 제안합니다. 사진을 누르면 상세 정보와 ‘이 스타일로 문의’ 버튼이 열리고, 각 브랜딩 작업의 과정은 네이버 블로그에서 이어서 볼 수 있습니다.
         </p>
       </div>
 
@@ -934,86 +1136,104 @@ html.js .reveal.is-in{opacity:1;transform:none}
       <div class="gallery branding-gallery" id="branding-gallery">
 
         <!-- B1. 주온한의원 로고·브랜딩 -->
-        <article class="card" data-cat="branding">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224517621815" target="_blank" rel="noopener noreferrer" aria-label="주온한의원 로고·브랜딩 — 네이버 블로그에서 보기 (새 창)">
+        <article class="card" data-industry="clinic" data-industry-label="한의원" data-type="branding" data-type-label="로고·브랜딩" data-region="" data-composition="해와 산 심볼(‘주’ 안에 담은 형태) · 웜 베이지·선셋 오렌지·세이지 그린 · 외부 후광조명 간판·로고월·유니폼·명함" data-point="이름 속 ‘온(溫)’의 따뜻함을 해와 산의 능선으로 풀었습니다.">
+          <button class="card__media" type="button" data-modal-open aria-label="주온한의원 로고·브랜딩 상세 보기">
             <img src="./assets/branding-juon-clinic.jpg" alt="주온한의원 외벽에 후광조명으로 적용한 해와 산 심볼 로고 간판 시안" width="936" height="1170" loading="lazy">
             <span class="card__badge">로고·브랜딩</span>
-          </a>
+          </button>
           <div class="card__body">
             <p class="card__kicker"><span class="card__tag">Branding</span>한의원 로고 디자인</p>
             <h3 class="card__title">주온한의원 로고·브랜딩</h3>
             <p class="card__desc">이름 속 ‘온(溫)’의 따뜻함을 산 너머로 떠오르는 해와 산의 능선으로 표현해, 첫 글자 ‘주’ 안에 담은 심볼입니다. 웜 베이지·선셋 오렌지·세이지 그린으로 외부 후광조명 간판과 로고월, 유니폼·명함까지 같은 인상을 이었습니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224517621815" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
+            <div class="card__actions">
+              <button class="card__more" type="button" data-modal-open>자세히 보기 <span aria-hidden="true">→</span></button>
+              <a class="card__link" href="https://blog.naver.com/loopsign26/224517621815" target="_blank" rel="noopener noreferrer">블로그에서 보기 <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
 
         <!-- B2. FLORA 꽃집 로고·브랜딩 -->
-        <article class="card" data-cat="branding">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224514269024" target="_blank" rel="noopener noreferrer" aria-label="FLORA 꽃집 로고·브랜딩 — 네이버 블로그에서 보기 (새 창)">
+        <article class="card" data-industry="retail" data-industry-label="꽃집" data-type="branding" data-type-label="로고·브랜딩" data-region="" data-composition="꽃·잎사귀가 이어지는 필기체 로고 · 올리브그린·라이트 세이지 · 정면·돌출간판·입구 안내판·포장지·메시지 카드" data-point="꽃과 이름이 하나의 선으로 이어집니다.">
+          <button class="card__media" type="button" data-modal-open aria-label="FLORA 꽃집 로고·브랜딩 상세 보기">
             <img src="./assets/branding-flora-flower-shop.jpg" alt="FLORA 플라워샵 매장 정면과 돌출간판에 적용한 꽃 필기체 로고 시안" width="936" height="1170" loading="lazy">
             <span class="card__badge">로고·브랜딩</span>
-          </a>
+          </button>
           <div class="card__body">
             <p class="card__kicker"><span class="card__tag">Branding</span>꽃집 로고 디자인</p>
             <h3 class="card__title">FLORA 꽃집 로고·브랜딩</h3>
             <p class="card__desc">꽃과 잎사귀가 필기체 ‘FLORA’의 선에서 자연스럽게 피어나는 로고입니다. 올리브그린과 라이트 세이지로 매장 정면 간판과 돌출간판, 입구 안내판, 꽃다발 포장지·메시지 카드까지 하나의 인상으로 이어지게 구성했습니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224514269024" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
+            <div class="card__actions">
+              <button class="card__more" type="button" data-modal-open>자세히 보기 <span aria-hidden="true">→</span></button>
+              <a class="card__link" href="https://blog.naver.com/loopsign26/224514269024" target="_blank" rel="noopener noreferrer">블로그에서 보기 <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
 
         <!-- B3. 가디언 동물병원 로고·브랜딩 -->
-        <article class="card" data-cat="branding">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224359302781" target="_blank" rel="noopener noreferrer" aria-label="가디언 동물병원 로고·브랜딩 — 네이버 블로그에서 보기 (새 창)">
+        <article class="card" data-industry="clinic" data-industry-label="동물병원" data-type="branding" data-type-label="로고·브랜딩" data-region="" data-composition="방패 안 개·고양이 실루엣 + 의료 십자가 · 딥 네이비·골드 · 돌출간판·로비 로고월·유니폼·의료기록" data-point="반려동물을 지키는 마음을 방패 심볼에 담았습니다.">
+          <button class="card__media" type="button" data-modal-open aria-label="가디언 동물병원 로고·브랜딩 상세 보기">
             <img src="./assets/branding-guardian-animal-hospital.jpg" alt="건물 외벽에 설치한 가디언 동물병원 남색·골드 돌출간판 시안" width="936" height="1170" loading="lazy">
             <span class="card__badge">로고·브랜딩</span>
-          </a>
+          </button>
           <div class="card__body">
             <p class="card__kicker"><span class="card__tag">Branding</span>동물병원 로고 디자인</p>
             <h3 class="card__title">가디언 동물병원 로고·브랜딩</h3>
             <p class="card__desc">반려동물을 지키는 마음을 방패 안의 개·고양이 실루엣과 의료 십자가로 담았습니다. 딥 네이비와 골드로 돌출간판과 로비 로고월, 유니폼·의료기록까지 이어지는 동물병원 브랜드입니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224359302781" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
+            <div class="card__actions">
+              <button class="card__more" type="button" data-modal-open>자세히 보기 <span aria-hidden="true">→</span></button>
+              <a class="card__link" href="https://blog.naver.com/loopsign26/224359302781" target="_blank" rel="noopener noreferrer">블로그에서 보기 <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
 
         <!-- B4. 소울정신건강의학과 로고 제안 -->
-        <article class="card" data-cat="branding">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224384601833" target="_blank" rel="noopener noreferrer" aria-label="소울정신건강의학과 로고 디자인 제안 — 네이버 블로그에서 보기 (새 창)">
+        <article class="card" data-industry="clinic" data-industry-label="정신건강의학과" data-type="branding" data-type-label="로고·브랜딩(제안 시안)" data-region="" data-composition="말풍선 + 잎사귀 레터링 · 따뜻한 베이지·차분한 차콜 · 외관 간판·돌출간판·접수 로고월 적용 고려" data-point="프로젝트 진행 과정에서 제작한 제안 시안(로고 배리에이션 보드)입니다.">
+          <button class="card__media" type="button" data-modal-open aria-label="소울정신건강의학과 로고 제안 상세 보기">
             <img src="./assets/branding-soyool-psychiatry.jpg" alt="말풍선과 잎사귀를 한 선으로 이은 소울정신건강의학과 레터링 로고 배리에이션" width="936" height="1190" loading="lazy">
             <span class="card__badge">로고·브랜딩</span>
-          </a>
+          </button>
           <div class="card__body">
             <p class="card__kicker"><span class="card__tag">Branding</span>정신건강의학과 로고 디자인</p>
             <h3 class="card__title">소울정신건강의학과 로고 제안</h3>
             <p class="card__desc">대화와 공감을 뜻하는 말풍선과 회복·성장을 담은 잎사귀를 하나의 부드러운 선으로 연결한 레터링 로고 제안 시안입니다. 따뜻한 베이지와 차분한 차콜로 외관 간판, 돌출간판, 접수 로고월까지 고려했습니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224384601833" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
+            <div class="card__actions">
+              <button class="card__more" type="button" data-modal-open>자세히 보기 <span aria-hidden="true">→</span></button>
+              <a class="card__link" href="https://blog.naver.com/loopsign26/224384601833" target="_blank" rel="noopener noreferrer">블로그에서 보기 <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
 
         <!-- B5. 모모치과 로고·브랜딩 -->
-        <article class="card" data-cat="branding">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224426257223" target="_blank" rel="noopener noreferrer" aria-label="모모치과 로고·브랜딩 — 네이버 블로그에서 보기 (새 창)">
+        <article class="card" data-industry="clinic" data-industry-label="치과" data-type="branding" data-type-label="로고·브랜딩" data-region="" data-composition="치아 윤곽 + ‘momo’ 필기체 + 새싹 · 외부 간판·실내 사인까지 적용" data-point="로고 디자인부터 외부 간판·실내 사인 시공까지 한 흐름으로 진행한 사례입니다.">
+          <button class="card__media" type="button" data-modal-open aria-label="모모치과 로고·브랜딩 상세 보기">
             <img src="./assets/branding-momo-dental.jpg" alt="치아 윤곽과 momo 필기체, 새싹을 연결한 모모치과 로고 배리에이션" width="936" height="1170" loading="lazy">
             <span class="card__badge">로고·브랜딩</span>
-          </a>
+          </button>
           <div class="card__body">
             <p class="card__kicker"><span class="card__tag">Branding</span>치과 로고 디자인</p>
             <h3 class="card__title">모모치과 로고·브랜딩</h3>
             <p class="card__desc">치아 윤곽 안에 ‘momo’ 필기체와 새싹을 하나의 선으로 이어 만든 심볼입니다. 이 로고가 실제 모모치과의 외부 간판과 실내 사인까지 이어져, 로고 디자인부터 간판 시공까지 한 흐름으로 진행한 사례입니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224426257223" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
+            <div class="card__actions">
+              <button class="card__more" type="button" data-modal-open>자세히 보기 <span aria-hidden="true">→</span></button>
+              <a class="card__link" href="https://blog.naver.com/loopsign26/224426257223" target="_blank" rel="noopener noreferrer">블로그에서 보기 <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
 
         <!-- B6. 대진건설 로고·브랜딩 -->
-        <article class="card" data-cat="branding">
-          <a class="card__media" href="https://blog.naver.com/loopsign26/224507622704" target="_blank" rel="noopener noreferrer" aria-label="대진건설 로고·브랜딩 — 네이버 블로그에서 보기 (새 창)">
+        <article class="card" data-industry="office" data-industry-label="건설회사" data-type="branding" data-type-label="로고·브랜딩" data-region="" data-composition="D·J 이니셜 심볼 · 딥 블루 · 명함·사원증·현장 펜스·안전모·사옥 배너" data-point="신뢰(Dependability)와 성장(Journey)을 심볼에 담았습니다.">
+          <button class="card__media" type="button" data-modal-open aria-label="대진건설 로고·브랜딩 상세 보기">
             <img src="./assets/branding-daejin-construction.jpg" alt="사옥 외벽에 걸린 DAEJIN 대진건설 딥블루 배너 목업" width="936" height="1170" loading="lazy">
             <span class="card__badge">로고·브랜딩</span>
-          </a>
+          </button>
           <div class="card__body">
             <p class="card__kicker"><span class="card__tag">Branding</span>건설회사 로고 디자인</p>
             <h3 class="card__title">대진건설 로고·브랜딩</h3>
             <p class="card__desc">기업명의 이니셜 D와 J를 연결해 신뢰(Dependability)와 성장(Journey)을 담은 심볼입니다. 딥 블루 한 가지 컬러로 명함·사원증, 현장 펜스와 안전모, 사옥 배너까지 확장해 기업의 인상을 통일했습니다.</p>
-            <a class="card__link" href="https://blog.naver.com/loopsign26/224507622704" target="_blank" rel="noopener noreferrer">블로그에서 브랜딩 과정 보기 <span aria-hidden="true">↗</span></a>
+            <div class="card__actions">
+              <button class="card__more" type="button" data-modal-open>자세히 보기 <span aria-hidden="true">→</span></button>
+              <a class="card__link" href="https://blog.naver.com/loopsign26/224507622704" target="_blank" rel="noopener noreferrer">블로그에서 보기 <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
 
@@ -1026,7 +1246,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
     <div class="wrap">
       <div class="section__head reveal">
         <div>
-          <p class="section__no">04 — FIELD STORY</p>
+          <p class="section__no">05 — FIELD STORY</p>
           <h2 class="section__title">현장 스토리</h2>
         </div>
         <p class="section__desc">
@@ -1076,7 +1296,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
     <div class="wrap">
       <div class="section__head reveal">
         <div>
-          <p class="section__no">05 — MATERIALS &amp; CRAFT</p>
+          <p class="section__no">06 — MATERIALS &amp; CRAFT</p>
           <h2 class="section__title">소재와 마감</h2>
         </div>
         <p class="section__desc">
@@ -1134,7 +1354,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
     <div class="wrap">
       <div class="section__head reveal">
         <div>
-          <p class="section__no">06 — PROCESS</p>
+          <p class="section__no">07 — PROCESS</p>
           <h2 class="section__title">상담부터 설치까지</h2>
         </div>
         <p class="section__desc">
@@ -1194,7 +1414,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
     <div class="wrap">
       <div class="section__head reveal">
         <div>
-          <p class="section__no">07 — SERVICE AREA</p>
+          <p class="section__no">08 — SERVICE AREA</p>
           <h2 class="section__title">수도권 시공 지역과 주문제작 기준</h2>
         </div>
         <p class="section__desc">
@@ -1306,7 +1526,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
     <div class="wrap">
       <div class="section__head reveal">
         <div>
-          <p class="section__no">08 — FAQ</p>
+          <p class="section__no">09 — FAQ</p>
           <h2 class="section__title">자주 묻는 질문</h2>
         </div>
         <p class="section__desc">상담 전에 많이 확인하시는 내용을 정리했습니다.</p>
@@ -1346,7 +1566,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
         </details>
         <details>
           <summary>사이트의 사진은 실제 시공 사진인가요?</summary>
-          <p>시공 사례 사진은 모두 루프사인이 시공한 현장의 사진이고, 브랜딩·로고 사례는 루프사인이 디자인한 로고와 적용 시안입니다. 원본은 루프사인 네이버 블로그(blog.naver.com/loopsign26)에 실측·시안·시공 과정과 함께 게시되어 있으며, 각 사진을 누르면 해당 글로 이동합니다.</p>
+          <p>시공 사례 사진은 모두 루프사인이 시공한 현장의 사진이고, 브랜딩·로고 사례는 루프사인이 디자인한 로고와 적용 시안입니다. 원본은 루프사인 네이버 블로그(blog.naver.com/loopsign26)에 실측·시안·시공 과정과 함께 게시되어 있으며, 각 사진을 누르면 상세 보기가 열리고 해당 블로그 글로 이어집니다.</p>
         </details>
         <!-- 보조 안내: 기존 간판 활용 -->
         <details>
@@ -1394,7 +1614,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
 
       <div class="contact">
         <div>
-          <p class="eyebrow">09 — CONTACT</p>
+          <p class="eyebrow">10 — CONTACT</p>
           <h2 class="section__title" style="margin-top:12px">간판 상담,<br>전화 한 통이면 시작됩니다.</h2>
           <a class="contact__phone" href="tel:+821059678398">010-5967-8398</a>
 
@@ -1448,11 +1668,42 @@ html.js .reveal.is-in{opacity:1;transform:none}
     </div>
     <p class="credit">
       이 페이지의 시공·브랜딩 사진과 사례 설명은 루프사인 네이버 블로그(blog.naver.com/loopsign26)에 게시된 자사 시공·디자인 기록에서 가져왔습니다.
-      각 사진은 해당 포스팅으로 연결되며, 사진과 무관한 내용은 넣지 않았습니다.
+      각 사진은 상세 보기의 ‘블로그에서 시공 과정 보기’와 카드의 블로그 링크로 해당 포스팅에 연결되며, 사진과 무관한 내용은 넣지 않았습니다.
     </p>
     <p class="copy">© 2026 루프사인. All rights reserved.</p>
   </div>
 </footer>
+
+<!-- ===== 선택한 사례 상세 보기 모달 ===== -->
+<dialog class="modal" id="work-modal" aria-labelledby="work-modal-title">
+  <button class="modal__close" type="button" data-modal-close aria-label="상세 보기 닫기">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+  </button>
+  <div class="modal__scroll" data-modal-scroll>
+    <div class="modal__media">
+      <img data-modal-img src="./assets/work-senne-maison.jpg" alt="" width="936" height="1169">
+    </div>
+    <div class="modal__body">
+      <p class="modal__badges" data-modal-badges></p>
+      <h3 class="modal__title" id="work-modal-title" data-modal-title></h3>
+      <p class="modal__desc" data-modal-desc></p>
+      <dl class="modal__info">
+        <div><dt>업종</dt><dd data-modal-industry></dd></div>
+        <div><dt>유형</dt><dd data-modal-type></dd></div>
+        <div data-modal-region-row><dt>지역</dt><dd data-modal-region></dd></div>
+        <div><dt>구성</dt><dd data-modal-composition></dd></div>
+        <div><dt>포인트</dt><dd data-modal-point></dd></div>
+      </dl>
+      <div class="modal__actions">
+        <a class="modal__kakao" href="https://pf.kakao.com/_DRxmnX" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.1c-5.1 0-9.2 3.2-9.2 7.1 0 2.5 1.5 4.7 3.9 5.9l-.9 3.3 3.6-1.9c.8.2 1.7.3 2.6.3 5.1 0 9.2-3.2 9.2-7.6S17.1 3.1 12 3.1Z"/></svg>
+          이 스타일로 카톡 문의하기
+        </a>
+        <a class="modal__blog" data-modal-blog href="https://blog.naver.com/loopsign26" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </div>
+</dialog>
 
 <!-- ===== 구조화 데이터: 웹사이트(WebSite) ===== -->
 <script type="application/ld+json">
@@ -1638,7 +1889,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
       "name": "사이트의 사진은 실제 시공 사진인가요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "시공 사례 사진은 모두 루프사인이 시공한 현장의 사진이고, 브랜딩·로고 사례는 루프사인이 디자인한 로고와 적용 시안입니다. 원본은 루프사인 네이버 블로그(blog.naver.com/loopsign26)에 실측·시안·시공 과정과 함께 게시되어 있으며, 각 사진을 누르면 해당 글로 이동합니다."
+        "text": "시공 사례 사진은 모두 루프사인이 시공한 현장의 사진이고, 브랜딩·로고 사례는 루프사인이 디자인한 로고와 적용 시안입니다. 원본은 루프사인 네이버 블로그(blog.naver.com/loopsign26)에 실측·시안·시공 과정과 함께 게시되어 있으며, 각 사진을 누르면 상세 보기가 열리고 해당 블로그 글로 이어집니다."
       }
     },
     {
@@ -1655,19 +1906,47 @@ html.js .reveal.is-in{opacity:1;transform:none}
 
 <script>
 (function () {
-  // 업종 필터
-  var chips = document.querySelectorAll('.chip');
-  var cards = document.querySelectorAll('#gallery .card');
-  chips.forEach(function (chip) {
-    chip.addEventListener('click', function () {
-      var key = chip.getAttribute('data-filter');
-      chips.forEach(function (c) { c.setAttribute('aria-pressed', String(c === chip)); });
+  // 업종별 · 시공 유형 필터(두 조건 동시 적용)
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#works .chip[data-filter-group]'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#gallery .card'));
+  var gallery = document.getElementById('gallery');
+  var countEl = document.querySelector('[data-filter-count]');
+  var emptyEl = document.querySelector('[data-filter-empty]');
+  var resets = Array.prototype.slice.call(document.querySelectorAll('[data-filter-reset]'));
+  if (chips.length && cards.length) {
+    var state = { industry: 'all', type: 'all' };
+    var apply = function () {
+      var visible = 0;
       cards.forEach(function (card) {
-        var show = key === 'all' || card.getAttribute('data-cat') === key;
+        var okI = state.industry === 'all' || card.getAttribute('data-industry') === state.industry;
+        var okT = state.type === 'all' || card.getAttribute('data-type') === state.type;
+        var show = okI && okT;
         card.hidden = !show;
+        if (show) visible++;
+      });
+      chips.forEach(function (c) {
+        var g = c.getAttribute('data-filter-group');
+        c.setAttribute('aria-pressed', String(c.getAttribute('data-filter') === state[g]));
+      });
+      var all = state.industry === 'all' && state.type === 'all';
+      if (countEl) countEl.textContent = all ? '전체 ' + cards.length + '건' : visible + '건 표시 중 (전체 ' + cards.length + '건)';
+      if (emptyEl) emptyEl.hidden = visible !== 0;
+      if (gallery) gallery.hidden = visible === 0;
+      resets.forEach(function (b) { b.hidden = all; });
+    };
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        state[chip.getAttribute('data-filter-group')] = chip.getAttribute('data-filter');
+        apply();
       });
     });
-  });
+    resets.forEach(function (b) {
+      b.addEventListener('click', function () {
+        state.industry = 'all'; state.type = 'all'; apply();
+      });
+    });
+    apply();
+  }
 
   // 스크롤 등장
   document.documentElement.classList.add('js');
@@ -1774,6 +2053,137 @@ html.js .reveal.is-in{opacity:1;transform:none}
 
   render(0);
   start();
+})();
+</script>
+
+<script>
+(function () {
+  // 포트폴리오 상세 모달 (배경 클릭 · ESC · X 버튼으로 닫기)
+  var dialog = document.getElementById('work-modal');
+  if (!dialog || typeof dialog.showModal !== 'function') return;
+  var q = function (sel) { return dialog.querySelector(sel); };
+  var els = {
+    img: q('[data-modal-img]'),
+    badges: q('[data-modal-badges]'),
+    title: q('[data-modal-title]'),
+    desc: q('[data-modal-desc]'),
+    industry: q('[data-modal-industry]'),
+    type: q('[data-modal-type]'),
+    region: q('[data-modal-region]'),
+    regionRow: q('[data-modal-region-row]'),
+    composition: q('[data-modal-composition]'),
+    point: q('[data-modal-point]'),
+    blog: q('[data-modal-blog]'),
+    scroll: q('[data-modal-scroll]'),
+    close: q('.modal__close')
+  };
+  var lastTrigger = null;
+
+  function openModal(card, trigger) {
+    var img = card.querySelector('.card__media img');
+    var badge = card.querySelector('.card__badge');
+    var title = card.querySelector('.card__title');
+    var desc = card.querySelector('.card__desc');
+    var link = card.querySelector('.card__link');
+    if (!img || !title) return;
+    lastTrigger = trigger || null;
+    var ind = card.getAttribute('data-industry-label') || '';
+    var typ = card.getAttribute('data-type-label') || '';
+    var reg = card.getAttribute('data-region') || '';
+    els.img.src = img.getAttribute('src');
+    els.img.alt = img.getAttribute('alt') || '';
+    els.title.textContent = title.textContent;
+    els.desc.textContent = desc ? desc.textContent : '';
+    while (els.badges.firstChild) els.badges.removeChild(els.badges.firstChild);
+    [ { text: ind, cls: '' }, { text: typ, cls: 'modal__badge--accent' }, { text: reg, cls: 'modal__badge--line' }, { text: badge ? badge.textContent : '', cls: 'modal__badge--line' } ].forEach(function (item) {
+      var text = (item.text || '').trim();
+      if (!text) return;
+      var span = document.createElement('span');
+      span.className = 'modal__badge' + (item.cls ? ' ' + item.cls : '');
+      span.textContent = text;
+      els.badges.appendChild(span);
+    });
+    els.industry.textContent = ind || '—';
+    els.type.textContent = typ || '—';
+    els.region.textContent = reg || '—';
+    els.regionRow.hidden = !reg;
+    els.composition.textContent = card.getAttribute('data-composition') || '—';
+    els.point.textContent = card.getAttribute('data-point') || '—';
+    if (link && els.blog) els.blog.href = link.getAttribute('href');
+    document.documentElement.classList.add('modal-open');
+    dialog.showModal();
+    if (els.scroll) els.scroll.scrollTop = 0;
+    if (els.close) els.close.focus();
+  }
+
+  document.addEventListener('click', function (e) {
+    var trigger = e.target.closest ? e.target.closest('[data-modal-open]') : null;
+    if (!trigger) return;
+    var card = trigger.closest('.card');
+    if (!card) return;
+    e.preventDefault();
+    openModal(card, trigger);
+  });
+
+  if (els.close) {
+    els.close.addEventListener('click', function () { dialog.close(); });
+  }
+  dialog.addEventListener('click', function (e) {
+    if (e.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', function () {
+    document.documentElement.classList.remove('modal-open');
+    if (lastTrigger && document.contains(lastTrigger)) lastTrigger.focus();
+  });
+})();
+</script>
+
+<script>
+(function () {
+  // 비포/애프터 드래그 슬라이더 (마우스 · 터치 · 키보드)
+  var root = document.querySelector('[data-ba]');
+  if (!root) return;
+  var stage = root.querySelector('[data-ba-stage]');
+  if (!stage) return;
+  var pos = 50;
+  var dragging = false;
+
+  function setPos(p) {
+    pos = Math.max(0, Math.min(100, p));
+    stage.style.setProperty('--ba', pos + '%');
+    stage.setAttribute('aria-valuenow', String(Math.round(pos)));
+    stage.setAttribute('aria-valuetext', pos === 0 ? '시공 후만 보기' : pos === 100 ? '시공 전만 보기' : '시공 전 ' + Math.round(pos) + '%, 시공 후 ' + Math.round(100 - pos) + '%');
+  }
+  function fromX(clientX) {
+    var r = stage.getBoundingClientRect();
+    if (!r.width) return;
+    setPos((clientX - r.left) / r.width * 100);
+  }
+  stage.addEventListener('pointerdown', function (e) {
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    dragging = true;
+    try { stage.setPointerCapture(e.pointerId); } catch (err) {}
+    fromX(e.clientX);
+    if (e.pointerType !== 'touch') e.preventDefault();
+  });
+  stage.addEventListener('pointermove', function (e) {
+    if (dragging) fromX(e.clientX);
+  });
+  function endDrag(e) {
+    if (!dragging) return;
+    dragging = false;
+    try { if (e.pointerId !== undefined) stage.releasePointerCapture(e.pointerId); } catch (err) {}
+  }
+  stage.addEventListener('pointerup', endDrag);
+  stage.addEventListener('pointercancel', endDrag);
+  stage.addEventListener('keydown', function (e) {
+    var step = e.shiftKey ? 10 : 4;
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') { setPos(pos - step); e.preventDefault(); }
+    else if (e.key === 'ArrowRight' || e.key === 'ArrowUp') { setPos(pos + step); e.preventDefault(); }
+    else if (e.key === 'Home') { setPos(0); e.preventDefault(); }
+    else if (e.key === 'End') { setPos(100); e.preventDefault(); }
+  });
+  setPos(50);
 })();
 </script>
 </body>
