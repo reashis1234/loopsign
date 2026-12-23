@@ -1077,7 +1077,7 @@ html.modal-open{overflow:hidden}
         </article>
 
         <!-- 11. 연희동 웨이파인딩 -->
-        <article class="card" data-industry="retail" data-industry-label="건물 안내" data-type="wayfinding" data-type-label="안내 사인" data-region="서울 서대문구 연희동" data-composition="층별 입점 상호 안내면(교체형) · 화살표 형태 · 딥레드 바탕" data-point="골목 안 건물의 위치와 층별 입점 정보를 하나의 벽부형 사인으로 담았습니다.">
+        <article class="card" data-industry="retail" data-industry-label="건물 안내" data-type="wayfinding" data-type-label="안내 사인" data-region="서울 연희동" data-composition="층별 입점 상호 안내면(교체형) · 화살표 형태 · 딥레드 바탕" data-point="골목 안 건물의 위치와 층별 입점 정보를 하나의 벽부형 사인으로 담았습니다.">
           <button class="card__media" type="button" data-modal-open aria-label="연희동 웨이파인딩 상세 보기">
             <img src="./assets/work-yeonhui-wayfinding.jpg" alt="서울 연희동 건물 외벽의 층별 안내 웨이파인딩 사인" width="936" height="1169" loading="lazy">
             <span class="card__badge">서울 연희동</span>
@@ -2095,9 +2095,13 @@ html.modal-open{overflow:hidden}
     els.title.textContent = title.textContent;
     els.desc.textContent = desc ? desc.textContent : '';
     while (els.badges.firstChild) els.badges.removeChild(els.badges.firstChild);
+    var shownBadges = [];
     [ { text: ind, cls: '' }, { text: typ, cls: 'modal__badge--accent' }, { text: reg, cls: 'modal__badge--line' }, { text: badge ? badge.textContent : '', cls: 'modal__badge--line' } ].forEach(function (item) {
       var text = (item.text || '').trim();
       if (!text) return;
+      var dup = shownBadges.some(function (s) { return s === text || s.indexOf(text) === 0 || text.indexOf(s) === 0; });
+      if (dup) return;
+      shownBadges.push(text);
       var span = document.createElement('span');
       span.className = 'modal__badge' + (item.cls ? ' ' + item.cls : '');
       span.textContent = text;
@@ -2162,6 +2166,7 @@ html.modal-open{overflow:hidden}
   stage.addEventListener('pointerdown', function (e) {
     if (e.pointerType === 'mouse' && e.button !== 0) return;
     dragging = true;
+    try { stage.focus({ preventScroll: true }); } catch (err) {}
     try { stage.setPointerCapture(e.pointerId); } catch (err) {}
     fromX(e.clientX);
     if (e.pointerType !== 'touch') e.preventDefault();
