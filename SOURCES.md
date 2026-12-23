@@ -18,6 +18,7 @@
 | `assets/work-mg-billiard.jpg` | 포트폴리오 카드 | [루프사인ㅣ당구장 간판 디자인 🎱] 멀리서도 업종이 보이는 ✨ MG당구장 외부 간판 | https://blog.naver.com/loopsign26/224503968636 | 4번째 |
 | `assets/work-yeonhui-wayfinding.jpg` | 포트폴리오 카드 | [루프사인ㅣ건물 층별 안내사인 🪧] 골목 안 매장 위치를 알려주는 연희동 웨이파인딩 사인 📍 | https://blog.naver.com/loopsign26/224508241999 | 3번째 |
 | `assets/work-maratang-flex.jpg` | 포트폴리오 카드 · 히어로 슬라이드 4 | [루프사인ㅣ예쁜 마라탕 간판 디자인] 재활용 가능한 조명용플렉스 화면교체 🌶️마라탕 재활용 간판 | https://blog.naver.com/loopsign26/224497840915 | 4번째 |
+| `assets/work-senne-maison.jpg` | 포트폴리오 카드 (입간판) | [루프사인ㅣ스튜디오 입간판🪞] 브론즈빛 아치 프레임으로 완성한 ✨ SENNE MAISON 입간판 제작 | https://blog.naver.com/loopsign26/224525568854 | 2번째 (대표 정면 컷) |
 | `assets/story-momo-dental.jpg` | 현장 스토리 1 | [♾️ 루프사인 스토리] 충남 서산 치과 간판 | https://blog.naver.com/loopsign26/224517842550 | 14번째 |
 | `assets/story-suwon-pilates.jpg` | 현장 스토리 2 | [♾️ 루프사인 스토리] 수원 필라테스 간판 | https://blog.naver.com/loopsign26/224513836713 | 17번째 |
 | `assets/story-ilsan-realestate.jpg` | 현장 스토리 3 | [♾️ 루프사인 스토리] 일산 부동산 외부간판 | https://blog.naver.com/loopsign26/224511477864 | 11번째 |
@@ -39,6 +40,7 @@
 
 > `compare-*` 4장은 각 블로그 글의 ‘Design Simulation / Actual Installation’ 합성 이미지(966×1208)에서 가운데 라벨 띠를 기준으로 상·하단을 분리해 16:9(1200×675)로 잘라 썼습니다. 위쪽이 시안, 아래쪽이 실제 시공 사진입니다.
 > `branding-*` 6장은 각 글 본문 이미지(966×1208 또는 966×1228 PNG)를 936px 폭으로 줄여 JPEG(품질 86)으로 저장했습니다. 이 중 소울정신건강의학과 로고는 글에 ‘프로젝트 진행 과정에서 제작한 제안 시안’으로 명시되어 있습니다.
+> `work-senne-maison.jpg`는 블로그 본문 이미지(1716×2143 PNG)를 936×1169px JPEG(품질 85)로 리사이즈해 저장했습니다. 같은 사진이 글 안에 두 번 실려 있는데(2번째·4번째), 2번째 컷을 사용했습니다.
 
 ## 참고
 

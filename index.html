@@ -710,12 +710,13 @@ html.js .reveal.is-in{opacity:1;transform:none}
           <h2 class="section__title">시공 사례</h2>
         </div>
         <p class="section__desc">
-          외부 간판, 돌출간판, 실내 사인, 로고월까지. 사진을 누르면 각 작업의 과정을 담은 네이버 블로그 글로 이동하며, 모든 사례는 루프사인이 직접 디자인·시공한 기록입니다.
+          외부 간판, 돌출간판, 입간판, 실내 사인, 로고월까지. 사진을 누르면 각 작업의 과정을 담은 네이버 블로그 글로 이동하며, 모든 사례는 루프사인이 직접 디자인·시공한 기록입니다.
         </p>
       </div>
 
       <div class="filters" role="group" aria-label="사례 분류 필터">
         <button class="chip" type="button" data-filter="all" aria-pressed="true">전체</button>
+        <button class="chip" type="button" data-filter="standing" aria-pressed="false">입간판</button>
         <button class="chip" type="button" data-filter="realestate" aria-pressed="false">부동산</button>
         <button class="chip" type="button" data-filter="clinic" aria-pressed="false">병원·치과</button>
         <button class="chip" type="button" data-filter="fitness" aria-pressed="false">필라테스·운동</button>
@@ -725,6 +726,20 @@ html.js .reveal.is-in{opacity:1;transform:none}
       </div>
 
       <div class="gallery" id="gallery">
+
+        <!-- NEW. SENNE MAISON STUDIO 입간판 (2026-12-21) -->
+        <article class="card" data-cat="standing">
+          <a class="card__media" href="https://blog.naver.com/loopsign26/224525568854" target="_blank" rel="noopener noreferrer" aria-label="SENNE MAISON STUDIO 입간판 시공 사례 — 네이버 블로그에서 보기 (새 창)">
+            <img src="./assets/work-senne-maison.jpg" alt="스튜디오 앞에 세워진 브론즈 아치형 프레임과 아이보리 판의 SENNE MAISON STUDIO 입간판" width="936" height="1169" loading="lazy">
+            <span class="card__badge">스튜디오 입간판</span>
+          </a>
+          <div class="card__body">
+            <p class="card__kicker"><span class="card__tag">Standing Sign</span>스튜디오·입간판</p>
+            <h3 class="card__title">SENNE MAISON STUDIO 입간판</h3>
+            <p class="card__desc">스튜디오의 차분한 분위기에 맞춰 아치형 갈바 프레임에 브론즈 펄 도장을 입히고, 아이보리 판 중앙에 모노그램과 상호를 담았습니다. 판을 프레임에 가득 채우지 않아 아치의 곡선과 여백이 함께 보입니다.</p>
+            <a class="card__link" href="https://blog.naver.com/loopsign26/224525568854" target="_blank" rel="noopener noreferrer">블로그에서 시공 과정 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
 
         <!-- 1. 탄탄필라테스 -->
         <article class="card" data-cat="fitness">
@@ -1232,7 +1247,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
           <li>
             <span class="basis__no">01</span>
             <b>간판 종류 · 크기</b>
-            <p>외부 간판, 돌출간판, 실내 사인, 로고월, 네온 등 종류와 가로 폭·글자 높이에 따라 제작 공정이 달라집니다.</p>
+            <p>외부 간판, 돌출간판, 입간판, 실내 사인, 로고월, 네온 등 종류와 가로 폭·글자 높이에 따라 제작 공정이 달라집니다.</p>
           </li>
           <li>
             <span class="basis__no">02</span>
@@ -1319,7 +1334,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
         </details>
         <details>
           <summary>로고 디자인만 의뢰할 수 있나요?</summary>
-          <p>가능합니다. 로고·브랜딩만 진행할 수도 있고, 로고에서 시작해 외부 간판, 돌출간판, 실내 사인, 로고월까지 한 번에 진행할 수도 있습니다.</p>
+          <p>가능합니다. 로고·브랜딩만 진행할 수도 있고, 로고에서 시작해 외부 간판, 돌출간판, 입간판, 실내 사인, 로고월까지 한 번에 진행할 수도 있습니다.</p>
         </details>
         <details>
           <summary>병·의원 간판도 제작하나요?</summary>
@@ -1460,7 +1475,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
   "image": "https://loopsign.pages.dev/assets/hero.jpg",
   "name": "루프사인",
   "alternateName": ["LoopSign", "루프사인 스튜디오"],
-  "description": "루프사인은 브랜드 로고 디자인·브랜딩부터 외부 간판, 돌출간판, 실내 사인, 로고월, 네온 사인, 현수막의 제작·시공까지 진행하는 사인 디자인 스튜디오입니다. 신규 오픈 매장은 브랜드와 공간에 맞는 새 간판을 설계·시공하고, 기존 시설이 있는 현장은 상태가 양호한 구조를 유지해 원단·LED·화면 교체 등 필요한 부분만 시공합니다. 수도권(서울특별시·인천광역시·경기도 전역)을 비롯한 전국 현장의 상담과 시공이 가능합니다. 부동산, 병원·치과, 필라테스, 카페·펍, 사무실 등 상업 공간의 간판을 주로 시공합니다.",
+  "description": "루프사인은 브랜드 로고 디자인·브랜딩부터 외부 간판, 돌출간판, 입간판, 실내 사인, 로고월, 네온 사인, 현수막의 제작·시공까지 진행하는 사인 디자인 스튜디오입니다. 신규 오픈 매장은 브랜드와 공간에 맞는 새 간판을 설계·시공하고, 기존 시설이 있는 현장은 상태가 양호한 구조를 유지해 원단·LED·화면 교체 등 필요한 부분만 시공합니다. 수도권(서울특별시·인천광역시·경기도 전역)을 비롯한 전국 현장의 상담과 시공이 가능합니다. 부동산, 병원·치과, 필라테스, 카페·펍, 사무실 등 상업 공간의 간판을 주로 시공합니다.",
   "slogan": "브랜드와 공간을 연결하는 사인 디자인 스튜디오",
   "telephone": "+82-10-5967-8398",
   "email": "loopsign26@naver.com",
@@ -1498,6 +1513,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
     "사인 디자인",
     "채널문자 간판",
     "돌출간판",
+    "입간판",
     "실내 사인",
     "로고월",
     "네온 사인",
@@ -1513,6 +1529,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
     "itemListElement": [
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "외부 간판 디자인·제작·시공", "serviceType": "간판 시공" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "돌출 간판 제작·시공", "serviceType": "간판 시공" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "입간판 제작·시공", "serviceType": "간판 시공" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "로고월·실내 사인 제작", "serviceType": "실내 사인" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "네온·조명 사인 제작", "serviceType": "조명 사인" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "기존 간판 부분 교체·화면교체", "serviceType": "부분 교체·시공" } },
@@ -1532,7 +1549,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
   "@id": "https://loopsign.pages.dev/#custom-sign-service",
   "name": "맞춤 간판 제작·시공",
   "serviceType": "간판 제작·시공",
-  "description": "루프사인은 외부 간판, 돌출간판, 실내 사인, 로고월, 네온 사인을 100% 주문제작으로 디자인·제작·시공합니다. 간판 종류·크기, 소재·마감, 조명 사양, 설치 환경·높이, 기존 간판 철거·허가 여부를 기준으로 견적을 산정하며, 정형화된 가격표 대신 매장 사진과 상호만 보내 주시면 당일 맞춤 가견적을 안내드립니다.",
+  "description": "루프사인은 외부 간판, 돌출간판, 입간판, 실내 사인, 로고월, 네온 사인을 100% 주문제작으로 디자인·제작·시공합니다. 간판 종류·크기, 소재·마감, 조명 사양, 설치 환경·높이, 기존 간판 철거·허가 여부를 기준으로 견적을 산정하며, 정형화된 가격표 대신 매장 사진과 상호만 보내 주시면 당일 맞춤 가견적을 안내드립니다.",
   "provider": { "@id": "https://loopsign.pages.dev/#loopsign" },
   "areaServed": [
     { "@type": "City", "name": "서울특별시" },
@@ -1597,7 +1614,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
       "name": "로고 디자인만 의뢰할 수 있나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "가능합니다. 로고·브랜딩만 진행할 수도 있고, 로고에서 시작해 외부 간판, 돌출간판, 실내 사인, 로고월까지 한 번에 진행할 수도 있습니다."
+        "text": "가능합니다. 로고·브랜딩만 진행할 수도 있고, 로고에서 시작해 외부 간판, 돌출간판, 입간판, 실내 사인, 로고월까지 한 번에 진행할 수도 있습니다."
       }
     },
     {
