@@ -1,7 +1,7 @@
 # 시공 사진 출처 (루프사인 네이버 블로그)
 
 이 사이트의 모든 사진은 루프사인 네이버 블로그(blog.naver.com/loopsign26)에 게시된 자사 시공 기록에서 가져왔습니다.
-각 사진은 아래 표의 해당 포스팅으로 연결되며, 사진과 글은 1:1로 대응합니다.
+각 사진은 아래 표의 해당 포스팅에서 가져왔으며, 사진과 글은 1:1로 대응합니다. 시공 사례·브랜딩 카드의 사진을 누르면 홈페이지 안 상세 모달이 열리고(2026-12-30부터 외부 블로그로 바로 나가지 않음), 모달의 추가 사진(`assets/gallery/*.jpg`)도 같은 포스팅 본문에서 가져왔습니다.
 
 | 사이트 파일 | 사용 위치 | 포스팅 제목 | 포스팅 URL | 포스팅 내 사진 순번 |
 |---|---|---|---|---|
@@ -29,10 +29,10 @@
 | `assets/compare-hana-real.jpg` | 루프사인의 기준 — 실제 시공 | 같은 글 | https://blog.naver.com/loopsign26/224510100628 | 10번째 합성 이미지의 하단부 |
 | `assets/compare-momo-sim.jpg` | 루프사인의 기준 — 디자인 시뮬레이션 | [루프사인ㅣ치과 외부간판🦷] 모모치과 치과간판 | https://blog.naver.com/loopsign26/224516246194 | 9번째 합성 이미지의 상단부 |
 | `assets/compare-momo-real.jpg` | 루프사인의 기준 — 실제 시공 | 같은 글 | https://blog.naver.com/loopsign26/224516246194 | 9번째 합성 이미지의 하단부 |
-| `assets/craft-stainless.jpg` | 소재와 마감 — 헤어라인 스텐 스카시 | [루프사인ㅣ사무실 실내간판 ✨] HL COMPANY 로고월 🧡 | https://blog.naver.com/loopsign26/224505180977 | 5번째 |
-| `assets/craft-halo.jpg` | 소재와 마감 — 후광 채널·로고월 | [루프사인ㅣ사무실 실내사인 🏢] AZWELL 오피스 사인 | https://blog.naver.com/loopsign26/224507640010 | 2번째 |
-| `assets/craft-acrylic.jpg` | 소재와 마감 — 아크릴 스카시 | [루프사인ㅣ치과 내부사인🦷] 모모치과 실내 사인 리뉴얼 | https://blog.naver.com/loopsign26/224520582437 | 5번째 |
-| `assets/craft-neon.jpg` | 소재와 마감 — 유리네온 | [루프사인ㅣ실내 네온사인 제작 사례 💡] 소개팅상점 유리네온 | https://blog.naver.com/loopsign26/224502604651 | 5번째 |
+| `assets/craft-stainless.jpg` | 상세 모달 갤러리 — HL COMPANY 로고월 (헤어라인 스텐 스카시) | [루프사인ㅣ사무실 실내간판 ✨] HL COMPANY 로고월 🧡 | https://blog.naver.com/loopsign26/224505180977 | 5번째 |
+| `assets/craft-halo.jpg` | 상세 모달 갤러리 — AZWELL 후광 채널·로고월 | [루프사인ㅣ사무실 실내사인 🏢] AZWELL 오피스 사인 | https://blog.naver.com/loopsign26/224507640010 | 2번째 |
+| `assets/craft-acrylic.jpg` | 상세 모달 갤러리 — 모모치과 실내 아크릴 스카시 | [루프사인ㅣ치과 내부사인🦷] 모모치과 실내 사인 리뉴얼 | https://blog.naver.com/loopsign26/224520582437 | 5번째 |
+| `assets/craft-neon.jpg` | 상세 모달 갤러리 — 소개팅상점 유리네온 | [루프사인ㅣ실내 네온사인 제작 사례 💡] 소개팅상점 유리네온 | https://blog.naver.com/loopsign26/224502604651 | 5번째 |
 | `assets/branding-juon-clinic.jpg` | 포트폴리오 카드 (브랜딩·로고) | [루프사인ㅣ한의원 로고 디자인] 해와 산을 담은☀️ 주온한의원 브랜딩 | https://blog.naver.com/loopsign26/224517621815 | 5번째 (외부 파사드 후광조명 적용 시안) |
 | `assets/branding-flora-flower-shop.jpg` | 포트폴리오 카드 (브랜딩·로고) | [루프사인ㅣ꽃집 로고 디자인] 꽃과 이름이 하나의 선으로 이어지는 FLORA 브랜딩 | https://blog.naver.com/loopsign26/224514269024 | 5번째 (매장 정면·돌출간판 적용 시안) |
 | `assets/branding-guardian-animal-hospital.jpg` | 포트폴리오 카드 (브랜딩·로고) | [루프사인ㅣ동물병원 로고 디자인] 반려동물을 지키는 마음을 담은 가디언 동물병원 | https://blog.naver.com/loopsign26/224359302781 | 4번째 (돌출간판 적용 시안) |
@@ -46,6 +46,8 @@
 > `ba-momo-*` 2장은 2026-12-24 비포/애프터 드래그 슬라이더용으로 추가했습니다. 같은 현장(충남 서산 모모치과 건물)의 실제 시공 전(2번째)·시공 후(14번째) 사진이며, 찍은 위치가 달라 비교를 위해 시공 전 사진을 시공 후 사진과 같은 구도로 원근(호모그래피) 보정한 뒤 두 장 모두 966×730 크롭으로 잘랐습니다. 사진 내용은 보정·크롭 외에 합성하거나 바꾸지 않았습니다. 슬라이더 첫 버전에 쓰던 `ba-tantan-before.jpg`·`ba-tantan-after.jpg`는 모모치과 사진으로 교체하며 삭제했습니다(이전 이력은 git에 있음).
 
 ## 참고
+
+- `assets/gallery/*.jpg`는 2026-12-30 상세 모달 갤러리용으로 추가한 사진입니다. 각 포스팅 본문 이미지를 966px 원본(없으면 800px)으로 내려받아 936px 폭 JPEG(품질 82)로 저장했고, 파일명은 카드 `data-work` 키와 1:1입니다(예: `gallery/senne-1.jpg` = SENNE MAISON STUDIO 글의 추가 사진). `craft-*` 4장도 2026-12-30부터 `소재와 마감` 섹션 대신 해당 사례 모달의 갤러리 사진으로 쓰입니다.
 
 - 포스팅 내 사진 순번은 해당 글의 본문에 실린 이미지 순서(표지 이미지 포함, 1번째부터)입니다.
 - 원본 이미지 주소(mblogthumb/blogfiles.pstatic.net)는 네이버 핫링크 차단을 피하기 위해 내려받아 `assets/`에 저장했습니다.
